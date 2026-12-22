@@ -1,0 +1,7 @@
+[
+  {"id":"cat-zh","voice":"tingting","text":"哪只是小猫？"},
+  {"id":"cat-en","voice":"samantha","text":"Find the cat!"},
+  {"id":"cat","voice":"samantha","text":"Cat."},
+  {"id":"welcome","voice":"tingting","text":"点一座小岛，出发吧！"},
+  {"id":"hello","voice":"samantha","text":"Hi, I'm Samantha! Let's play!"}
+]

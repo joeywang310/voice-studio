@@ -1,0 +1,19 @@
+{
+  "name": "voice-studio",
+  "version": "1.0.0",
+  "description": "本机配音素材库与火山引擎语音合成工具",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "test:studio": ".venv/bin/python -m unittest discover -s test",
+    "desk": ".venv/bin/python desk.py",
+    "test:desk": "node test/desk.mjs",
+    "test:editor": "node test/editor.mjs",
+    "plan": "node cli.mjs plan",
+    "generate": "node cli.mjs generate",
+    "export": "node cli.mjs export",
+    "start": "node cli.mjs listen"
+  }
+}

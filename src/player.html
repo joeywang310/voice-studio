@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';media-src 'self' file:;style-src 'unsafe-inline';script-src 'unsafe-inline'">
+<title>Voice Studio · 离线配音库</title>
+<style>
+*{box-sizing:border-box}
+:root{color:#192b2a;background:#f6f6f2;font:16px/1.5 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;--teal:#006d5d;--line:#dedfd9}
+body{margin:0 auto;padding:32px 5vw 165px;max-width:1100px}
+header,.row,.controls,footer>div,.brand{display:flex;align-items:center;gap:16px}
+header{justify-content:space-between;padding-bottom:22px;border-bottom:1px solid var(--line);font-weight:650}
+.brand{gap:10px;font-size:18px}
+.logo{display:flex;align-items:center;justify-content:center;gap:3px;border-radius:12px;width:38px;height:38px;background:var(--teal)}
+.logo i{height:10px;width:3px;border-radius:8px;background:#fff}
+.logo i:nth-child(2){height:22px}.logo i:nth-child(3){height:16px}
+small,#count{color:#636f68;font-size:13px}
+h1{font-size:clamp(28px,5vw,42px);margin:32px 0 18px;letter-spacing:-.04em}
+.controls{justify-content:space-between;flex-wrap:wrap;margin:0 0 24px}
+input,button,select,a{font:inherit;color:inherit;border:0;border-radius:12px}
+button,select,a{cursor:pointer}
+input,select{padding:11px 14px;min-width:0;border:1px solid var(--line);background:white;font-size:15px}
+input{flex:auto}
+button{background:#e2f3ec;color:var(--teal);border-radius:50%;width:40px;height:40px;flex:none;font-size:14px}
+button:hover,button:focus-visible,.active button{background:var(--teal);color:white}
+#list{margin-top:9px;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:white}
+.row{padding:15px 18px;border-bottom:1px solid #ebede8}
+.row:last-child{border-bottom:0}
+.row.active{background:#eff9f5}
+.content{flex:1;min-width:0;overflow-wrap:anywhere}
+.content span,.content small{display:block}.content span{font-weight:560}
+.tag{background:#ffede5;color:#8f4025;font-size:13px;font-weight:550;border-radius:20px;padding:4px 10px;white-space:nowrap}
+.alt{background:#eeebff;color:#56488d}
+a{padding:6px 8px;text-decoration:none;color:var(--teal);font-size:14px;font-weight:600}
+a:hover{background:#d8eee6}
+footer{position:fixed;bottom:0;left:0;width:100%;padding:16px 5vw;background:#122f2b;color:white}
+footer>div{max-width:990px;margin:auto;justify-content:space-between}
+#now{max-width:50%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+audio{width:min(52%,430px);height:44px}
+#more{border-radius:12px;display:block;margin:16px auto;width:160px}
+[hidden]{display:none!important}
+@media(max-width:620px){
+body{padding-top:18px}.row,.controls{gap:8px}.row{padding:12px 9px;flex-wrap:wrap}
+input{flex-basis:100%}.tag{font-size:11px;padding:4px 7px}
+button{width:34px;height:34px}.content{font-size:15px}a{font-size:13px;padding:5px}
+footer>div{display:grid;gap:8px}audio,#now{width:90vw;max-width:90vw}
+}
+</style>
+<header><div class="brand"><div aria-hidden="true" class="logo"><i></i><i></i><i></i><i></i></div>Voice Studio</div><small>本地音频 · 离线可用</small></header>
+<main>
+<h1>配音素材库</h1>
+<div class="controls"><input type="search" aria-label="搜索" placeholder="搜索台词或文件名" id="search"><select aria-label="选择音色" id="voice"><option value="">全部音色</option></select></div>
+<div id="count" role="status"></div>
+<div id="list"></div><button id="more" hidden>显示更多</button>
+</main>
+<footer><div><div id="now" aria-live="polite">选择一条台词试听</div><audio controls preload="none"></audio></div></footer>
+<script>
+const tracks = /*DATA*/[]
+const $=s=>document.querySelector(s)
+const list=$('#list'),player=$('audio'),now=$('#now'),search=$('#search'),voices=$('#voice')
+const names=[...new Set(tracks.map(t=>t.name))]
+for(const name of names) voices.add(new Option(name,name))
+let active,limit=50
+function mark(){
+  for(const row of list.children){
+    const chosen=row.dataset.file===active?.file
+    row.classList.toggle('active',chosen)
+    const playing=chosen&&!player.paused
+    row.querySelector('button').textContent=playing?'Ⅱ':'▶'
+    row.querySelector('button').setAttribute('aria-label',(playing?'暂停 ':'播放 ')+row.querySelector('small').textContent)
+  }
+}
+function play(t){
+  if(active===t&&!player.paused){player.pause();return}
+  if(t!==active){player.src=t.file;active=t}
+  now.textContent=t.name+' · '+t.text
+  player.play().catch(e=>{if(e.name!=='AbortError')now.textContent='暂时无法播放，请检查音频文件'})
+}
+function render(){
+  const q=search.value.trim().toLowerCase()
+  const matching=tracks.filter(t=>(!voices.value||voices.value===t.name)&&(t.text+' '+t.file).toLowerCase().includes(q))
+  $('#count').textContent=matching.length+' 条配音'
+  list.replaceChildren()
+  list.hidden=!matching.length
+  for(const t of matching.slice(0,limit)){
+    const row=document.createElement('div')
+    row.className='row'
+    row.dataset.file=t.file
+    row.innerHTML='<button></button><div class="content"><span></span><small></small></div><span class="tag"></span><a>下载</a>'
+    row.querySelector('.content span').textContent=t.text
+    row.querySelector('small').textContent=t.id
+    row.querySelector('.tag').textContent=t.name
+    row.querySelector('.tag').classList.toggle('alt',names.indexOf(t.name)%2===1)
+    row.querySelector('button').onclick=()=>play(t)
+    const link=row.querySelector('a')
+    link.href=t.file
+    link.download=t.file.replace('/','-')
+    list.append(row)
+  }
+  $('#more').hidden=matching.length<=limit
+  mark()
+}
+voices.onchange=search.oninput=()=>{limit=50;render()}
+$('#more').onclick=()=>{limit+=50;render()}
+player.onplay=player.onpause=mark
+render()
+</script>
+</html>

@@ -1,0 +1,7 @@
+[
+  {"id":"cat-zh","voice":"peach","text":"哪只是小猫？"},
+  {"id":"cat-en","voice":"dacey","text":"Find the cat!"},
+  {"id":"cat","voice":"dacey","text":"Cat."},
+  {"id":"welcome","voice":"peach","text":"点一座小岛，出发吧！"},
+  {"id":"hello","voice":"dacey","text":"Hi, I'm Dacey! Let's play!"}
+]

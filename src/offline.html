@@ -1,0 +1,445 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Voice Studio · 离线配音</title>
+  <style>
+    :root {
+      font:
+        16px/1.55 -apple-system,
+        BlinkMacSystemFont,
+        'PingFang SC',
+        sans-serif;
+      color: #172c29;
+      background: #f5f5ef;
+      --accent: #006858;
+      --line: #dddfd7;
+      --muted: #66736c;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      width: min(1024px, 92%);
+      margin: 0 auto 40px;
+    }
+    header,
+    nav,
+    button,
+    .bar,
+    .result,
+    .brand,
+    .sample {
+      display: flex;
+      align-items: center;
+    }
+    header,
+    .bar,
+    .result,
+    .sample {
+      justify-content: space-between;
+      gap: 14px;
+    }
+    header {
+      padding: 26px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .brand {
+      font-weight: 720;
+      font-size: 20px;
+      letter-spacing: -0.6px;
+      gap: 10px;
+    }
+    svg {
+      height: 1.3em;
+      width: 1.3em;
+      flex: none;
+    }
+    .brand svg {
+      background: var(--accent);
+      padding: 8px;
+      width: 38px;
+      height: 38px;
+      color: white;
+      border-radius: 12px;
+    }
+    small,
+    #hint,
+    p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+    header small {
+      background: #dcebe2;
+      padding: 5px 12px;
+      border-radius: 22px;
+      color: var(--accent);
+    }
+    h1 {
+      font-size: clamp(27px, 4vw, 38px);
+      letter-spacing: -1px;
+      margin: 28px 0 17px;
+    }
+    main {
+      display: grid;
+      grid-template-columns: 310px 1fr;
+      gap: 18px;
+      align-items: stretch;
+    }
+    section {
+      min-width: 0;
+      background: #fff;
+      border-radius: 23px;
+      padding: 25px;
+      border: 1px solid var(--line);
+    }
+    label,
+    legend,
+    h2 {
+      display: block;
+      font-weight: 650;
+      font-size: 17px;
+      margin: 0;
+      padding: 0;
+    }
+    nav {
+      gap: 10px;
+      flex-direction: column;
+      align-items: stretch;
+      margin: 14px 0 23px;
+    }
+    button,
+    select,
+    textarea,
+    a {
+      font: inherit;
+      color: inherit;
+      border-radius: 14px;
+      border: 1px solid #ced5cf;
+      background: #fff;
+    }
+    button,
+    select,
+    a {
+      cursor: pointer;
+    }
+    button {
+      gap: 12px;
+      padding: 12px;
+      text-align: left;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+    button:hover {
+      background: #f8f8f5;
+    }
+    button[aria-pressed='true'] {
+      border-color: var(--accent);
+      background: #f1faf5;
+      box-shadow: inset 0 0 0 1px var(--accent);
+    }
+    button[aria-pressed='true']:after {
+      content: '✓';
+      color: var(--accent);
+      margin-left: auto;
+    }
+    button small {
+      display: block;
+      font-size: 13px;
+      font-weight: 400;
+      margin-top: 3px;
+    }
+    .icon {
+      display: grid;
+      place-items: center;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: #ffded1;
+      color: #933a20;
+      flex: none;
+    }
+    .icon svg {
+      width: 29px;
+      height: 29px;
+    }
+    .en {
+      background: #e2defb;
+      color: #6254b0;
+    }
+    select {
+      width: 100%;
+      padding: 11px;
+      margin: 10px 0 14px;
+    }
+    .sample {
+      margin-bottom: 10px;
+    }
+    #ref {
+      height: 36px;
+      width: 100%;
+    }
+    main section:last-child {
+      display: flex;
+      flex-direction: column;
+    }
+    #counter {
+      font-variant-numeric: tabular-nums;
+    }
+    #text {
+      line-height: 1.8;
+      display: block;
+      width: 100%;
+      resize: vertical;
+      min-height: 180px;
+      flex: 1;
+      padding: 16px;
+      margin: 14px 0;
+      background: #fcfcfa;
+      font-size: 18px;
+    }
+    textarea:focus,
+    select:focus {
+      outline: 2px solid var(--accent);
+    }
+    #create {
+      border: 0;
+      background: var(--accent);
+      color: #fff;
+      padding: 14px 22px;
+      justify-content: center;
+    }
+    #create:hover {
+      background: #04554b;
+    }
+    #create:disabled {
+      opacity: 0.55;
+      cursor: wait;
+    }
+    #hint {
+      flex: 1;
+    }
+    #status {
+      font-size: 14px;
+      color: #96371b;
+    }
+    .result {
+      margin: 18px 0 10px;
+      padding-top: 16px;
+      border-top: 1px solid var(--line);
+    }
+    .result audio {
+      height: 40px;
+      width: 72%;
+    }
+    a {
+      color: var(--accent);
+      padding: 8px 11px;
+      font-weight: 600;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    p {
+      line-height: 1.75;
+      margin: 14px 0;
+    }
+    [hidden] {
+      display: none !important;
+    }
+    @media (max-width: 740px) {
+      main {
+        grid-template-columns: 1fr;
+      }
+      section {
+        padding: 18px;
+      }
+      nav {
+        flex-direction: row;
+        margin-bottom: 14px;
+      }
+      nav button {
+        flex: 1;
+        padding: 10px;
+        gap: 6px;
+        font-size: 15px;
+      }
+      nav button[aria-pressed='true']:after {
+        display: none;
+      }
+      .icon {
+        width: 32px;
+        height: 32px;
+      }
+      .brand {
+        font-size: 17px;
+      }
+      header {
+        padding: 15px 0;
+      }
+      h1 {
+        margin: 16px 0;
+      }
+      #text {
+        min-height: 125px;
+      }
+      .result {
+        flex-wrap: wrap;
+      }
+      .result audio {
+        flex: 1;
+        min-width: 175px;
+      }
+      a {
+        font-size: 14px;
+      }
+    }
+  </style>
+  <svg style="display: none" aria-hidden="true">
+    <symbol id="wave" viewBox="0 0 28 28">
+      <path
+        d="M3 12v4m5-9v14m6-18v22m6-16v10m5-7v4"
+        stroke="currentColor"
+        stroke-width="2.6"
+        fill="none"
+        stroke-linecap="round"
+      />
+    </symbol>
+  </svg>
+  <header>
+    <div class="brand">
+      <svg><use href="#wave" /></svg>Voice Studio
+    </div>
+    <nav style="gap: 16px"><a href="/video">视频旁白 →</a><small>● 本机离线</small></nav>
+  </header>
+  <h1>文字配音</h1>
+  <main>
+    <section>
+      <h2>参考音色</h2>
+      <nav aria-label="音色">
+        <button data-voice="peach" aria-pressed="true">
+          <span class="icon"
+            ><svg><use href="#wave" /></svg></span
+          ><span>甜美桃子<small>普通话</small></span>
+        </button>
+        <button data-voice="dacey" aria-pressed="false">
+          <span class="icon en"
+            ><svg><use href="#wave" /></svg></span
+          ><span>Dacey<small>美式英语</small></span>
+        </button>
+      </nav>
+      <label for="style">参考语气</label>
+      <select id="style"></select>
+      <div id="moods">
+        <label for="mood">情感微调</label>
+        <select id="mood">
+          <option value="natural">关闭 · 保持原版</option>
+          <option value="wonder">好奇</option>
+          <option value="spark">惊喜</option>
+          <option value="hush">悄悄话</option>
+          <option value="tender">温柔</option>
+        </select>
+      </div>
+      <div class="sample"><small>试听参考片段</small></div>
+      <audio controls id="ref" preload="none"></audio>
+    </section>
+    <section>
+      <div class="bar"><label for="text">配音文案</label><small id="counter">0 / 480</small></div>
+      <textarea
+        id="text"
+        maxlength="480"
+        placeholder="输入一句中文，例如：小柚子，今天我们去海边捡贝壳吧！"
+      ></textarea>
+      <div class="bar">
+        <div id="hint" role="status">建议一次输入一到三句话。</div>
+        <button id="create" disabled>
+          <svg><use href="#wave" /></svg>生成配音
+        </button>
+      </div>
+      <div id="status" role="alert"></div>
+      <div class="result" hidden>
+        <audio controls id="out"></audio><a id="save" download>下载 WAV</a>
+      </div>
+    </section>
+  </main>
+  <p>
+    使用本机 Qwen3-TTS 模型模拟所选参考片段，发音和语气可能有差异。生成的文件保存在项目的
+    audio/offline 目录中。
+  </p>
+  <script>
+    const $ = (s) => document.querySelector(s)
+    const text = $('#text'),
+      style = $('#style'),
+      ref = $('#ref'),
+      out = $('#out'),
+      create = $('#create'),
+      hint = $('#hint'),
+      statusLine = $('#status')
+    let voice = 'peach'
+    function sample() {
+      $('#moods').hidden = voice !== 'peach'
+      ref.src = '/ref/' + voice + '/' + style.value + '.mp3'
+      text.placeholder =
+        voice === 'peach'
+          ? '输入一句中文，例如：小柚子，今天我们去海边捡贝壳吧！'
+          : "Type an English sentence, such as: Let's look for seashells!"
+    }
+    document.querySelectorAll('[data-voice]').forEach(
+      (b) =>
+        (b.onclick = () => {
+          voice = b.dataset.voice
+          for (const button of document.querySelectorAll('[data-voice]'))
+            button.setAttribute('aria-pressed', button === b)
+          sample()
+        }),
+    )
+    style.onchange = sample
+    text.oninput = () => ($('#counter').textContent = text.value.length + ' / 480')
+    fetch('/styles')
+      .then((r) => r.json())
+      .then((items) => {
+        for (const [key, label] of Object.entries(items)) style.add(new Option(label, key))
+        sample()
+        create.disabled = false
+      })
+      .catch(() => (statusLine.textContent = '请重新启动本地配音服务。'))
+    ref.onplay = () => out.pause()
+    out.onplay = () => ref.pause()
+    create.onclick = async () => {
+      const line = text.value.trim().replace(/[\r\n]+/g, ' ')
+      if (!line) {
+        text.focus()
+        statusLine.textContent = '请先输入文案。'
+        return
+      }
+      ref.pause()
+      out.pause()
+      create.disabled = true
+      statusLine.textContent = ''
+      hint.textContent = '正在本机合成，请稍候…'
+      $('.result').hidden = true
+      try {
+        const response = await fetch('/generate', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            text: line,
+            voice,
+            style: style.value,
+            mood: voice === 'peach' ? $('#mood').value : 'natural',
+          }),
+        })
+        const data = await response.json()
+        if (!response.ok) throw new Error(data.error)
+        out.src = data.file
+        $('#save').href = data.file
+        $('.result').hidden = false
+        hint.textContent = '已保存到 audio/offline。'
+      } catch (e) {
+        hint.textContent = ''
+        statusLine.textContent = e.message || '请检查本地服务。'
+      } finally {
+        create.disabled = false
+      }
+    }
+  </script>
+</html>

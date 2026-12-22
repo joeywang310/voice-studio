@@ -1,0 +1,61 @@
+{
+  "title": "光的接力 · 情感版",
+  "id": "2cbc0133109f45d1",
+  "lines": [
+    {
+      "voice": "peach",
+      "text": "咦？刚才还在城里战斗的奥特曼和怪兽，怎么一眨眼，就都不见了？",
+      "mood": "wonder",
+      "style": "curious",
+      "seed": 701,
+      "strength": 0.75,
+      "tempo": 0.97,
+      "pause": 455,
+      "take": "425b5c0a5a0aa8a654c061b90d93cac5"
+    },
+    {
+      "voice": "peach",
+      "text": "原来，是奈克赛斯奥特曼！他把怪兽带进了一个特别的空间，叫做美塔领域。",
+      "mood": "spark",
+      "style": "adventure",
+      "seed": 702,
+      "strength": 0.75,
+      "tempo": 0.93,
+      "pause": 320,
+      "take": "9e99923ad21646650b076727d3b174e3"
+    },
+    {
+      "voice": "peach",
+      "text": "在这里，他就能放开手脚战斗，不用担心伤到街上的人啦！",
+      "mood": "spark",
+      "style": "adventure",
+      "seed": 803,
+      "strength": 1.15,
+      "tempo": 0.975,
+      "pause": 670,
+      "take": "3116e07dd40ab049b4b68c5765249a15"
+    },
+    {
+      "voice": "peach",
+      "text": "奈克赛斯还有一个小秘密。他的光，可以从一个人，传到另一个人手里。",
+      "mood": "hush",
+      "style": "night",
+      "seed": 804,
+      "strength": 1.15,
+      "tempo": 0.96,
+      "pause": 610,
+      "take": "32e87ec85d4dad6a91def2160a746c5f"
+    },
+    {
+      "voice": "peach",
+      "text": "如果有一天，这道光传到了你的手里，你最想保护谁呢？",
+      "mood": "tender",
+      "style": "gentle",
+      "seed": 42,
+      "strength": 1.0,
+      "tempo": 0.91,
+      "pause": 310,
+      "take": "ed1e99c2e8defb87073471cc43481c98"
+    }
+  ]
+}

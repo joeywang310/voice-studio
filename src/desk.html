@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>配音工作台 · Voice Studio</title>
+    <link rel="stylesheet" href="/desk.css" />
+    <script src="/desk.js" defer></script>
+  </head>
+  <body>
+    <svg xmlns="http://www.w3.org/2000/svg" style="display: none">
+      <symbol id="wave" viewBox="0 0 24 24">
+        <path d="M2 10v4m5-8v12m5-16v20m5-15v10m5-7v4" stroke-width="2.8" />
+      </symbol>
+      <symbol id="mic" viewBox="0 0 24 24">
+        <rect x="9" y="2" width="6" height="13" rx="3" />
+        <path d="M5 10v2a7 7 0 0 0 14 0v-2m-7 9v3M9 22h6" />
+      </symbol>
+      <symbol id="film" viewBox="0 0 24 24">
+        <rect x="2" y="4" width="20" height="16" rx="3" />
+        <path d="M3 9h18M7 4l3 5m3-5 3 5m-6 3 4 2.5-4 2.5z" />
+      </symbol>
+      <symbol id="gear" viewBox="0 0 24 24">
+        <path
+          d="M10 2h4l.8 2.5 2.1 1.2 2.6-.5 2 3.5-1.7 2v2.6l1.7 2-2 3.5-2.6-.5-2.1 1.2L14 22h-4l-.8-2.5-2.1-1.2-2.6.5-2-3.5 1.7-2v-2.6l-1.7-2 2-3.5 2.6.5 2.1-1.2z"
+        />
+        <circle cx="12" cy="12" r="3.5" />
+      </symbol>
+      <symbol id="text" viewBox="0 0 24 24">
+        <path d="M3 8V5h13v3M9.5 5v14M6 19h7m1-7h8m-4 0v7m-2 0h4" />
+      </symbol>
+      <symbol id="add" viewBox="0 0 24 24"><path d="M12 16V3m-5 5 5-5 5 5M4 15v5h16v-5" /></symbol>
+      <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v13m-5-5 5 5 5-5M4 16v5h16v-5" /></symbol>
+      <symbol id="del" viewBox="0 0 24 24">
+        <path d="M3 6h18M6 6l1 15h10l1-15M9 6V3h6v3M10 10v7m4-7v7" />
+      </symbol>
+      <symbol id="sliders" viewBox="0 0 24 24">
+        <path d="M3 7h3m6 0h9M3 17h9m6 0h3" />
+        <circle cx="9" cy="7" r="3" />
+        <circle cx="15" cy="17" r="3" />
+      </symbol>
+      <symbol id="reset" viewBox="0 0 24 24"><path d="M3 5v6h6M3 11a9 9 0 1 1 2 7" /></symbol>
+      <symbol id="chev" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" /></symbol>
+      <symbol id="clock" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9" />
+        <path d="M12 7v5l3 2" />
+      </symbol>
+      <symbol id="history" viewBox="0 0 24 24">
+        <path d="M3 4v6h6M3 10a9 9 0 1 1 1 7m8-10v5l3 2" />
+      </symbol>
+      <symbol id="reuse" viewBox="0 0 24 24">
+        <path d="M9 14 3 9l6-5M3 9h12a6 6 0 0 1 0 12h-3" />
+      </symbol>
+      <symbol id="play" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          stroke="none"
+          d="M6 4.5q0-2.5 2.3-1.2l12.1 7.4q2 1.3 0 2.6L8.3 20.7Q6 22 6 19.5z"
+        />
+      </symbol>
+      <symbol id="pause" viewBox="0 0 24 24">
+        <path d="M8 5v14m8-14v14" stroke-width="4.5" />
+      </symbol>
+      <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19" /></symbol>
+      <symbol id="shine" viewBox="0 0 24 24">
+        <path d="M10 3q0 9 9 9-9 0-9 9 0-9-9-9 9 0 9-9Zm9-1v5m-2.5-2.5h5" />
+      </symbol>
+      <symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6" stroke-width="2.8" /></symbol>
+      <symbol id="cpu" viewBox="0 0 24 24">
+        <rect x="5" y="5" width="14" height="14" rx="3" />
+        <path d="M9 9h6v6H9ZM9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3" />
+      </symbol>
+      <symbol id="cloud" viewBox="0 0 24 24">
+        <path d="M7 19a5 5 0 0 1-1-10 7 7 0 0 1 13 2 4 4 0 0 1 0 8z" />
+      </symbol>
+    </svg>
+    <header>
+      <div class="wrap bar">
+        <div class="logo">
+          <b
+            ><svg><use href="#wave" /></svg></b
+          >Voice Studio
+        </div>
+        <nav>
+          <a class="active" href="/" aria-current="page"
+            ><svg><use href="#mic" /></svg>配音工作台</a
+          ><a href="/video" target="_blank" rel="noopener"
+            ><svg><use href="#film" /></svg>视频旁白</a
+          >
+        </nav>
+        <span id="modelState" class="connection"></span>
+        <button id="keys">
+          <svg><use href="#gear" /></svg>接口设置
+        </button>
+      </div>
+    </header>
+    <main class="wrap">
+      <div class="grid">
+        <section class="card editor">
+          <div class="bar">
+            <h2>
+              <svg><use href="#text" /></svg>配音文本
+            </h2>
+            <button id="example">
+              <svg><use href="#shine" /></svg>示例文案
+            </button>
+            <button id="import">
+              <svg><use href="#add" /></svg>导入文本
+            </button>
+            <input hidden type="file" id="file" accept=".txt,.md,text/plain" />
+          </div>
+          <textarea
+            id="script"
+            spellcheck="false"
+            placeholder="在这里输入或粘贴配音文本，换行可以分句…"
+            aria-label="配音文本"
+          ></textarea>
+          <div class="bar foot">
+            <button id="clear">
+              <svg><use href="#del" /></svg>清空
+            </button>
+            <span id="count"></span><span id="estimate"></span>
+          </div>
+        </section>
+        <section class="card settings">
+          <div class="bar">
+            <h2>
+              <svg><use href="#sliders" /></svg>配音设置
+            </h2>
+            <button id="reset">
+              <svg><use href="#reset" /></svg>重置
+            </button>
+          </div>
+          <div class="field">
+            <label for="engine">合成引擎</label>
+            <div class="select">
+              <svg class="leading"><use id="typeIcon" href="#cpu" /></svg>
+              <select id="engine">
+                <option value="local">本地模型 · Qwen3-TTS</option>
+                <option value="volc">火山引擎 · 豆包语音 2.0</option>
+                <option value="silicon">硅基流动 · CosyVoice2</option></select
+              ><svg><use href="#chev" /></svg>
+            </div>
+            <button id="cloudNote" hidden></button>
+          </div>
+          <div class="field">
+            <div class="bar">
+              <span>选择音色</span
+              ><button id="sample">
+                <svg><use href="#play" /></svg>试听音色
+              </button>
+            </div>
+            <div id="voices" role="group" aria-label="选择音色"></div>
+          </div>
+          <div class="field" id="moodField">
+            <label for="mood">朗读语气</label>
+            <div class="select">
+              <select id="mood"></select
+              ><svg><use href="#chev" /></svg>
+            </div>
+          </div>
+          <div class="field adjust">
+            <label for="tempo">语速</label
+            ><input type="range" id="tempo" min="80" max="120" step="5" value="100" /><output
+              for="tempo"
+            ></output>
+          </div>
+          <div class="field adjust" id="pauseField">
+            <label for="gap">句间停顿</label
+            ><input type="range" id="gap" min="0" max="1500" step="50" value="300" /><output
+              for="gap"
+            ></output>
+          </div>
+          <div class="generate">
+            <button id="make" class="primary">
+              <svg><use href="#wave" /></svg>生成配音
+            </button>
+            <div id="status" role="status" hidden></div>
+          </div>
+        </section>
+        <section class="card player">
+          <div class="bar">
+            <h2 id="track">音频试听</h2>
+            <div class="downloads">
+              <button id="download" aria-haspopup="true" aria-expanded="false">
+                <svg><use href="#down" /></svg>下载音频<svg><use href="#chev" /></svg>
+              </button>
+              <div id="menu" hidden></div>
+            </div>
+          </div>
+          <div id="details"></div>
+          <div class="bar transport">
+            <button id="toggle" aria-label="播放">
+              <svg><use href="#play" /></svg>
+            </button>
+            <div class="seek">
+              <canvas id="waveform"></canvas
+              ><input
+                id="position"
+                type="range"
+                min="0"
+                max="1000"
+                value="0"
+                aria-label="播放位置"
+              />
+            </div>
+          </div>
+          <div class="times"><time id="elapsed">00:00</time><time id="duration">00:00</time></div>
+          <audio id="audio" preload="metadata"></audio><audio id="preview"></audio>
+        </section>
+      </div>
+      <section class="card history">
+        <div class="bar">
+          <h2>
+            <svg><use href="#history" /></svg>生成记录
+          </h2>
+          <button id="more">查看全部</button>
+        </div>
+        <div id="list"></div>
+      </section>
+    </main>
+    <dialog id="config">
+      <form id="configForm" autocomplete="off">
+        <div class="bar">
+          <h2>接口设置</h2>
+          <button type="button" id="cancel" aria-label="关闭">
+            <svg><use href="#close" /></svg>
+          </button>
+        </div>
+        <p>本地模型无需密钥。云端密钥只在当前页面使用，刷新或关闭后清除。</p>
+        <label for="volc">火山引擎 · 豆包语音 2.0</label
+        ><input id="volc" type="password" autocomplete="off" placeholder="输入火山语音 API Key" />
+        <label for="silicon">硅基流动 · CosyVoice2</label
+        ><input
+          id="silicon"
+          type="password"
+          autocomplete="off"
+          placeholder="输入硅基流动 API Key"
+        />
+        <button type="submit" class="primary">应用设置</button>
+      </form>
+    </dialog>
+    <div id="toast" role="status" hidden></div>
+  </body>
+</html>

@@ -1,0 +1,4322 @@
+[
+  {
+    "id": "learn",
+    "voice": "peach",
+    "text": "点一点，听一听，跟着我说吧！"
+  },
+  {
+    "id": "find",
+    "voice": "peach",
+    "text": "听一听，找一找。"
+  },
+  {
+    "id": "again",
+    "voice": "peach",
+    "text": "再听一次。"
+  },
+  {
+    "id": "record",
+    "voice": "peach",
+    "text": "听完，点麦克风，给故事配音吧！"
+  },
+  {
+    "id": "done",
+    "voice": "peach",
+    "text": "太棒啦！你找到了小星星！"
+  },
+  {
+    "id": "read",
+    "voice": "peach",
+    "text": "点小喇叭，听故事。点箭头，翻一页。"
+  },
+  {
+    "id": "start",
+    "voice": "peach",
+    "text": "点一座小岛，出发吧！"
+  },
+  {
+    "id": "trail",
+    "voice": "peach",
+    "text": "选一个好朋友，开始闯关吧！"
+  },
+  {
+    "id": "meet",
+    "voice": "peach",
+    "text": "点点图片，听听它叫什么。"
+  },
+  {
+    "id": "echo",
+    "voice": "peach",
+    "text": "跟我说，说完点对勾。"
+  },
+  {
+    "id": "echoLine",
+    "voice": "peach",
+    "text": "再来试试这句话。"
+  },
+  {
+    "id": "match",
+    "voice": "peach",
+    "text": "看图片，听一听，选出正确的单词。"
+  },
+  {
+    "id": "letter",
+    "voice": "peach",
+    "text": "从绿点开始，描一描这个字母。"
+  },
+  {
+    "id": "stroke",
+    "voice": "peach",
+    "text": "真棒！接着从绿点画。"
+  },
+  {
+    "id": "shadow",
+    "voice": "peach",
+    "text": "找一找，它的影子在哪儿？"
+  },
+  {
+    "id": "memory",
+    "voice": "peach",
+    "text": "翻一翻，把相同的图片配成对。"
+  },
+  {
+    "id": "puzzle",
+    "voice": "peach",
+    "text": "点一块拼图，再点它的家。"
+  },
+  {
+    "id": "balloons",
+    "voice": "peach",
+    "text": "点破三个有它的气球。"
+  },
+  {
+    "id": "hide",
+    "voice": "peach",
+    "text": "看好它，别跟丢了哦！"
+  },
+  {
+    "id": "seek",
+    "voice": "peach",
+    "text": "猜猜，它躲在哪里？"
+  },
+  {
+    "id": "train",
+    "voice": "peach",
+    "text": "看一看，小火车还缺谁？"
+  },
+  {
+    "id": "cloud",
+    "voice": "peach",
+    "text": "动动小手，把云朵擦开吧！"
+  },
+  {
+    "id": "drum",
+    "voice": "peach",
+    "text": "听我敲几下，你也敲几下。"
+  },
+  {
+    "id": "yourTurn",
+    "voice": "peach",
+    "text": "轮到你敲鼓啦！"
+  },
+  {
+    "id": "gameMenu",
+    "voice": "peach",
+    "text": "选一个你想玩的游戏吧！"
+  },
+  {
+    "id": "wordDone",
+    "voice": "peach",
+    "text": "太棒了！你拿到了一枚小奖章！"
+  },
+  {
+    "id": "next",
+    "voice": "peach",
+    "text": "点橙色的箭头，继续吧。"
+  },
+  {
+    "id": "hint",
+    "voice": "peach",
+    "text": "跟着绿点，点一下旁边的白点，也可以哦。"
+  },
+  {
+    "id": "afterEcho",
+    "voice": "peach",
+    "text": "说完了，就点橙色的对勾吧。"
+  },
+  {
+    "id": "abcMeet",
+    "voice": "peach",
+    "text": "点一点字母，跟着读。再点一点图片，听单词。"
+  },
+  {
+    "id": "abcBig",
+    "voice": "peach",
+    "text": "听一听，找出大写字母。"
+  },
+  {
+    "id": "abcSmall",
+    "voice": "peach",
+    "text": "给大写字母找一个小写朋友。"
+  },
+  {
+    "id": "abcDone",
+    "voice": "peach",
+    "text": "真棒！又学会了一个字母。"
+  },
+  {
+    "id": "quest-pets-0-0",
+    "voice": "peach",
+    "text": "哪只是小猫？"
+  },
+  {
+    "id": "quest-pets-0-1",
+    "voice": "peach",
+    "text": "把小鱼放进碗里。"
+  },
+  {
+    "id": "quest-pets-0-2",
+    "voice": "peach",
+    "text": "摸摸小猫的头。"
+  },
+  {
+    "id": "quest-pets-1-0",
+    "voice": "peach",
+    "text": "找找小狗。"
+  },
+  {
+    "id": "quest-pets-1-1",
+    "voice": "peach",
+    "text": "把球抛给小狗。"
+  },
+  {
+    "id": "quest-pets-1-2",
+    "voice": "peach",
+    "text": "再接一个。"
+  },
+  {
+    "id": "quest-pets-1-3",
+    "voice": "peach",
+    "text": "把球放回篮子。"
+  },
+  {
+    "id": "quest-pets-2-0",
+    "voice": "peach",
+    "text": "找齐三只小鸭。"
+  },
+  {
+    "id": "quest-pets-2-1",
+    "voice": "peach",
+    "text": "带鸭妈妈去荷叶边。"
+  },
+  {
+    "id": "quest-pets-3-0",
+    "voice": "peach",
+    "text": "跳到有萝卜的石头上。"
+  },
+  {
+    "id": "quest-pets-3-1",
+    "voice": "peach",
+    "text": "跟着萝卜跳。"
+  },
+  {
+    "id": "quest-pets-3-2",
+    "voice": "peach",
+    "text": "跳到对岸去。"
+  },
+  {
+    "id": "quest-fruit-0-0",
+    "voice": "peach",
+    "text": "摘三个苹果放进篮子。"
+  },
+  {
+    "id": "quest-fruit-0-1",
+    "voice": "peach",
+    "text": "把苹果送给小马。"
+  },
+  {
+    "id": "quest-fruit-1-0",
+    "voice": "peach",
+    "text": "挑出香蕉。"
+  },
+  {
+    "id": "quest-fruit-1-1",
+    "voice": "peach",
+    "text": "往下剥香蕉皮。"
+  },
+  {
+    "id": "quest-fruit-1-2",
+    "voice": "peach",
+    "text": "喂小熊吃香蕉。"
+  },
+  {
+    "id": "quest-fruit-2-0",
+    "voice": "peach",
+    "text": "挑一个橙子。"
+  },
+  {
+    "id": "quest-fruit-2-1",
+    "voice": "peach",
+    "text": "转转橙子，挤出果汁。"
+  },
+  {
+    "id": "quest-fruit-2-2",
+    "voice": "peach",
+    "text": "把果汁递给小兔。"
+  },
+  {
+    "id": "quest-fruit-3-0",
+    "voice": "peach",
+    "text": "摘三颗红草莓。"
+  },
+  {
+    "id": "quest-fruit-3-1",
+    "voice": "peach",
+    "text": "把草莓放上蛋糕。"
+  },
+  {
+    "id": "quest-toys-0-0",
+    "voice": "peach",
+    "text": "找到彩色球。"
+  },
+  {
+    "id": "quest-toys-0-1",
+    "voice": "peach",
+    "text": "把球投进篮筐。"
+  },
+  {
+    "id": "quest-toys-0-2",
+    "voice": "peach",
+    "text": "篮筐换边啦。"
+  },
+  {
+    "id": "quest-toys-1-0",
+    "voice": "peach",
+    "text": "给汽车装上轮子。"
+  },
+  {
+    "id": "quest-toys-1-1",
+    "voice": "peach",
+    "text": "点亮绿灯。"
+  },
+  {
+    "id": "quest-toys-1-2",
+    "voice": "peach",
+    "text": "开到终点。"
+  },
+  {
+    "id": "quest-toys-2-0",
+    "voice": "peach",
+    "text": "给小熊戴蝴蝶结。"
+  },
+  {
+    "id": "quest-toys-2-1",
+    "voice": "peach",
+    "text": "抱一抱小熊。"
+  },
+  {
+    "id": "quest-toys-2-2",
+    "voice": "peach",
+    "text": "盖好小被子。"
+  },
+  {
+    "id": "quest-toys-3-0",
+    "voice": "peach",
+    "text": "给风筝系上蝴蝶结。"
+  },
+  {
+    "id": "quest-toys-3-1",
+    "voice": "peach",
+    "text": "带风筝飞过星星。"
+  },
+  {
+    "id": "quest-toys-3-2",
+    "voice": "peach",
+    "text": "飞到彩虹上。"
+  },
+  {
+    "id": "quest-sea-0-0",
+    "voice": "peach",
+    "text": "带小鱼穿过泡泡。"
+  },
+  {
+    "id": "quest-sea-0-1",
+    "voice": "peach",
+    "text": "游到鱼群里。"
+  },
+  {
+    "id": "quest-sea-1-0",
+    "voice": "peach",
+    "text": "找找大鲸鱼。"
+  },
+  {
+    "id": "quest-sea-1-1",
+    "voice": "peach",
+    "text": "按住鲸鱼，喷出水柱。"
+  },
+  {
+    "id": "quest-sea-1-2",
+    "voice": "peach",
+    "text": "点亮水花里的星星。"
+  },
+  {
+    "id": "quest-sea-2-0",
+    "voice": "peach",
+    "text": "让螃蟹走到贝壳边。"
+  },
+  {
+    "id": "quest-sea-2-1",
+    "voice": "peach",
+    "text": "换个方向捡贝壳。"
+  },
+  {
+    "id": "quest-sea-2-2",
+    "voice": "peach",
+    "text": "把贝壳送回珊瑚丛。"
+  },
+  {
+    "id": "quest-sea-3-0",
+    "voice": "peach",
+    "text": "看好海星，翻开贝壳。"
+  },
+  {
+    "id": "quest-sea-3-1",
+    "voice": "peach",
+    "text": "把海星送回海底。"
+  },
+  {
+    "id": "quest-farm-0-0",
+    "voice": "peach",
+    "text": "给奶牛喂青草。"
+  },
+  {
+    "id": "quest-farm-0-1",
+    "voice": "peach",
+    "text": "点点奶牛，把桶装满。"
+  },
+  {
+    "id": "quest-farm-0-2",
+    "voice": "peach",
+    "text": "把牛奶倒进杯子。"
+  },
+  {
+    "id": "quest-farm-1-0",
+    "voice": "peach",
+    "text": "谁是小绵羊？"
+  },
+  {
+    "id": "quest-farm-1-1",
+    "voice": "peach",
+    "text": "梳一梳羊毛。"
+  },
+  {
+    "id": "quest-farm-1-2",
+    "voice": "peach",
+    "text": "把毛线球收进篮子。"
+  },
+  {
+    "id": "quest-farm-2-0",
+    "voice": "peach",
+    "text": "拿海绵给小猪洗澡。"
+  },
+  {
+    "id": "quest-farm-2-1",
+    "voice": "peach",
+    "text": "擦掉身上的泥。"
+  },
+  {
+    "id": "quest-farm-2-2",
+    "voice": "peach",
+    "text": "冲掉泡泡。"
+  },
+  {
+    "id": "quest-farm-3-0",
+    "voice": "peach",
+    "text": "给小马吃胡萝卜。"
+  },
+  {
+    "id": "quest-farm-3-1",
+    "voice": "peach",
+    "text": "点小马跳过栅栏。"
+  },
+  {
+    "id": "quest-farm-3-2",
+    "voice": "peach",
+    "text": "再跳一次。"
+  },
+  {
+    "id": "quest-farm-3-3",
+    "voice": "peach",
+    "text": "跑过终点线。"
+  },
+  {
+    "id": "quest-town-0-0",
+    "voice": "peach",
+    "text": "小猫上车。"
+  },
+  {
+    "id": "quest-town-0-1",
+    "voice": "peach",
+    "text": "小狗上车。"
+  },
+  {
+    "id": "quest-town-0-2",
+    "voice": "peach",
+    "text": "小兔上车。"
+  },
+  {
+    "id": "quest-town-0-3",
+    "voice": "peach",
+    "text": "点巴士出发。"
+  },
+  {
+    "id": "quest-town-1-0",
+    "voice": "peach",
+    "text": "向上滑，让飞机起飞。"
+  },
+  {
+    "id": "quest-town-1-1",
+    "voice": "peach",
+    "text": "穿过两个光圈。"
+  },
+  {
+    "id": "quest-town-1-2",
+    "voice": "peach",
+    "text": "降落到跑道上。"
+  },
+  {
+    "id": "quest-town-2-0",
+    "voice": "peach",
+    "text": "找到小船。"
+  },
+  {
+    "id": "quest-town-2-1",
+    "voice": "peach",
+    "text": "跟着亮光，左右划船。"
+  },
+  {
+    "id": "quest-town-2-2",
+    "voice": "peach",
+    "text": "划到灯塔边。"
+  },
+  {
+    "id": "quest-town-3-0",
+    "voice": "peach",
+    "text": "把香蕉装上火车。"
+  },
+  {
+    "id": "quest-town-3-1",
+    "voice": "peach",
+    "text": "再装上苹果。"
+  },
+  {
+    "id": "quest-town-3-2",
+    "voice": "peach",
+    "text": "最后装上橙子。"
+  },
+  {
+    "id": "quest-town-3-3",
+    "voice": "peach",
+    "text": "点火车头出发。"
+  },
+  {
+    "id": "quest-garden-0-0",
+    "voice": "peach",
+    "text": "种下一颗种子。"
+  },
+  {
+    "id": "quest-garden-0-1",
+    "voice": "peach",
+    "text": "给小树浇水。"
+  },
+  {
+    "id": "quest-garden-0-2",
+    "voice": "peach",
+    "text": "请太阳出来。"
+  },
+  {
+    "id": "quest-garden-1-0",
+    "voice": "peach",
+    "text": "找回三片粉色花瓣。"
+  },
+  {
+    "id": "quest-garden-1-1",
+    "voice": "peach",
+    "text": "点花心，让花开放。"
+  },
+  {
+    "id": "quest-garden-1-2",
+    "voice": "peach",
+    "text": "带蝴蝶来闻花香。"
+  },
+  {
+    "id": "quest-garden-2-0",
+    "voice": "peach",
+    "text": "喂毛毛虫吃叶子。"
+  },
+  {
+    "id": "quest-garden-2-1",
+    "voice": "peach",
+    "text": "轻轻敲开茧。"
+  },
+  {
+    "id": "quest-garden-2-2",
+    "voice": "peach",
+    "text": "飞去找花朵。"
+  },
+  {
+    "id": "quest-garden-3-0",
+    "voice": "peach",
+    "text": "把雨云移到蘑菇上。"
+  },
+  {
+    "id": "quest-garden-3-1",
+    "voice": "peach",
+    "text": "点雨云，让蘑菇长大。"
+  },
+  {
+    "id": "quest-garden-3-2",
+    "voice": "peach",
+    "text": "帮小鸡躲雨。"
+  },
+  {
+    "id": "quest-bake-0-0",
+    "voice": "peach",
+    "text": "揉一揉面团。"
+  },
+  {
+    "id": "quest-bake-0-1",
+    "voice": "peach",
+    "text": "送进烤箱。"
+  },
+  {
+    "id": "quest-bake-0-2",
+    "voice": "peach",
+    "text": "抹上草莓酱。"
+  },
+  {
+    "id": "quest-bake-1-0",
+    "voice": "peach",
+    "text": "找到牛奶盒。"
+  },
+  {
+    "id": "quest-bake-1-1",
+    "voice": "peach",
+    "text": "按住牛奶盒倒满一杯。"
+  },
+  {
+    "id": "quest-bake-1-2",
+    "voice": "peach",
+    "text": "把牛奶送给小猫。"
+  },
+  {
+    "id": "quest-bake-2-0",
+    "voice": "peach",
+    "text": "把鸡蛋放进窝里。"
+  },
+  {
+    "id": "quest-bake-2-1",
+    "voice": "peach",
+    "text": "轻轻敲一敲蛋壳。"
+  },
+  {
+    "id": "quest-bake-2-2",
+    "voice": "peach",
+    "text": "带小鸡去找伙伴。"
+  },
+  {
+    "id": "quest-bake-3-0",
+    "voice": "peach",
+    "text": "给蛋糕放上草莓。"
+  },
+  {
+    "id": "quest-bake-3-1",
+    "voice": "peach",
+    "text": "插上生日蜡烛。"
+  },
+  {
+    "id": "quest-bake-3-2",
+    "voice": "peach",
+    "text": "划一下，吹灭蜡烛。"
+  },
+  {
+    "id": "quest-bake-3-3",
+    "voice": "peach",
+    "text": "和小熊分享蛋糕。"
+  },
+  {
+    "id": "quest-zoo-0-0",
+    "voice": "peach",
+    "text": "找找狮子。"
+  },
+  {
+    "id": "quest-zoo-0-1",
+    "voice": "peach",
+    "text": "给狮子戴上王冠。"
+  },
+  {
+    "id": "quest-zoo-1-0",
+    "voice": "peach",
+    "text": "找找老虎。"
+  },
+  {
+    "id": "quest-zoo-1-1",
+    "voice": "peach",
+    "text": "带老虎跳过圆环。"
+  },
+  {
+    "id": "quest-zoo-2-0",
+    "voice": "peach",
+    "text": "找找斑马。"
+  },
+  {
+    "id": "quest-zoo-2-1",
+    "voice": "peach",
+    "text": "搓一搓，洗掉泥点。"
+  },
+  {
+    "id": "quest-zoo-3-0",
+    "voice": "peach",
+    "text": "找找长颈鹿。"
+  },
+  {
+    "id": "quest-zoo-3-1",
+    "voice": "peach",
+    "text": "把叶子喂给长颈鹿。"
+  },
+  {
+    "id": "quest-jungle-0-0",
+    "voice": "peach",
+    "text": "找找大象。"
+  },
+  {
+    "id": "quest-jungle-0-1",
+    "voice": "peach",
+    "text": "按住大象喷水。"
+  },
+  {
+    "id": "quest-jungle-1-0",
+    "voice": "peach",
+    "text": "找找猴子。"
+  },
+  {
+    "id": "quest-jungle-1-1",
+    "voice": "peach",
+    "text": "给猴子送香蕉。"
+  },
+  {
+    "id": "quest-jungle-2-0",
+    "voice": "peach",
+    "text": "找找熊猫。"
+  },
+  {
+    "id": "quest-jungle-2-1",
+    "voice": "peach",
+    "text": "按住熊猫，抱一抱。"
+  },
+  {
+    "id": "quest-jungle-3-0",
+    "voice": "peach",
+    "text": "找找考拉。"
+  },
+  {
+    "id": "quest-jungle-3-1",
+    "voice": "peach",
+    "text": "把考拉送到树上。"
+  },
+  {
+    "id": "quest-woods-0-0",
+    "voice": "peach",
+    "text": "找找狐狸。"
+  },
+  {
+    "id": "quest-woods-0-1",
+    "voice": "peach",
+    "text": "带狐狸去摘星星。"
+  },
+  {
+    "id": "quest-woods-1-0",
+    "voice": "peach",
+    "text": "找找鹿。"
+  },
+  {
+    "id": "quest-woods-1-1",
+    "voice": "peach",
+    "text": "把青草送给小鹿。"
+  },
+  {
+    "id": "quest-woods-2-0",
+    "voice": "peach",
+    "text": "找找松鼠。"
+  },
+  {
+    "id": "quest-woods-2-1",
+    "voice": "peach",
+    "text": "向上滑，让松鼠爬树。"
+  },
+  {
+    "id": "quest-woods-3-0",
+    "voice": "peach",
+    "text": "找找猫头鹰。"
+  },
+  {
+    "id": "quest-woods-3-1",
+    "voice": "peach",
+    "text": "带猫头鹰飞过月亮。"
+  },
+  {
+    "id": "quest-coast-0-0",
+    "voice": "peach",
+    "text": "找找海豚。"
+  },
+  {
+    "id": "quest-coast-0-1",
+    "voice": "peach",
+    "text": "带海豚跳圈。"
+  },
+  {
+    "id": "quest-coast-1-0",
+    "voice": "peach",
+    "text": "找找海龟。"
+  },
+  {
+    "id": "quest-coast-1-1",
+    "voice": "peach",
+    "text": "带海龟游过贝壳。"
+  },
+  {
+    "id": "quest-coast-2-0",
+    "voice": "peach",
+    "text": "找找章鱼。"
+  },
+  {
+    "id": "quest-coast-2-1",
+    "voice": "peach",
+    "text": "点破三颗泡泡。"
+  },
+  {
+    "id": "quest-coast-3-0",
+    "voice": "peach",
+    "text": "找找企鹅。"
+  },
+  {
+    "id": "quest-coast-3-1",
+    "voice": "peach",
+    "text": "给企鹅喂鱼。"
+  },
+  {
+    "id": "quest-snacks-0-0",
+    "voice": "peach",
+    "text": "找找冰淇淋。"
+  },
+  {
+    "id": "quest-snacks-0-1",
+    "voice": "peach",
+    "text": "给冰淇淋加上草莓。"
+  },
+  {
+    "id": "quest-snacks-1-0",
+    "voice": "peach",
+    "text": "找找果汁。"
+  },
+  {
+    "id": "quest-snacks-1-1",
+    "voice": "peach",
+    "text": "把果汁递给小熊。"
+  },
+  {
+    "id": "quest-snacks-2-0",
+    "voice": "peach",
+    "text": "找找饼干。"
+  },
+  {
+    "id": "quest-snacks-2-1",
+    "voice": "peach",
+    "text": "把三块饼干放进篮子。"
+  },
+  {
+    "id": "quest-snacks-3-0",
+    "voice": "peach",
+    "text": "找找奶酪。"
+  },
+  {
+    "id": "quest-snacks-3-1",
+    "voice": "peach",
+    "text": "把奶酪放在面包上。"
+  },
+  {
+    "id": "quest-veggies-0-0",
+    "voice": "peach",
+    "text": "找找胡萝卜。"
+  },
+  {
+    "id": "quest-veggies-0-1",
+    "voice": "peach",
+    "text": "向上拔出胡萝卜。"
+  },
+  {
+    "id": "quest-veggies-1-0",
+    "voice": "peach",
+    "text": "找找西红柿。"
+  },
+  {
+    "id": "quest-veggies-1-1",
+    "voice": "peach",
+    "text": "采三个西红柿装进篮子。"
+  },
+  {
+    "id": "quest-veggies-2-0",
+    "voice": "peach",
+    "text": "找找玉米。"
+  },
+  {
+    "id": "quest-veggies-2-1",
+    "voice": "peach",
+    "text": "把玉米送给小鸡。"
+  },
+  {
+    "id": "quest-veggies-3-0",
+    "voice": "peach",
+    "text": "找找土豆。"
+  },
+  {
+    "id": "quest-veggies-3-1",
+    "voice": "peach",
+    "text": "搓掉土豆上的泥。"
+  },
+  {
+    "id": "quest-sky-0-0",
+    "voice": "peach",
+    "text": "找找太阳。"
+  },
+  {
+    "id": "quest-sky-0-1",
+    "voice": "peach",
+    "text": "把太阳向上推。"
+  },
+  {
+    "id": "quest-sky-1-0",
+    "voice": "peach",
+    "text": "找找月亮。"
+  },
+  {
+    "id": "quest-sky-1-1",
+    "voice": "peach",
+    "text": "点亮三颗星星。"
+  },
+  {
+    "id": "quest-sky-2-0",
+    "voice": "peach",
+    "text": "找找云朵。"
+  },
+  {
+    "id": "quest-sky-2-1",
+    "voice": "peach",
+    "text": "带云朵飘过小山。"
+  },
+  {
+    "id": "quest-sky-3-0",
+    "voice": "peach",
+    "text": "找找彩虹。"
+  },
+  {
+    "id": "quest-sky-3-1",
+    "voice": "peach",
+    "text": "带蝴蝶飞过彩虹。"
+  },
+  {
+    "id": "quest-weather-0-0",
+    "voice": "peach",
+    "text": "找找雨伞。"
+  },
+  {
+    "id": "quest-weather-0-1",
+    "voice": "peach",
+    "text": "把雨伞举到兔子头顶。"
+  },
+  {
+    "id": "quest-weather-1-0",
+    "voice": "peach",
+    "text": "找找雨。"
+  },
+  {
+    "id": "quest-weather-1-1",
+    "voice": "peach",
+    "text": "把雨云送到花朵上方。"
+  },
+  {
+    "id": "quest-weather-2-0",
+    "voice": "peach",
+    "text": "找找雪。"
+  },
+  {
+    "id": "quest-weather-2-1",
+    "voice": "peach",
+    "text": "接三朵雪花放进小桶。"
+  },
+  {
+    "id": "quest-weather-3-0",
+    "voice": "peach",
+    "text": "找找风。"
+  },
+  {
+    "id": "quest-weather-3-1",
+    "voice": "peach",
+    "text": "让风吹过三片树叶。"
+  },
+  {
+    "id": "quest-clothes-0-0",
+    "voice": "peach",
+    "text": "找找帽子。"
+  },
+  {
+    "id": "quest-clothes-0-1",
+    "voice": "peach",
+    "text": "给小熊戴上帽子。"
+  },
+  {
+    "id": "quest-clothes-1-0",
+    "voice": "peach",
+    "text": "找找鞋子。"
+  },
+  {
+    "id": "quest-clothes-1-1",
+    "voice": "peach",
+    "text": "找到一样的鞋子。"
+  },
+  {
+    "id": "quest-clothes-2-0",
+    "voice": "peach",
+    "text": "找找袜子。"
+  },
+  {
+    "id": "quest-clothes-2-1",
+    "voice": "peach",
+    "text": "找到一样的袜子。"
+  },
+  {
+    "id": "quest-clothes-3-0",
+    "voice": "peach",
+    "text": "找找连衣裙。"
+  },
+  {
+    "id": "quest-clothes-3-1",
+    "voice": "peach",
+    "text": "把裙子送给娃娃。"
+  },
+  {
+    "id": "quest-house-0-0",
+    "voice": "peach",
+    "text": "找找床。"
+  },
+  {
+    "id": "quest-house-0-1",
+    "voice": "peach",
+    "text": "把小熊送到床上。"
+  },
+  {
+    "id": "quest-house-1-0",
+    "voice": "peach",
+    "text": "找找椅子。"
+  },
+  {
+    "id": "quest-house-1-1",
+    "voice": "peach",
+    "text": "把娃娃抱到椅子上。"
+  },
+  {
+    "id": "quest-house-2-0",
+    "voice": "peach",
+    "text": "找找桌子。"
+  },
+  {
+    "id": "quest-house-2-1",
+    "voice": "peach",
+    "text": "把碗放到桌上。"
+  },
+  {
+    "id": "quest-house-3-0",
+    "voice": "peach",
+    "text": "找找台灯。"
+  },
+  {
+    "id": "quest-house-3-1",
+    "voice": "peach",
+    "text": "按住台灯，点亮房间。"
+  },
+  {
+    "id": "quest-school-0-0",
+    "voice": "peach",
+    "text": "找找书。"
+  },
+  {
+    "id": "quest-school-0-1",
+    "voice": "peach",
+    "text": "把书放进书包。"
+  },
+  {
+    "id": "quest-school-1-0",
+    "voice": "peach",
+    "text": "找找铅笔。"
+  },
+  {
+    "id": "quest-school-1-1",
+    "voice": "peach",
+    "text": "带铅笔连起星星。"
+  },
+  {
+    "id": "quest-school-2-0",
+    "voice": "peach",
+    "text": "找找书包。"
+  },
+  {
+    "id": "quest-school-2-1",
+    "voice": "peach",
+    "text": "把三支铅笔装进书包。"
+  },
+  {
+    "id": "quest-school-3-0",
+    "voice": "peach",
+    "text": "找找尺子。"
+  },
+  {
+    "id": "quest-school-3-1",
+    "voice": "peach",
+    "text": "把尺子放进书包。"
+  },
+  {
+    "id": "quest-music-0-0",
+    "voice": "peach",
+    "text": "找找小提琴。"
+  },
+  {
+    "id": "quest-music-0-1",
+    "voice": "peach",
+    "text": "左右滑动，拉小提琴。"
+  },
+  {
+    "id": "quest-music-1-0",
+    "voice": "peach",
+    "text": "找找木琴。"
+  },
+  {
+    "id": "quest-music-1-1",
+    "voice": "peach",
+    "text": "敲三下木琴。"
+  },
+  {
+    "id": "quest-music-2-0",
+    "voice": "peach",
+    "text": "找找鼓。"
+  },
+  {
+    "id": "quest-music-2-1",
+    "voice": "peach",
+    "text": "敲三下小鼓。"
+  },
+  {
+    "id": "quest-music-3-0",
+    "voice": "peach",
+    "text": "找找吉他。"
+  },
+  {
+    "id": "quest-music-3-1",
+    "voice": "peach",
+    "text": "向下滑，弹吉他。"
+  },
+  {
+    "id": "quest-playroom-0-0",
+    "voice": "peach",
+    "text": "找找悠悠球。"
+  },
+  {
+    "id": "quest-playroom-0-1",
+    "voice": "peach",
+    "text": "转一转悠悠球。"
+  },
+  {
+    "id": "quest-playroom-1-0",
+    "voice": "peach",
+    "text": "找找机器人。"
+  },
+  {
+    "id": "quest-playroom-1-1",
+    "voice": "peach",
+    "text": "按住给机器人充电。"
+  },
+  {
+    "id": "quest-playroom-2-0",
+    "voice": "peach",
+    "text": "找找娃娃。"
+  },
+  {
+    "id": "quest-playroom-2-1",
+    "voice": "peach",
+    "text": "按住娃娃抱一抱。"
+  },
+  {
+    "id": "quest-playroom-3-0",
+    "voice": "peach",
+    "text": "找找拼图。"
+  },
+  {
+    "id": "quest-playroom-3-1",
+    "voice": "peach",
+    "text": "把拼图送到它的影子里。"
+  },
+  {
+    "id": "quest-palace-0-0",
+    "voice": "peach",
+    "text": "找找女王。"
+  },
+  {
+    "id": "quest-palace-0-1",
+    "voice": "peach",
+    "text": "把花送给女王。"
+  },
+  {
+    "id": "quest-palace-1-0",
+    "voice": "peach",
+    "text": "找找国王。"
+  },
+  {
+    "id": "quest-palace-1-1",
+    "voice": "peach",
+    "text": "送国王回城堡。"
+  },
+  {
+    "id": "quest-palace-2-0",
+    "voice": "peach",
+    "text": "找找王冠。"
+  },
+  {
+    "id": "quest-palace-2-1",
+    "voice": "peach",
+    "text": "擦亮王冠。"
+  },
+  {
+    "id": "quest-palace-3-0",
+    "voice": "peach",
+    "text": "找找城堡。"
+  },
+  {
+    "id": "quest-palace-3-1",
+    "voice": "peach",
+    "text": "把小旗插到城堡上。"
+  },
+  {
+    "id": "quest-nature-0-0",
+    "voice": "peach",
+    "text": "找找树叶。"
+  },
+  {
+    "id": "quest-nature-0-1",
+    "voice": "peach",
+    "text": "带树叶飘过花朵。"
+  },
+  {
+    "id": "quest-nature-1-0",
+    "voice": "peach",
+    "text": "找找鸟巢。"
+  },
+  {
+    "id": "quest-nature-1-1",
+    "voice": "peach",
+    "text": "把鸟蛋放回鸟巢。"
+  },
+  {
+    "id": "quest-nature-2-0",
+    "voice": "peach",
+    "text": "找找石头。"
+  },
+  {
+    "id": "quest-nature-2-1",
+    "voice": "peach",
+    "text": "带兔子跳过石头。"
+  },
+  {
+    "id": "quest-nature-3-0",
+    "voice": "peach",
+    "text": "找找蜜蜂。"
+  },
+  {
+    "id": "quest-nature-3-1",
+    "voice": "peach",
+    "text": "带蜜蜂飞到花朵上。"
+  },
+  {
+    "id": "quest-kitchen-0-0",
+    "voice": "peach",
+    "text": "找找篮子。"
+  },
+  {
+    "id": "quest-kitchen-0-1",
+    "voice": "peach",
+    "text": "把三个苹果放进篮子。"
+  },
+  {
+    "id": "quest-kitchen-1-0",
+    "voice": "peach",
+    "text": "找找杯子。"
+  },
+  {
+    "id": "quest-kitchen-1-1",
+    "voice": "peach",
+    "text": "把杯子放到桌上。"
+  },
+  {
+    "id": "quest-kitchen-2-0",
+    "voice": "peach",
+    "text": "找找勺子。"
+  },
+  {
+    "id": "quest-kitchen-2-1",
+    "voice": "peach",
+    "text": "转一转勺子。"
+  },
+  {
+    "id": "quest-kitchen-3-0",
+    "voice": "peach",
+    "text": "找找碗。"
+  },
+  {
+    "id": "quest-kitchen-3-1",
+    "voice": "peach",
+    "text": "把勺子放进碗里。"
+  },
+  {
+    "id": "quest-colors-0-0",
+    "voice": "peach",
+    "text": "找找红色。"
+  },
+  {
+    "id": "quest-colors-0-1",
+    "voice": "peach",
+    "text": "找一找红色的东西。"
+  },
+  {
+    "id": "quest-colors-1-0",
+    "voice": "peach",
+    "text": "找找蓝色。"
+  },
+  {
+    "id": "quest-colors-1-1",
+    "voice": "peach",
+    "text": "找一找蓝色的东西。"
+  },
+  {
+    "id": "quest-colors-2-0",
+    "voice": "peach",
+    "text": "找找绿色。"
+  },
+  {
+    "id": "quest-colors-2-1",
+    "voice": "peach",
+    "text": "找一找绿色的东西。"
+  },
+  {
+    "id": "quest-colors-3-0",
+    "voice": "peach",
+    "text": "找找黄色。"
+  },
+  {
+    "id": "quest-colors-3-1",
+    "voice": "peach",
+    "text": "找一找黄色的东西。"
+  },
+  {
+    "id": "hello",
+    "voice": "dacey",
+    "text": "Hi, I'm Dacey! Let's play!"
+  },
+  {
+    "id": "pets",
+    "voice": "dacey",
+    "text": "Animal Friends!"
+  },
+  {
+    "id": "pets-0",
+    "voice": "dacey",
+    "text": "Cat."
+  },
+  {
+    "id": "pets-0-line",
+    "voice": "dacey",
+    "text": "Hello, cat!"
+  },
+  {
+    "id": "letter-pets-0",
+    "voice": "dacey",
+    "text": "C is for cat."
+  },
+  {
+    "id": "pets-1",
+    "voice": "dacey",
+    "text": "Dog."
+  },
+  {
+    "id": "pets-1-line",
+    "voice": "dacey",
+    "text": "Hello, dog!"
+  },
+  {
+    "id": "letter-pets-1",
+    "voice": "dacey",
+    "text": "D is for dog."
+  },
+  {
+    "id": "pets-2",
+    "voice": "dacey",
+    "text": "Duck."
+  },
+  {
+    "id": "pets-2-line",
+    "voice": "dacey",
+    "text": "Look at the duck!"
+  },
+  {
+    "id": "letter-pets-2",
+    "voice": "dacey",
+    "text": "D is for duck."
+  },
+  {
+    "id": "pets-3",
+    "voice": "dacey",
+    "text": "Rabbit."
+  },
+  {
+    "id": "pets-3-line",
+    "voice": "dacey",
+    "text": "The rabbit can hop."
+  },
+  {
+    "id": "letter-pets-3",
+    "voice": "dacey",
+    "text": "R is for rabbit."
+  },
+  {
+    "id": "fruit",
+    "voice": "dacey",
+    "text": "Fruit Town!"
+  },
+  {
+    "id": "fruit-0",
+    "voice": "dacey",
+    "text": "Apple."
+  },
+  {
+    "id": "fruit-0-line",
+    "voice": "dacey",
+    "text": "I like apples."
+  },
+  {
+    "id": "letter-fruit-0",
+    "voice": "dacey",
+    "text": "A is for apple."
+  },
+  {
+    "id": "fruit-1",
+    "voice": "dacey",
+    "text": "Banana."
+  },
+  {
+    "id": "fruit-1-line",
+    "voice": "dacey",
+    "text": "A yellow banana!"
+  },
+  {
+    "id": "letter-fruit-1",
+    "voice": "dacey",
+    "text": "B is for banana."
+  },
+  {
+    "id": "fruit-2",
+    "voice": "dacey",
+    "text": "Orange."
+  },
+  {
+    "id": "fruit-2-line",
+    "voice": "dacey",
+    "text": "I have an orange."
+  },
+  {
+    "id": "letter-fruit-2",
+    "voice": "dacey",
+    "text": "O is for orange."
+  },
+  {
+    "id": "fruit-3",
+    "voice": "dacey",
+    "text": "Strawberry."
+  },
+  {
+    "id": "fruit-3-line",
+    "voice": "dacey",
+    "text": "A red strawberry!"
+  },
+  {
+    "id": "letter-fruit-3",
+    "voice": "dacey",
+    "text": "S is for strawberry."
+  },
+  {
+    "id": "toys",
+    "voice": "dacey",
+    "text": "Toy Castle!"
+  },
+  {
+    "id": "toys-0",
+    "voice": "dacey",
+    "text": "Ball."
+  },
+  {
+    "id": "toys-0-line",
+    "voice": "dacey",
+    "text": "Catch the ball!"
+  },
+  {
+    "id": "letter-toys-0",
+    "voice": "dacey",
+    "text": "B is for ball."
+  },
+  {
+    "id": "toys-1",
+    "voice": "dacey",
+    "text": "Car."
+  },
+  {
+    "id": "toys-1-line",
+    "voice": "dacey",
+    "text": "My car is red."
+  },
+  {
+    "id": "letter-toys-1",
+    "voice": "dacey",
+    "text": "C is for car."
+  },
+  {
+    "id": "toys-2",
+    "voice": "dacey",
+    "text": "Teddy bear."
+  },
+  {
+    "id": "toys-2-line",
+    "voice": "dacey",
+    "text": "Hug the teddy bear."
+  },
+  {
+    "id": "letter-toys-2",
+    "voice": "dacey",
+    "text": "T is for teddy bear."
+  },
+  {
+    "id": "toys-3",
+    "voice": "dacey",
+    "text": "Kite."
+  },
+  {
+    "id": "toys-3-line",
+    "voice": "dacey",
+    "text": "My kite can fly!"
+  },
+  {
+    "id": "letter-toys-3",
+    "voice": "dacey",
+    "text": "K is for kite."
+  },
+  {
+    "id": "sea",
+    "voice": "dacey",
+    "text": "Under the Sea!"
+  },
+  {
+    "id": "sea-0",
+    "voice": "dacey",
+    "text": "Fish."
+  },
+  {
+    "id": "sea-0-line",
+    "voice": "dacey",
+    "text": "The fish can swim."
+  },
+  {
+    "id": "letter-sea-0",
+    "voice": "dacey",
+    "text": "F is for fish."
+  },
+  {
+    "id": "sea-1",
+    "voice": "dacey",
+    "text": "Whale."
+  },
+  {
+    "id": "sea-1-line",
+    "voice": "dacey",
+    "text": "What a big whale!"
+  },
+  {
+    "id": "letter-sea-1",
+    "voice": "dacey",
+    "text": "W is for whale."
+  },
+  {
+    "id": "sea-2",
+    "voice": "dacey",
+    "text": "Crab."
+  },
+  {
+    "id": "sea-2-line",
+    "voice": "dacey",
+    "text": "I see a crab."
+  },
+  {
+    "id": "letter-sea-2",
+    "voice": "dacey",
+    "text": "C is for crab."
+  },
+  {
+    "id": "sea-3",
+    "voice": "dacey",
+    "text": "Starfish."
+  },
+  {
+    "id": "sea-3-line",
+    "voice": "dacey",
+    "text": "Look at the starfish!"
+  },
+  {
+    "id": "letter-sea-3",
+    "voice": "dacey",
+    "text": "S is for starfish."
+  },
+  {
+    "id": "farm",
+    "voice": "dacey",
+    "text": "Sunny Farm!"
+  },
+  {
+    "id": "farm-0",
+    "voice": "dacey",
+    "text": "Cow."
+  },
+  {
+    "id": "farm-0-line",
+    "voice": "dacey",
+    "text": "The cow says moo."
+  },
+  {
+    "id": "letter-farm-0",
+    "voice": "dacey",
+    "text": "C is for cow."
+  },
+  {
+    "id": "farm-1",
+    "voice": "dacey",
+    "text": "Sheep."
+  },
+  {
+    "id": "farm-1-line",
+    "voice": "dacey",
+    "text": "The sheep is white."
+  },
+  {
+    "id": "letter-farm-1",
+    "voice": "dacey",
+    "text": "S is for sheep."
+  },
+  {
+    "id": "farm-2",
+    "voice": "dacey",
+    "text": "Pig."
+  },
+  {
+    "id": "farm-2-line",
+    "voice": "dacey",
+    "text": "The pig is pink."
+  },
+  {
+    "id": "letter-farm-2",
+    "voice": "dacey",
+    "text": "P is for pig."
+  },
+  {
+    "id": "farm-3",
+    "voice": "dacey",
+    "text": "Horse."
+  },
+  {
+    "id": "farm-3-line",
+    "voice": "dacey",
+    "text": "The horse can run."
+  },
+  {
+    "id": "letter-farm-3",
+    "voice": "dacey",
+    "text": "H is for horse."
+  },
+  {
+    "id": "town",
+    "voice": "dacey",
+    "text": "On the Go!"
+  },
+  {
+    "id": "town-0",
+    "voice": "dacey",
+    "text": "Bus."
+  },
+  {
+    "id": "town-0-line",
+    "voice": "dacey",
+    "text": "Here comes the bus!"
+  },
+  {
+    "id": "letter-town-0",
+    "voice": "dacey",
+    "text": "B is for bus."
+  },
+  {
+    "id": "town-1",
+    "voice": "dacey",
+    "text": "Plane."
+  },
+  {
+    "id": "town-1-line",
+    "voice": "dacey",
+    "text": "Look at the plane!"
+  },
+  {
+    "id": "letter-town-1",
+    "voice": "dacey",
+    "text": "P is for plane."
+  },
+  {
+    "id": "town-2",
+    "voice": "dacey",
+    "text": "Boat."
+  },
+  {
+    "id": "town-2-line",
+    "voice": "dacey",
+    "text": "Row the boat."
+  },
+  {
+    "id": "letter-town-2",
+    "voice": "dacey",
+    "text": "B is for boat."
+  },
+  {
+    "id": "town-3",
+    "voice": "dacey",
+    "text": "Train."
+  },
+  {
+    "id": "town-3-line",
+    "voice": "dacey",
+    "text": "Here comes the train!"
+  },
+  {
+    "id": "letter-town-3",
+    "voice": "dacey",
+    "text": "T is for train."
+  },
+  {
+    "id": "garden",
+    "voice": "dacey",
+    "text": "Magic Garden!"
+  },
+  {
+    "id": "garden-0",
+    "voice": "dacey",
+    "text": "Tree."
+  },
+  {
+    "id": "garden-0-line",
+    "voice": "dacey",
+    "text": "I see a tree."
+  },
+  {
+    "id": "letter-garden-0",
+    "voice": "dacey",
+    "text": "T is for tree."
+  },
+  {
+    "id": "garden-1",
+    "voice": "dacey",
+    "text": "Flower."
+  },
+  {
+    "id": "garden-1-line",
+    "voice": "dacey",
+    "text": "Smell the flower."
+  },
+  {
+    "id": "letter-garden-1",
+    "voice": "dacey",
+    "text": "F is for flower."
+  },
+  {
+    "id": "garden-2",
+    "voice": "dacey",
+    "text": "Butterfly."
+  },
+  {
+    "id": "garden-2-line",
+    "voice": "dacey",
+    "text": "Fly, butterfly!"
+  },
+  {
+    "id": "letter-garden-2",
+    "voice": "dacey",
+    "text": "B is for butterfly."
+  },
+  {
+    "id": "garden-3",
+    "voice": "dacey",
+    "text": "Mushroom."
+  },
+  {
+    "id": "garden-3-line",
+    "voice": "dacey",
+    "text": "A little mushroom!"
+  },
+  {
+    "id": "letter-garden-3",
+    "voice": "dacey",
+    "text": "M is for mushroom."
+  },
+  {
+    "id": "bake",
+    "voice": "dacey",
+    "text": "Breakfast Time!"
+  },
+  {
+    "id": "bake-0",
+    "voice": "dacey",
+    "text": "Bread."
+  },
+  {
+    "id": "bake-0-line",
+    "voice": "dacey",
+    "text": "I like bread."
+  },
+  {
+    "id": "letter-bake-0",
+    "voice": "dacey",
+    "text": "B is for bread."
+  },
+  {
+    "id": "bake-1",
+    "voice": "dacey",
+    "text": "Milk."
+  },
+  {
+    "id": "bake-1-line",
+    "voice": "dacey",
+    "text": "I drink milk."
+  },
+  {
+    "id": "letter-bake-1",
+    "voice": "dacey",
+    "text": "M is for milk."
+  },
+  {
+    "id": "bake-2",
+    "voice": "dacey",
+    "text": "Egg."
+  },
+  {
+    "id": "bake-2-line",
+    "voice": "dacey",
+    "text": "An egg, please."
+  },
+  {
+    "id": "letter-bake-2",
+    "voice": "dacey",
+    "text": "E is for egg."
+  },
+  {
+    "id": "bake-3",
+    "voice": "dacey",
+    "text": "Cake."
+  },
+  {
+    "id": "bake-3-line",
+    "voice": "dacey",
+    "text": "Let's share the cake!"
+  },
+  {
+    "id": "letter-bake-3",
+    "voice": "dacey",
+    "text": "C is for cake."
+  },
+  {
+    "id": "zoo",
+    "voice": "dacey",
+    "text": "At the Zoo!"
+  },
+  {
+    "id": "zoo-0",
+    "voice": "dacey",
+    "text": "Lion."
+  },
+  {
+    "id": "zoo-0-line",
+    "voice": "dacey",
+    "text": "The lion can roar."
+  },
+  {
+    "id": "letter-zoo-0",
+    "voice": "dacey",
+    "text": "L is for lion."
+  },
+  {
+    "id": "zoo-1",
+    "voice": "dacey",
+    "text": "Tiger."
+  },
+  {
+    "id": "zoo-1-line",
+    "voice": "dacey",
+    "text": "The tiger has stripes."
+  },
+  {
+    "id": "letter-zoo-1",
+    "voice": "dacey",
+    "text": "T is for tiger."
+  },
+  {
+    "id": "zoo-2",
+    "voice": "dacey",
+    "text": "Zebra."
+  },
+  {
+    "id": "zoo-2-line",
+    "voice": "dacey",
+    "text": "The zebra is black and white."
+  },
+  {
+    "id": "letter-zoo-2",
+    "voice": "dacey",
+    "text": "Z is for zebra."
+  },
+  {
+    "id": "zoo-3",
+    "voice": "dacey",
+    "text": "Giraffe."
+  },
+  {
+    "id": "zoo-3-line",
+    "voice": "dacey",
+    "text": "A giraffe has a long neck."
+  },
+  {
+    "id": "letter-zoo-3",
+    "voice": "dacey",
+    "text": "G is for giraffe."
+  },
+  {
+    "id": "jungle",
+    "voice": "dacey",
+    "text": "Animal Safari!"
+  },
+  {
+    "id": "jungle-0",
+    "voice": "dacey",
+    "text": "Elephant."
+  },
+  {
+    "id": "jungle-0-line",
+    "voice": "dacey",
+    "text": "The elephant is big."
+  },
+  {
+    "id": "letter-jungle-0",
+    "voice": "dacey",
+    "text": "E is for elephant."
+  },
+  {
+    "id": "jungle-1",
+    "voice": "dacey",
+    "text": "Monkey."
+  },
+  {
+    "id": "jungle-1-line",
+    "voice": "dacey",
+    "text": "The monkey likes bananas."
+  },
+  {
+    "id": "letter-jungle-1",
+    "voice": "dacey",
+    "text": "M is for monkey."
+  },
+  {
+    "id": "jungle-2",
+    "voice": "dacey",
+    "text": "Panda."
+  },
+  {
+    "id": "jungle-2-line",
+    "voice": "dacey",
+    "text": "The panda eats bamboo."
+  },
+  {
+    "id": "letter-jungle-2",
+    "voice": "dacey",
+    "text": "P is for panda."
+  },
+  {
+    "id": "jungle-3",
+    "voice": "dacey",
+    "text": "Koala."
+  },
+  {
+    "id": "jungle-3-line",
+    "voice": "dacey",
+    "text": "The koala is sleeping."
+  },
+  {
+    "id": "letter-jungle-3",
+    "voice": "dacey",
+    "text": "K is for koala."
+  },
+  {
+    "id": "woods",
+    "voice": "dacey",
+    "text": "In the Woods!"
+  },
+  {
+    "id": "woods-0",
+    "voice": "dacey",
+    "text": "Fox."
+  },
+  {
+    "id": "woods-0-line",
+    "voice": "dacey",
+    "text": "The fox has a fluffy tail."
+  },
+  {
+    "id": "letter-woods-0",
+    "voice": "dacey",
+    "text": "F is for fox."
+  },
+  {
+    "id": "woods-1",
+    "voice": "dacey",
+    "text": "Deer."
+  },
+  {
+    "id": "woods-1-line",
+    "voice": "dacey",
+    "text": "I see a deer."
+  },
+  {
+    "id": "letter-woods-1",
+    "voice": "dacey",
+    "text": "D is for deer."
+  },
+  {
+    "id": "woods-2",
+    "voice": "dacey",
+    "text": "Squirrel."
+  },
+  {
+    "id": "woods-2-line",
+    "voice": "dacey",
+    "text": "The squirrel can climb."
+  },
+  {
+    "id": "letter-woods-2",
+    "voice": "dacey",
+    "text": "S is for squirrel."
+  },
+  {
+    "id": "woods-3",
+    "voice": "dacey",
+    "text": "Owl."
+  },
+  {
+    "id": "woods-3-line",
+    "voice": "dacey",
+    "text": "The owl can fly."
+  },
+  {
+    "id": "letter-woods-3",
+    "voice": "dacey",
+    "text": "O is for owl."
+  },
+  {
+    "id": "coast",
+    "voice": "dacey",
+    "text": "Ocean Friends!"
+  },
+  {
+    "id": "coast-0",
+    "voice": "dacey",
+    "text": "Dolphin."
+  },
+  {
+    "id": "coast-0-line",
+    "voice": "dacey",
+    "text": "The dolphin can jump."
+  },
+  {
+    "id": "letter-coast-0",
+    "voice": "dacey",
+    "text": "D is for dolphin."
+  },
+  {
+    "id": "coast-1",
+    "voice": "dacey",
+    "text": "Turtle."
+  },
+  {
+    "id": "coast-1-line",
+    "voice": "dacey",
+    "text": "The turtle can swim."
+  },
+  {
+    "id": "letter-coast-1",
+    "voice": "dacey",
+    "text": "T is for turtle."
+  },
+  {
+    "id": "coast-2",
+    "voice": "dacey",
+    "text": "Octopus."
+  },
+  {
+    "id": "coast-2-line",
+    "voice": "dacey",
+    "text": "An octopus has eight arms."
+  },
+  {
+    "id": "letter-coast-2",
+    "voice": "dacey",
+    "text": "O is for octopus."
+  },
+  {
+    "id": "coast-3",
+    "voice": "dacey",
+    "text": "Penguin."
+  },
+  {
+    "id": "coast-3-line",
+    "voice": "dacey",
+    "text": "The penguin can walk."
+  },
+  {
+    "id": "letter-coast-3",
+    "voice": "dacey",
+    "text": "P is for penguin."
+  },
+  {
+    "id": "snacks",
+    "voice": "dacey",
+    "text": "Snack Time!"
+  },
+  {
+    "id": "snacks-0",
+    "voice": "dacey",
+    "text": "Ice cream."
+  },
+  {
+    "id": "snacks-0-line",
+    "voice": "dacey",
+    "text": "My ice cream is cold."
+  },
+  {
+    "id": "letter-snacks-0",
+    "voice": "dacey",
+    "text": "I is for ice cream."
+  },
+  {
+    "id": "snacks-1",
+    "voice": "dacey",
+    "text": "Juice."
+  },
+  {
+    "id": "snacks-1-line",
+    "voice": "dacey",
+    "text": "I like orange juice."
+  },
+  {
+    "id": "letter-snacks-1",
+    "voice": "dacey",
+    "text": "J is for juice."
+  },
+  {
+    "id": "snacks-2",
+    "voice": "dacey",
+    "text": "Cookie."
+  },
+  {
+    "id": "snacks-2-line",
+    "voice": "dacey",
+    "text": "A cookie for you!"
+  },
+  {
+    "id": "letter-snacks-2",
+    "voice": "dacey",
+    "text": "C is for cookie."
+  },
+  {
+    "id": "snacks-3",
+    "voice": "dacey",
+    "text": "Cheese."
+  },
+  {
+    "id": "snacks-3-line",
+    "voice": "dacey",
+    "text": "I like cheese."
+  },
+  {
+    "id": "letter-snacks-3",
+    "voice": "dacey",
+    "text": "C is for cheese."
+  },
+  {
+    "id": "veggies",
+    "voice": "dacey",
+    "text": "Vegetables!"
+  },
+  {
+    "id": "veggies-0",
+    "voice": "dacey",
+    "text": "Carrot."
+  },
+  {
+    "id": "veggies-0-line",
+    "voice": "dacey",
+    "text": "A carrot for the rabbit."
+  },
+  {
+    "id": "letter-veggies-0",
+    "voice": "dacey",
+    "text": "C is for carrot."
+  },
+  {
+    "id": "veggies-1",
+    "voice": "dacey",
+    "text": "Tomato."
+  },
+  {
+    "id": "veggies-1-line",
+    "voice": "dacey",
+    "text": "The tomato is red."
+  },
+  {
+    "id": "letter-veggies-1",
+    "voice": "dacey",
+    "text": "T is for tomato."
+  },
+  {
+    "id": "veggies-2",
+    "voice": "dacey",
+    "text": "Corn."
+  },
+  {
+    "id": "veggies-2-line",
+    "voice": "dacey",
+    "text": "The corn is sweet."
+  },
+  {
+    "id": "letter-veggies-2",
+    "voice": "dacey",
+    "text": "C is for corn."
+  },
+  {
+    "id": "veggies-3",
+    "voice": "dacey",
+    "text": "Potato."
+  },
+  {
+    "id": "veggies-3-line",
+    "voice": "dacey",
+    "text": "I have a potato."
+  },
+  {
+    "id": "letter-veggies-3",
+    "voice": "dacey",
+    "text": "P is for potato."
+  },
+  {
+    "id": "sky",
+    "voice": "dacey",
+    "text": "In the Sky!"
+  },
+  {
+    "id": "sky-0",
+    "voice": "dacey",
+    "text": "Sun."
+  },
+  {
+    "id": "sky-0-line",
+    "voice": "dacey",
+    "text": "The sun is bright."
+  },
+  {
+    "id": "letter-sky-0",
+    "voice": "dacey",
+    "text": "S is for sun."
+  },
+  {
+    "id": "sky-1",
+    "voice": "dacey",
+    "text": "Moon."
+  },
+  {
+    "id": "sky-1-line",
+    "voice": "dacey",
+    "text": "Look at the moon!"
+  },
+  {
+    "id": "letter-sky-1",
+    "voice": "dacey",
+    "text": "M is for moon."
+  },
+  {
+    "id": "sky-2",
+    "voice": "dacey",
+    "text": "Cloud."
+  },
+  {
+    "id": "sky-2-line",
+    "voice": "dacey",
+    "text": "A white cloud!"
+  },
+  {
+    "id": "letter-sky-2",
+    "voice": "dacey",
+    "text": "C is for cloud."
+  },
+  {
+    "id": "sky-3",
+    "voice": "dacey",
+    "text": "Rainbow."
+  },
+  {
+    "id": "sky-3-line",
+    "voice": "dacey",
+    "text": "I see a rainbow."
+  },
+  {
+    "id": "letter-sky-3",
+    "voice": "dacey",
+    "text": "R is for rainbow."
+  },
+  {
+    "id": "weather",
+    "voice": "dacey",
+    "text": "The Weather!"
+  },
+  {
+    "id": "weather-0",
+    "voice": "dacey",
+    "text": "Umbrella."
+  },
+  {
+    "id": "weather-0-line",
+    "voice": "dacey",
+    "text": "Open the umbrella."
+  },
+  {
+    "id": "letter-weather-0",
+    "voice": "dacey",
+    "text": "U is for umbrella."
+  },
+  {
+    "id": "weather-1",
+    "voice": "dacey",
+    "text": "Rain."
+  },
+  {
+    "id": "weather-1-line",
+    "voice": "dacey",
+    "text": "I hear the rain."
+  },
+  {
+    "id": "letter-weather-1",
+    "voice": "dacey",
+    "text": "R is for rain."
+  },
+  {
+    "id": "weather-2",
+    "voice": "dacey",
+    "text": "Snow."
+  },
+  {
+    "id": "weather-2-line",
+    "voice": "dacey",
+    "text": "The snow is white."
+  },
+  {
+    "id": "letter-weather-2",
+    "voice": "dacey",
+    "text": "S is for snow."
+  },
+  {
+    "id": "weather-3",
+    "voice": "dacey",
+    "text": "Wind."
+  },
+  {
+    "id": "weather-3-line",
+    "voice": "dacey",
+    "text": "Feel the wind!"
+  },
+  {
+    "id": "letter-weather-3",
+    "voice": "dacey",
+    "text": "W is for wind."
+  },
+  {
+    "id": "clothes",
+    "voice": "dacey",
+    "text": "My Clothes!"
+  },
+  {
+    "id": "clothes-0",
+    "voice": "dacey",
+    "text": "Hat."
+  },
+  {
+    "id": "clothes-0-line",
+    "voice": "dacey",
+    "text": "Put on your hat."
+  },
+  {
+    "id": "letter-clothes-0",
+    "voice": "dacey",
+    "text": "H is for hat."
+  },
+  {
+    "id": "clothes-1",
+    "voice": "dacey",
+    "text": "Shoe."
+  },
+  {
+    "id": "clothes-1-line",
+    "voice": "dacey",
+    "text": "Where is my shoe?"
+  },
+  {
+    "id": "letter-clothes-1",
+    "voice": "dacey",
+    "text": "S is for shoe."
+  },
+  {
+    "id": "clothes-2",
+    "voice": "dacey",
+    "text": "Sock."
+  },
+  {
+    "id": "clothes-2-line",
+    "voice": "dacey",
+    "text": "I found a sock."
+  },
+  {
+    "id": "letter-clothes-2",
+    "voice": "dacey",
+    "text": "S is for sock."
+  },
+  {
+    "id": "clothes-3",
+    "voice": "dacey",
+    "text": "Dress."
+  },
+  {
+    "id": "clothes-3-line",
+    "voice": "dacey",
+    "text": "A pink dress!"
+  },
+  {
+    "id": "letter-clothes-3",
+    "voice": "dacey",
+    "text": "D is for dress."
+  },
+  {
+    "id": "house",
+    "voice": "dacey",
+    "text": "My Home!"
+  },
+  {
+    "id": "house-0",
+    "voice": "dacey",
+    "text": "Bed."
+  },
+  {
+    "id": "house-0-line",
+    "voice": "dacey",
+    "text": "Time for bed!"
+  },
+  {
+    "id": "letter-house-0",
+    "voice": "dacey",
+    "text": "B is for bed."
+  },
+  {
+    "id": "house-1",
+    "voice": "dacey",
+    "text": "Chair."
+  },
+  {
+    "id": "house-1-line",
+    "voice": "dacey",
+    "text": "Sit on the chair."
+  },
+  {
+    "id": "letter-house-1",
+    "voice": "dacey",
+    "text": "C is for chair."
+  },
+  {
+    "id": "house-2",
+    "voice": "dacey",
+    "text": "Table."
+  },
+  {
+    "id": "house-2-line",
+    "voice": "dacey",
+    "text": "The cup is on the table."
+  },
+  {
+    "id": "letter-house-2",
+    "voice": "dacey",
+    "text": "T is for table."
+  },
+  {
+    "id": "house-3",
+    "voice": "dacey",
+    "text": "Lamp."
+  },
+  {
+    "id": "house-3-line",
+    "voice": "dacey",
+    "text": "Turn on the lamp."
+  },
+  {
+    "id": "letter-house-3",
+    "voice": "dacey",
+    "text": "L is for lamp."
+  },
+  {
+    "id": "school",
+    "voice": "dacey",
+    "text": "At School!"
+  },
+  {
+    "id": "school-0",
+    "voice": "dacey",
+    "text": "Book."
+  },
+  {
+    "id": "school-0-line",
+    "voice": "dacey",
+    "text": "Open the book."
+  },
+  {
+    "id": "letter-school-0",
+    "voice": "dacey",
+    "text": "B is for book."
+  },
+  {
+    "id": "school-1",
+    "voice": "dacey",
+    "text": "Pencil."
+  },
+  {
+    "id": "school-1-line",
+    "voice": "dacey",
+    "text": "I draw with a pencil."
+  },
+  {
+    "id": "letter-school-1",
+    "voice": "dacey",
+    "text": "P is for pencil."
+  },
+  {
+    "id": "school-2",
+    "voice": "dacey",
+    "text": "Bag."
+  },
+  {
+    "id": "school-2-line",
+    "voice": "dacey",
+    "text": "This is my bag."
+  },
+  {
+    "id": "letter-school-2",
+    "voice": "dacey",
+    "text": "B is for bag."
+  },
+  {
+    "id": "school-3",
+    "voice": "dacey",
+    "text": "Ruler."
+  },
+  {
+    "id": "school-3-line",
+    "voice": "dacey",
+    "text": "My ruler is green."
+  },
+  {
+    "id": "letter-school-3",
+    "voice": "dacey",
+    "text": "R is for ruler."
+  },
+  {
+    "id": "music",
+    "voice": "dacey",
+    "text": "Making Music!"
+  },
+  {
+    "id": "music-0",
+    "voice": "dacey",
+    "text": "Violin."
+  },
+  {
+    "id": "music-0-line",
+    "voice": "dacey",
+    "text": "I play the violin."
+  },
+  {
+    "id": "letter-music-0",
+    "voice": "dacey",
+    "text": "V is for violin."
+  },
+  {
+    "id": "music-1",
+    "voice": "dacey",
+    "text": "Xylophone."
+  },
+  {
+    "id": "music-1-line",
+    "voice": "dacey",
+    "text": "Play the xylophone."
+  },
+  {
+    "id": "letter-music-1",
+    "voice": "dacey",
+    "text": "X is for xylophone."
+  },
+  {
+    "id": "music-2",
+    "voice": "dacey",
+    "text": "Drum."
+  },
+  {
+    "id": "music-2-line",
+    "voice": "dacey",
+    "text": "Tap the drum."
+  },
+  {
+    "id": "letter-music-2",
+    "voice": "dacey",
+    "text": "D is for drum."
+  },
+  {
+    "id": "music-3",
+    "voice": "dacey",
+    "text": "Guitar."
+  },
+  {
+    "id": "music-3-line",
+    "voice": "dacey",
+    "text": "I play the guitar."
+  },
+  {
+    "id": "letter-music-3",
+    "voice": "dacey",
+    "text": "G is for guitar."
+  },
+  {
+    "id": "playroom",
+    "voice": "dacey",
+    "text": "The Playroom!"
+  },
+  {
+    "id": "playroom-0",
+    "voice": "dacey",
+    "text": "Yo-yo."
+  },
+  {
+    "id": "playroom-0-line",
+    "voice": "dacey",
+    "text": "My yo-yo goes up and down."
+  },
+  {
+    "id": "letter-playroom-0",
+    "voice": "dacey",
+    "text": "Y is for yo-yo."
+  },
+  {
+    "id": "playroom-1",
+    "voice": "dacey",
+    "text": "Robot."
+  },
+  {
+    "id": "playroom-1-line",
+    "voice": "dacey",
+    "text": "The robot can dance."
+  },
+  {
+    "id": "letter-playroom-1",
+    "voice": "dacey",
+    "text": "R is for robot."
+  },
+  {
+    "id": "playroom-2",
+    "voice": "dacey",
+    "text": "Doll."
+  },
+  {
+    "id": "playroom-2-line",
+    "voice": "dacey",
+    "text": "Hug the doll."
+  },
+  {
+    "id": "letter-playroom-2",
+    "voice": "dacey",
+    "text": "D is for doll."
+  },
+  {
+    "id": "playroom-3",
+    "voice": "dacey",
+    "text": "Puzzle."
+  },
+  {
+    "id": "playroom-3-line",
+    "voice": "dacey",
+    "text": "Let's do a puzzle."
+  },
+  {
+    "id": "letter-playroom-3",
+    "voice": "dacey",
+    "text": "P is for puzzle."
+  },
+  {
+    "id": "palace",
+    "voice": "dacey",
+    "text": "The Royal Castle!"
+  },
+  {
+    "id": "palace-0",
+    "voice": "dacey",
+    "text": "Queen."
+  },
+  {
+    "id": "palace-0-line",
+    "voice": "dacey",
+    "text": "Wave to the queen."
+  },
+  {
+    "id": "letter-palace-0",
+    "voice": "dacey",
+    "text": "Q is for queen."
+  },
+  {
+    "id": "palace-1",
+    "voice": "dacey",
+    "text": "King."
+  },
+  {
+    "id": "palace-1-line",
+    "voice": "dacey",
+    "text": "The king is smiling."
+  },
+  {
+    "id": "letter-palace-1",
+    "voice": "dacey",
+    "text": "K is for king."
+  },
+  {
+    "id": "palace-2",
+    "voice": "dacey",
+    "text": "Crown."
+  },
+  {
+    "id": "palace-2-line",
+    "voice": "dacey",
+    "text": "A shiny crown!"
+  },
+  {
+    "id": "letter-palace-2",
+    "voice": "dacey",
+    "text": "C is for crown."
+  },
+  {
+    "id": "palace-3",
+    "voice": "dacey",
+    "text": "Castle."
+  },
+  {
+    "id": "palace-3-line",
+    "voice": "dacey",
+    "text": "What a big castle!"
+  },
+  {
+    "id": "letter-palace-3",
+    "voice": "dacey",
+    "text": "C is for castle."
+  },
+  {
+    "id": "nature",
+    "voice": "dacey",
+    "text": "At the Park!"
+  },
+  {
+    "id": "nature-0",
+    "voice": "dacey",
+    "text": "Leaf."
+  },
+  {
+    "id": "nature-0-line",
+    "voice": "dacey",
+    "text": "A green leaf!"
+  },
+  {
+    "id": "letter-nature-0",
+    "voice": "dacey",
+    "text": "L is for leaf."
+  },
+  {
+    "id": "nature-1",
+    "voice": "dacey",
+    "text": "Nest."
+  },
+  {
+    "id": "nature-1-line",
+    "voice": "dacey",
+    "text": "An egg is in the nest."
+  },
+  {
+    "id": "letter-nature-1",
+    "voice": "dacey",
+    "text": "N is for nest."
+  },
+  {
+    "id": "nature-2",
+    "voice": "dacey",
+    "text": "Rock."
+  },
+  {
+    "id": "nature-2-line",
+    "voice": "dacey",
+    "text": "This rock is hard."
+  },
+  {
+    "id": "letter-nature-2",
+    "voice": "dacey",
+    "text": "R is for rock."
+  },
+  {
+    "id": "nature-3",
+    "voice": "dacey",
+    "text": "Bee."
+  },
+  {
+    "id": "nature-3-line",
+    "voice": "dacey",
+    "text": "The bee can buzz."
+  },
+  {
+    "id": "letter-nature-3",
+    "voice": "dacey",
+    "text": "B is for bee."
+  },
+  {
+    "id": "kitchen",
+    "voice": "dacey",
+    "text": "In the Kitchen!"
+  },
+  {
+    "id": "kitchen-0",
+    "voice": "dacey",
+    "text": "Basket."
+  },
+  {
+    "id": "kitchen-0-line",
+    "voice": "dacey",
+    "text": "Put it in the basket."
+  },
+  {
+    "id": "letter-kitchen-0",
+    "voice": "dacey",
+    "text": "B is for basket."
+  },
+  {
+    "id": "kitchen-1",
+    "voice": "dacey",
+    "text": "Cup."
+  },
+  {
+    "id": "kitchen-1-line",
+    "voice": "dacey",
+    "text": "This cup is blue."
+  },
+  {
+    "id": "letter-kitchen-1",
+    "voice": "dacey",
+    "text": "C is for cup."
+  },
+  {
+    "id": "kitchen-2",
+    "voice": "dacey",
+    "text": "Spoon."
+  },
+  {
+    "id": "kitchen-2-line",
+    "voice": "dacey",
+    "text": "I use a spoon."
+  },
+  {
+    "id": "letter-kitchen-2",
+    "voice": "dacey",
+    "text": "S is for spoon."
+  },
+  {
+    "id": "kitchen-3",
+    "voice": "dacey",
+    "text": "Bowl."
+  },
+  {
+    "id": "kitchen-3-line",
+    "voice": "dacey",
+    "text": "The bowl is empty."
+  },
+  {
+    "id": "letter-kitchen-3",
+    "voice": "dacey",
+    "text": "B is for bowl."
+  },
+  {
+    "id": "colors",
+    "voice": "dacey",
+    "text": "Colors!"
+  },
+  {
+    "id": "colors-0",
+    "voice": "dacey",
+    "text": "Red."
+  },
+  {
+    "id": "colors-0-line",
+    "voice": "dacey",
+    "text": "The apple is red."
+  },
+  {
+    "id": "letter-colors-0",
+    "voice": "dacey",
+    "text": "R is for red."
+  },
+  {
+    "id": "colors-1",
+    "voice": "dacey",
+    "text": "Blue."
+  },
+  {
+    "id": "colors-1-line",
+    "voice": "dacey",
+    "text": "The sky is blue."
+  },
+  {
+    "id": "letter-colors-1",
+    "voice": "dacey",
+    "text": "B is for blue."
+  },
+  {
+    "id": "colors-2",
+    "voice": "dacey",
+    "text": "Green."
+  },
+  {
+    "id": "colors-2-line",
+    "voice": "dacey",
+    "text": "The leaf is green."
+  },
+  {
+    "id": "letter-colors-2",
+    "voice": "dacey",
+    "text": "G is for green."
+  },
+  {
+    "id": "colors-3",
+    "voice": "dacey",
+    "text": "Yellow."
+  },
+  {
+    "id": "colors-3-line",
+    "voice": "dacey",
+    "text": "The banana is yellow."
+  },
+  {
+    "id": "letter-colors-3",
+    "voice": "dacey",
+    "text": "Y is for yellow."
+  },
+  {
+    "id": "book-cat",
+    "voice": "dacey",
+    "text": "Good Morning, Cat!"
+  },
+  {
+    "id": "book-cat-0",
+    "voice": "dacey",
+    "text": "Good morning, Cat!"
+  },
+  {
+    "id": "book-cat-1",
+    "voice": "dacey",
+    "text": "Hello, little duck!"
+  },
+  {
+    "id": "book-cat-2",
+    "voice": "dacey",
+    "text": "Come and play, Dog!"
+  },
+  {
+    "id": "book-cat-3",
+    "voice": "dacey",
+    "text": "We are friends!"
+  },
+  {
+    "id": "book-fruit",
+    "voice": "dacey",
+    "text": "A Picnic"
+  },
+  {
+    "id": "book-fruit-0",
+    "voice": "dacey",
+    "text": "I have an apple."
+  },
+  {
+    "id": "book-fruit-1",
+    "voice": "dacey",
+    "text": "You have a banana."
+  },
+  {
+    "id": "book-fruit-2",
+    "voice": "dacey",
+    "text": "One strawberry for you."
+  },
+  {
+    "id": "book-fruit-3",
+    "voice": "dacey",
+    "text": "Let's eat together!"
+  },
+  {
+    "id": "book-boat",
+    "voice": "dacey",
+    "text": "A Little Boat"
+  },
+  {
+    "id": "book-boat-0",
+    "voice": "dacey",
+    "text": "I have a little boat."
+  },
+  {
+    "id": "book-boat-1",
+    "voice": "dacey",
+    "text": "I see a fish."
+  },
+  {
+    "id": "book-boat-2",
+    "voice": "dacey",
+    "text": "A big blue whale!"
+  },
+  {
+    "id": "book-boat-3",
+    "voice": "dacey",
+    "text": "Goodbye, whale!"
+  },
+  {
+    "id": "quest-pets-0-0",
+    "voice": "dacey",
+    "text": "Find the cat!"
+  },
+  {
+    "id": "quest-pets-0-1",
+    "voice": "dacey",
+    "text": "Feed the cat."
+  },
+  {
+    "id": "quest-pets-0-2",
+    "voice": "dacey",
+    "text": "Pet the cat."
+  },
+  {
+    "id": "quest-pets-1-0",
+    "voice": "dacey",
+    "text": "Where is the dog?"
+  },
+  {
+    "id": "quest-pets-1-1",
+    "voice": "dacey",
+    "text": "Throw the ball to the dog!"
+  },
+  {
+    "id": "quest-pets-1-2",
+    "voice": "dacey",
+    "text": "Catch it, dog!"
+  },
+  {
+    "id": "quest-pets-1-3",
+    "voice": "dacey",
+    "text": "Put the ball in the basket."
+  },
+  {
+    "id": "quest-pets-2-0",
+    "voice": "dacey",
+    "text": "Find the little ducks."
+  },
+  {
+    "id": "quest-pets-2-1",
+    "voice": "dacey",
+    "text": "Swim, little ducks!"
+  },
+  {
+    "id": "quest-pets-3-0",
+    "voice": "dacey",
+    "text": "Hop, little rabbit!"
+  },
+  {
+    "id": "quest-pets-3-1",
+    "voice": "dacey",
+    "text": "Hop again!"
+  },
+  {
+    "id": "quest-pets-3-2",
+    "voice": "dacey",
+    "text": "One more hop!"
+  },
+  {
+    "id": "quest-fruit-0-0",
+    "voice": "dacey",
+    "text": "Pick three apples."
+  },
+  {
+    "id": "quest-fruit-0-1",
+    "voice": "dacey",
+    "text": "Give the horse an apple."
+  },
+  {
+    "id": "quest-fruit-1-0",
+    "voice": "dacey",
+    "text": "Find the banana."
+  },
+  {
+    "id": "quest-fruit-1-1",
+    "voice": "dacey",
+    "text": "Peel the banana."
+  },
+  {
+    "id": "quest-fruit-1-2",
+    "voice": "dacey",
+    "text": "Give the bear a banana."
+  },
+  {
+    "id": "quest-fruit-2-0",
+    "voice": "dacey",
+    "text": "Find the orange."
+  },
+  {
+    "id": "quest-fruit-2-1",
+    "voice": "dacey",
+    "text": "Squeeze the orange."
+  },
+  {
+    "id": "quest-fruit-2-2",
+    "voice": "dacey",
+    "text": "Orange juice for the rabbit!"
+  },
+  {
+    "id": "quest-fruit-3-0",
+    "voice": "dacey",
+    "text": "Pick the red strawberries."
+  },
+  {
+    "id": "quest-fruit-3-1",
+    "voice": "dacey",
+    "text": "Put the strawberries on the cake."
+  },
+  {
+    "id": "quest-toys-0-0",
+    "voice": "dacey",
+    "text": "Find the ball."
+  },
+  {
+    "id": "quest-toys-0-1",
+    "voice": "dacey",
+    "text": "Throw the ball!"
+  },
+  {
+    "id": "quest-toys-0-2",
+    "voice": "dacey",
+    "text": "One more shot!"
+  },
+  {
+    "id": "quest-toys-1-0",
+    "voice": "dacey",
+    "text": "Put the wheels on the car."
+  },
+  {
+    "id": "quest-toys-1-1",
+    "voice": "dacey",
+    "text": "Green light, go!"
+  },
+  {
+    "id": "quest-toys-1-2",
+    "voice": "dacey",
+    "text": "Drive the car!"
+  },
+  {
+    "id": "quest-toys-2-0",
+    "voice": "dacey",
+    "text": "A bow for the teddy bear."
+  },
+  {
+    "id": "quest-toys-2-1",
+    "voice": "dacey",
+    "text": "Hug the teddy bear."
+  },
+  {
+    "id": "quest-toys-2-2",
+    "voice": "dacey",
+    "text": "Good night, teddy bear!"
+  },
+  {
+    "id": "quest-toys-3-0",
+    "voice": "dacey",
+    "text": "A bow for the kite."
+  },
+  {
+    "id": "quest-toys-3-1",
+    "voice": "dacey",
+    "text": "Fly the kite!"
+  },
+  {
+    "id": "quest-toys-3-2",
+    "voice": "dacey",
+    "text": "Up to the rainbow!"
+  },
+  {
+    "id": "quest-sea-0-0",
+    "voice": "dacey",
+    "text": "Swim through the bubbles."
+  },
+  {
+    "id": "quest-sea-0-1",
+    "voice": "dacey",
+    "text": "Find the other fish!"
+  },
+  {
+    "id": "quest-sea-1-0",
+    "voice": "dacey",
+    "text": "Where is the whale?"
+  },
+  {
+    "id": "quest-sea-1-1",
+    "voice": "dacey",
+    "text": "Make a splash!"
+  },
+  {
+    "id": "quest-sea-1-2",
+    "voice": "dacey",
+    "text": "Catch the stars!"
+  },
+  {
+    "id": "quest-sea-2-0",
+    "voice": "dacey",
+    "text": "Walk sideways, crab!"
+  },
+  {
+    "id": "quest-sea-2-1",
+    "voice": "dacey",
+    "text": "Get the next shell."
+  },
+  {
+    "id": "quest-sea-2-2",
+    "voice": "dacey",
+    "text": "Back to the coral!"
+  },
+  {
+    "id": "quest-sea-3-0",
+    "voice": "dacey",
+    "text": "Find the starfish!"
+  },
+  {
+    "id": "quest-sea-3-1",
+    "voice": "dacey",
+    "text": "Take the starfish home."
+  },
+  {
+    "id": "quest-farm-0-0",
+    "voice": "dacey",
+    "text": "Feed the cow."
+  },
+  {
+    "id": "quest-farm-0-1",
+    "voice": "dacey",
+    "text": "Milk the cow."
+  },
+  {
+    "id": "quest-farm-0-2",
+    "voice": "dacey",
+    "text": "Pour the milk."
+  },
+  {
+    "id": "quest-farm-1-0",
+    "voice": "dacey",
+    "text": "Find the sheep!"
+  },
+  {
+    "id": "quest-farm-1-1",
+    "voice": "dacey",
+    "text": "Brush the sheep."
+  },
+  {
+    "id": "quest-farm-1-2",
+    "voice": "dacey",
+    "text": "Collect the balls of wool."
+  },
+  {
+    "id": "quest-farm-2-0",
+    "voice": "dacey",
+    "text": "Wash the pig."
+  },
+  {
+    "id": "quest-farm-2-1",
+    "voice": "dacey",
+    "text": "Scrub the pig."
+  },
+  {
+    "id": "quest-farm-2-2",
+    "voice": "dacey",
+    "text": "Rinse the pig!"
+  },
+  {
+    "id": "quest-farm-3-0",
+    "voice": "dacey",
+    "text": "Feed the horse."
+  },
+  {
+    "id": "quest-farm-3-1",
+    "voice": "dacey",
+    "text": "Jump, horse!"
+  },
+  {
+    "id": "quest-farm-3-2",
+    "voice": "dacey",
+    "text": "Jump again!"
+  },
+  {
+    "id": "quest-farm-3-3",
+    "voice": "dacey",
+    "text": "Run, horse, run!"
+  },
+  {
+    "id": "quest-town-0-0",
+    "voice": "dacey",
+    "text": "Pick up the cat."
+  },
+  {
+    "id": "quest-town-0-1",
+    "voice": "dacey",
+    "text": "Pick up the dog."
+  },
+  {
+    "id": "quest-town-0-2",
+    "voice": "dacey",
+    "text": "Pick up the rabbit."
+  },
+  {
+    "id": "quest-town-0-3",
+    "voice": "dacey",
+    "text": "Go, little bus!"
+  },
+  {
+    "id": "quest-town-1-0",
+    "voice": "dacey",
+    "text": "Take off!"
+  },
+  {
+    "id": "quest-town-1-1",
+    "voice": "dacey",
+    "text": "Fly through the rings."
+  },
+  {
+    "id": "quest-town-1-2",
+    "voice": "dacey",
+    "text": "Land the plane."
+  },
+  {
+    "id": "quest-town-2-0",
+    "voice": "dacey",
+    "text": "Find the boat."
+  },
+  {
+    "id": "quest-town-2-1",
+    "voice": "dacey",
+    "text": "Row the boat."
+  },
+  {
+    "id": "quest-town-2-2",
+    "voice": "dacey",
+    "text": "To the lighthouse!"
+  },
+  {
+    "id": "quest-town-3-0",
+    "voice": "dacey",
+    "text": "Put the banana on the train."
+  },
+  {
+    "id": "quest-town-3-1",
+    "voice": "dacey",
+    "text": "Now add the apple."
+  },
+  {
+    "id": "quest-town-3-2",
+    "voice": "dacey",
+    "text": "Now add the orange."
+  },
+  {
+    "id": "quest-town-3-3",
+    "voice": "dacey",
+    "text": "All aboard!"
+  },
+  {
+    "id": "quest-garden-0-0",
+    "voice": "dacey",
+    "text": "Plant a seed."
+  },
+  {
+    "id": "quest-garden-0-1",
+    "voice": "dacey",
+    "text": "Water the tree."
+  },
+  {
+    "id": "quest-garden-0-2",
+    "voice": "dacey",
+    "text": "Hello, sunshine!"
+  },
+  {
+    "id": "quest-garden-1-0",
+    "voice": "dacey",
+    "text": "Find the pink petals."
+  },
+  {
+    "id": "quest-garden-1-1",
+    "voice": "dacey",
+    "text": "Open up, little flower!"
+  },
+  {
+    "id": "quest-garden-1-2",
+    "voice": "dacey",
+    "text": "Smell the flower."
+  },
+  {
+    "id": "quest-garden-2-0",
+    "voice": "dacey",
+    "text": "Feed the caterpillar."
+  },
+  {
+    "id": "quest-garden-2-1",
+    "voice": "dacey",
+    "text": "Hello, butterfly!"
+  },
+  {
+    "id": "quest-garden-2-2",
+    "voice": "dacey",
+    "text": "Fly to the flowers!"
+  },
+  {
+    "id": "quest-garden-3-0",
+    "voice": "dacey",
+    "text": "Rain on the mushroom."
+  },
+  {
+    "id": "quest-garden-3-1",
+    "voice": "dacey",
+    "text": "Grow, little mushroom!"
+  },
+  {
+    "id": "quest-garden-3-2",
+    "voice": "dacey",
+    "text": "Under the mushroom!"
+  },
+  {
+    "id": "quest-bake-0-0",
+    "voice": "dacey",
+    "text": "Knead the dough."
+  },
+  {
+    "id": "quest-bake-0-1",
+    "voice": "dacey",
+    "text": "Bake the bread."
+  },
+  {
+    "id": "quest-bake-0-2",
+    "voice": "dacey",
+    "text": "Jam on the bread!"
+  },
+  {
+    "id": "quest-bake-1-0",
+    "voice": "dacey",
+    "text": "Find the milk."
+  },
+  {
+    "id": "quest-bake-1-1",
+    "voice": "dacey",
+    "text": "Pour the milk."
+  },
+  {
+    "id": "quest-bake-1-2",
+    "voice": "dacey",
+    "text": "Milk for the cat."
+  },
+  {
+    "id": "quest-bake-2-0",
+    "voice": "dacey",
+    "text": "Put the egg in the nest."
+  },
+  {
+    "id": "quest-bake-2-1",
+    "voice": "dacey",
+    "text": "Tap the egg."
+  },
+  {
+    "id": "quest-bake-2-2",
+    "voice": "dacey",
+    "text": "Find the other chick!"
+  },
+  {
+    "id": "quest-bake-3-0",
+    "voice": "dacey",
+    "text": "A strawberry for the cake."
+  },
+  {
+    "id": "quest-bake-3-1",
+    "voice": "dacey",
+    "text": "Add a candle."
+  },
+  {
+    "id": "quest-bake-3-2",
+    "voice": "dacey",
+    "text": "Blow out the candle!"
+  },
+  {
+    "id": "quest-bake-3-3",
+    "voice": "dacey",
+    "text": "Share the cake!"
+  },
+  {
+    "id": "quest-zoo-0-0",
+    "voice": "dacey",
+    "text": "Find the lion!"
+  },
+  {
+    "id": "quest-zoo-0-1",
+    "voice": "dacey",
+    "text": "Crown the lion!"
+  },
+  {
+    "id": "quest-zoo-1-0",
+    "voice": "dacey",
+    "text": "Find the tiger!"
+  },
+  {
+    "id": "quest-zoo-1-1",
+    "voice": "dacey",
+    "text": "Jump through the rings!"
+  },
+  {
+    "id": "quest-zoo-2-0",
+    "voice": "dacey",
+    "text": "Find the zebra!"
+  },
+  {
+    "id": "quest-zoo-2-1",
+    "voice": "dacey",
+    "text": "Wash the zebra."
+  },
+  {
+    "id": "quest-zoo-3-0",
+    "voice": "dacey",
+    "text": "Find the giraffe!"
+  },
+  {
+    "id": "quest-zoo-3-1",
+    "voice": "dacey",
+    "text": "Feed the giraffe."
+  },
+  {
+    "id": "quest-jungle-0-0",
+    "voice": "dacey",
+    "text": "Find the elephant!"
+  },
+  {
+    "id": "quest-jungle-0-1",
+    "voice": "dacey",
+    "text": "Make a big splash!"
+  },
+  {
+    "id": "quest-jungle-1-0",
+    "voice": "dacey",
+    "text": "Find the monkey!"
+  },
+  {
+    "id": "quest-jungle-1-1",
+    "voice": "dacey",
+    "text": "Give the monkey a banana."
+  },
+  {
+    "id": "quest-jungle-2-0",
+    "voice": "dacey",
+    "text": "Find the panda!"
+  },
+  {
+    "id": "quest-jungle-2-1",
+    "voice": "dacey",
+    "text": "Hug the panda."
+  },
+  {
+    "id": "quest-jungle-3-0",
+    "voice": "dacey",
+    "text": "Find the koala!"
+  },
+  {
+    "id": "quest-jungle-3-1",
+    "voice": "dacey",
+    "text": "Help the koala climb the tree."
+  },
+  {
+    "id": "quest-woods-0-0",
+    "voice": "dacey",
+    "text": "Find the fox!"
+  },
+  {
+    "id": "quest-woods-0-1",
+    "voice": "dacey",
+    "text": "Catch the stars!"
+  },
+  {
+    "id": "quest-woods-1-0",
+    "voice": "dacey",
+    "text": "Find the deer!"
+  },
+  {
+    "id": "quest-woods-1-1",
+    "voice": "dacey",
+    "text": "Feed the deer."
+  },
+  {
+    "id": "quest-woods-2-0",
+    "voice": "dacey",
+    "text": "Find the squirrel!"
+  },
+  {
+    "id": "quest-woods-2-1",
+    "voice": "dacey",
+    "text": "Climb up, squirrel!"
+  },
+  {
+    "id": "quest-woods-3-0",
+    "voice": "dacey",
+    "text": "Find the owl!"
+  },
+  {
+    "id": "quest-woods-3-1",
+    "voice": "dacey",
+    "text": "Fly past the moons!"
+  },
+  {
+    "id": "quest-coast-0-0",
+    "voice": "dacey",
+    "text": "Find the dolphin!"
+  },
+  {
+    "id": "quest-coast-0-1",
+    "voice": "dacey",
+    "text": "Jump, dolphin!"
+  },
+  {
+    "id": "quest-coast-1-0",
+    "voice": "dacey",
+    "text": "Find the turtle!"
+  },
+  {
+    "id": "quest-coast-1-1",
+    "voice": "dacey",
+    "text": "Swim past the shells."
+  },
+  {
+    "id": "quest-coast-2-0",
+    "voice": "dacey",
+    "text": "Find the octopus!"
+  },
+  {
+    "id": "quest-coast-2-1",
+    "voice": "dacey",
+    "text": "Pop three bubbles!"
+  },
+  {
+    "id": "quest-coast-3-0",
+    "voice": "dacey",
+    "text": "Find the penguin!"
+  },
+  {
+    "id": "quest-coast-3-1",
+    "voice": "dacey",
+    "text": "Feed the penguin."
+  },
+  {
+    "id": "quest-snacks-0-0",
+    "voice": "dacey",
+    "text": "Find the ice cream!"
+  },
+  {
+    "id": "quest-snacks-0-1",
+    "voice": "dacey",
+    "text": "Add a strawberry."
+  },
+  {
+    "id": "quest-snacks-1-0",
+    "voice": "dacey",
+    "text": "Find the juice!"
+  },
+  {
+    "id": "quest-snacks-1-1",
+    "voice": "dacey",
+    "text": "Give the bear some juice."
+  },
+  {
+    "id": "quest-snacks-2-0",
+    "voice": "dacey",
+    "text": "Find the cookie!"
+  },
+  {
+    "id": "quest-snacks-2-1",
+    "voice": "dacey",
+    "text": "Put the cookies in the basket."
+  },
+  {
+    "id": "quest-snacks-3-0",
+    "voice": "dacey",
+    "text": "Find the cheese!"
+  },
+  {
+    "id": "quest-snacks-3-1",
+    "voice": "dacey",
+    "text": "Put the cheese on the bread."
+  },
+  {
+    "id": "quest-veggies-0-0",
+    "voice": "dacey",
+    "text": "Find the carrot!"
+  },
+  {
+    "id": "quest-veggies-0-1",
+    "voice": "dacey",
+    "text": "Pull up the carrot!"
+  },
+  {
+    "id": "quest-veggies-1-0",
+    "voice": "dacey",
+    "text": "Find the tomato!"
+  },
+  {
+    "id": "quest-veggies-1-1",
+    "voice": "dacey",
+    "text": "Pick three tomatoes."
+  },
+  {
+    "id": "quest-veggies-2-0",
+    "voice": "dacey",
+    "text": "Find the corn!"
+  },
+  {
+    "id": "quest-veggies-2-1",
+    "voice": "dacey",
+    "text": "Feed the chick."
+  },
+  {
+    "id": "quest-veggies-3-0",
+    "voice": "dacey",
+    "text": "Find the potato!"
+  },
+  {
+    "id": "quest-veggies-3-1",
+    "voice": "dacey",
+    "text": "Scrub the potato."
+  },
+  {
+    "id": "quest-sky-0-0",
+    "voice": "dacey",
+    "text": "Find the sun!"
+  },
+  {
+    "id": "quest-sky-0-1",
+    "voice": "dacey",
+    "text": "Up comes the sun!"
+  },
+  {
+    "id": "quest-sky-1-0",
+    "voice": "dacey",
+    "text": "Find the moon!"
+  },
+  {
+    "id": "quest-sky-1-1",
+    "voice": "dacey",
+    "text": "Light up the stars!"
+  },
+  {
+    "id": "quest-sky-2-0",
+    "voice": "dacey",
+    "text": "Find the cloud!"
+  },
+  {
+    "id": "quest-sky-2-1",
+    "voice": "dacey",
+    "text": "Float over the rocks."
+  },
+  {
+    "id": "quest-sky-3-0",
+    "voice": "dacey",
+    "text": "Find the rainbow!"
+  },
+  {
+    "id": "quest-sky-3-1",
+    "voice": "dacey",
+    "text": "Fly over the rainbows!"
+  },
+  {
+    "id": "quest-weather-0-0",
+    "voice": "dacey",
+    "text": "Find the umbrella!"
+  },
+  {
+    "id": "quest-weather-0-1",
+    "voice": "dacey",
+    "text": "Keep the rabbit dry."
+  },
+  {
+    "id": "quest-weather-1-0",
+    "voice": "dacey",
+    "text": "Find the rain!"
+  },
+  {
+    "id": "quest-weather-1-1",
+    "voice": "dacey",
+    "text": "Water the flower."
+  },
+  {
+    "id": "quest-weather-2-0",
+    "voice": "dacey",
+    "text": "Find the snow!"
+  },
+  {
+    "id": "quest-weather-2-1",
+    "voice": "dacey",
+    "text": "Catch three snowflakes."
+  },
+  {
+    "id": "quest-weather-3-0",
+    "voice": "dacey",
+    "text": "Find the wind!"
+  },
+  {
+    "id": "quest-weather-3-1",
+    "voice": "dacey",
+    "text": "Blow the leaves!"
+  },
+  {
+    "id": "quest-clothes-0-0",
+    "voice": "dacey",
+    "text": "Find the hat!"
+  },
+  {
+    "id": "quest-clothes-0-1",
+    "voice": "dacey",
+    "text": "Put the hat on the bear."
+  },
+  {
+    "id": "quest-clothes-1-0",
+    "voice": "dacey",
+    "text": "Find the shoe!"
+  },
+  {
+    "id": "quest-clothes-1-1",
+    "voice": "dacey",
+    "text": "Match the shoes."
+  },
+  {
+    "id": "quest-clothes-2-0",
+    "voice": "dacey",
+    "text": "Find the sock!"
+  },
+  {
+    "id": "quest-clothes-2-1",
+    "voice": "dacey",
+    "text": "Match the socks."
+  },
+  {
+    "id": "quest-clothes-3-0",
+    "voice": "dacey",
+    "text": "Find the dress!"
+  },
+  {
+    "id": "quest-clothes-3-1",
+    "voice": "dacey",
+    "text": "Dress the doll."
+  },
+  {
+    "id": "quest-house-0-0",
+    "voice": "dacey",
+    "text": "Find the bed!"
+  },
+  {
+    "id": "quest-house-0-1",
+    "voice": "dacey",
+    "text": "Put the bear to bed."
+  },
+  {
+    "id": "quest-house-1-0",
+    "voice": "dacey",
+    "text": "Find the chair!"
+  },
+  {
+    "id": "quest-house-1-1",
+    "voice": "dacey",
+    "text": "Sit the doll on the chair."
+  },
+  {
+    "id": "quest-house-2-0",
+    "voice": "dacey",
+    "text": "Find the table!"
+  },
+  {
+    "id": "quest-house-2-1",
+    "voice": "dacey",
+    "text": "Set the table."
+  },
+  {
+    "id": "quest-house-3-0",
+    "voice": "dacey",
+    "text": "Find the lamp!"
+  },
+  {
+    "id": "quest-house-3-1",
+    "voice": "dacey",
+    "text": "Turn on the lamp."
+  },
+  {
+    "id": "quest-school-0-0",
+    "voice": "dacey",
+    "text": "Find the book!"
+  },
+  {
+    "id": "quest-school-0-1",
+    "voice": "dacey",
+    "text": "Pack the book."
+  },
+  {
+    "id": "quest-school-1-0",
+    "voice": "dacey",
+    "text": "Find the pencil!"
+  },
+  {
+    "id": "quest-school-1-1",
+    "voice": "dacey",
+    "text": "Connect the stars."
+  },
+  {
+    "id": "quest-school-2-0",
+    "voice": "dacey",
+    "text": "Find the bag!"
+  },
+  {
+    "id": "quest-school-2-1",
+    "voice": "dacey",
+    "text": "Pack three pencils."
+  },
+  {
+    "id": "quest-school-3-0",
+    "voice": "dacey",
+    "text": "Find the ruler!"
+  },
+  {
+    "id": "quest-school-3-1",
+    "voice": "dacey",
+    "text": "Pack the ruler."
+  },
+  {
+    "id": "quest-music-0-0",
+    "voice": "dacey",
+    "text": "Find the violin!"
+  },
+  {
+    "id": "quest-music-0-1",
+    "voice": "dacey",
+    "text": "Play the violin."
+  },
+  {
+    "id": "quest-music-1-0",
+    "voice": "dacey",
+    "text": "Find the xylophone!"
+  },
+  {
+    "id": "quest-music-1-1",
+    "voice": "dacey",
+    "text": "Tap the xylophone three times."
+  },
+  {
+    "id": "quest-music-2-0",
+    "voice": "dacey",
+    "text": "Find the drum!"
+  },
+  {
+    "id": "quest-music-2-1",
+    "voice": "dacey",
+    "text": "Beat the drum three times."
+  },
+  {
+    "id": "quest-music-3-0",
+    "voice": "dacey",
+    "text": "Find the guitar!"
+  },
+  {
+    "id": "quest-music-3-1",
+    "voice": "dacey",
+    "text": "Strum the guitar."
+  },
+  {
+    "id": "quest-playroom-0-0",
+    "voice": "dacey",
+    "text": "Find the yo-yo!"
+  },
+  {
+    "id": "quest-playroom-0-1",
+    "voice": "dacey",
+    "text": "Spin the yo-yo!"
+  },
+  {
+    "id": "quest-playroom-1-0",
+    "voice": "dacey",
+    "text": "Find the robot!"
+  },
+  {
+    "id": "quest-playroom-1-1",
+    "voice": "dacey",
+    "text": "Charge the robot!"
+  },
+  {
+    "id": "quest-playroom-2-0",
+    "voice": "dacey",
+    "text": "Find the doll!"
+  },
+  {
+    "id": "quest-playroom-2-1",
+    "voice": "dacey",
+    "text": "Give the doll a hug."
+  },
+  {
+    "id": "quest-playroom-3-0",
+    "voice": "dacey",
+    "text": "Find the puzzle!"
+  },
+  {
+    "id": "quest-playroom-3-1",
+    "voice": "dacey",
+    "text": "Match the puzzle."
+  },
+  {
+    "id": "quest-palace-0-0",
+    "voice": "dacey",
+    "text": "Find the queen!"
+  },
+  {
+    "id": "quest-palace-0-1",
+    "voice": "dacey",
+    "text": "Give the queen a flower."
+  },
+  {
+    "id": "quest-palace-1-0",
+    "voice": "dacey",
+    "text": "Find the king!"
+  },
+  {
+    "id": "quest-palace-1-1",
+    "voice": "dacey",
+    "text": "Take the king home."
+  },
+  {
+    "id": "quest-palace-2-0",
+    "voice": "dacey",
+    "text": "Find the crown!"
+  },
+  {
+    "id": "quest-palace-2-1",
+    "voice": "dacey",
+    "text": "Polish the crown."
+  },
+  {
+    "id": "quest-palace-3-0",
+    "voice": "dacey",
+    "text": "Find the castle!"
+  },
+  {
+    "id": "quest-palace-3-1",
+    "voice": "dacey",
+    "text": "Raise the flag!"
+  },
+  {
+    "id": "quest-nature-0-0",
+    "voice": "dacey",
+    "text": "Find the leaf!"
+  },
+  {
+    "id": "quest-nature-0-1",
+    "voice": "dacey",
+    "text": "Float past the flowers."
+  },
+  {
+    "id": "quest-nature-1-0",
+    "voice": "dacey",
+    "text": "Find the nest!"
+  },
+  {
+    "id": "quest-nature-1-1",
+    "voice": "dacey",
+    "text": "Put the egg in the nest."
+  },
+  {
+    "id": "quest-nature-2-0",
+    "voice": "dacey",
+    "text": "Find the rock!"
+  },
+  {
+    "id": "quest-nature-2-1",
+    "voice": "dacey",
+    "text": "Hop on the rocks!"
+  },
+  {
+    "id": "quest-nature-3-0",
+    "voice": "dacey",
+    "text": "Find the bee!"
+  },
+  {
+    "id": "quest-nature-3-1",
+    "voice": "dacey",
+    "text": "Visit the flowers."
+  },
+  {
+    "id": "quest-kitchen-0-0",
+    "voice": "dacey",
+    "text": "Find the basket!"
+  },
+  {
+    "id": "quest-kitchen-0-1",
+    "voice": "dacey",
+    "text": "Fill the basket with apples."
+  },
+  {
+    "id": "quest-kitchen-1-0",
+    "voice": "dacey",
+    "text": "Find the cup!"
+  },
+  {
+    "id": "quest-kitchen-1-1",
+    "voice": "dacey",
+    "text": "Put the cup on the table."
+  },
+  {
+    "id": "quest-kitchen-2-0",
+    "voice": "dacey",
+    "text": "Find the spoon!"
+  },
+  {
+    "id": "quest-kitchen-2-1",
+    "voice": "dacey",
+    "text": "Stir with the spoon."
+  },
+  {
+    "id": "quest-kitchen-3-0",
+    "voice": "dacey",
+    "text": "Find the bowl!"
+  },
+  {
+    "id": "quest-kitchen-3-1",
+    "voice": "dacey",
+    "text": "Put the spoon in the bowl."
+  },
+  {
+    "id": "quest-colors-0-0",
+    "voice": "dacey",
+    "text": "Find red!"
+  },
+  {
+    "id": "quest-colors-0-1",
+    "voice": "dacey",
+    "text": "Find something red."
+  },
+  {
+    "id": "quest-colors-1-0",
+    "voice": "dacey",
+    "text": "Find blue!"
+  },
+  {
+    "id": "quest-colors-1-1",
+    "voice": "dacey",
+    "text": "Find something blue."
+  },
+  {
+    "id": "quest-colors-2-0",
+    "voice": "dacey",
+    "text": "Find green!"
+  },
+  {
+    "id": "quest-colors-2-1",
+    "voice": "dacey",
+    "text": "Find something green."
+  },
+  {
+    "id": "quest-colors-3-0",
+    "voice": "dacey",
+    "text": "Find yellow!"
+  },
+  {
+    "id": "quest-colors-3-1",
+    "voice": "dacey",
+    "text": "Find something yellow."
+  },
+  {
+    "id": "abc-a",
+    "voice": "dacey",
+    "text": "A."
+  },
+  {
+    "id": "abc-b",
+    "voice": "dacey",
+    "text": "B."
+  },
+  {
+    "id": "abc-c",
+    "voice": "dacey",
+    "text": "C."
+  },
+  {
+    "id": "abc-d",
+    "voice": "dacey",
+    "text": "D."
+  },
+  {
+    "id": "abc-e",
+    "voice": "dacey",
+    "text": "E."
+  },
+  {
+    "id": "abc-f",
+    "voice": "dacey",
+    "text": "F."
+  },
+  {
+    "id": "abc-g",
+    "voice": "dacey",
+    "text": "G."
+  },
+  {
+    "id": "abc-h",
+    "voice": "dacey",
+    "text": "H."
+  },
+  {
+    "id": "abc-i",
+    "voice": "dacey",
+    "text": "I."
+  },
+  {
+    "id": "abc-j",
+    "voice": "dacey",
+    "text": "J."
+  },
+  {
+    "id": "abc-k",
+    "voice": "dacey",
+    "text": "K."
+  },
+  {
+    "id": "abc-l",
+    "voice": "dacey",
+    "text": "L."
+  },
+  {
+    "id": "abc-m",
+    "voice": "dacey",
+    "text": "M."
+  },
+  {
+    "id": "abc-n",
+    "voice": "dacey",
+    "text": "N."
+  },
+  {
+    "id": "abc-o",
+    "voice": "dacey",
+    "text": "O."
+  },
+  {
+    "id": "abc-p",
+    "voice": "dacey",
+    "text": "P."
+  },
+  {
+    "id": "abc-q",
+    "voice": "dacey",
+    "text": "Q."
+  },
+  {
+    "id": "abc-r",
+    "voice": "dacey",
+    "text": "R."
+  },
+  {
+    "id": "abc-s",
+    "voice": "dacey",
+    "text": "S."
+  },
+  {
+    "id": "abc-t",
+    "voice": "dacey",
+    "text": "T."
+  },
+  {
+    "id": "abc-u",
+    "voice": "dacey",
+    "text": "U."
+  },
+  {
+    "id": "abc-v",
+    "voice": "dacey",
+    "text": "V."
+  },
+  {
+    "id": "abc-w",
+    "voice": "dacey",
+    "text": "W."
+  },
+  {
+    "id": "abc-x",
+    "voice": "dacey",
+    "text": "X."
+  },
+  {
+    "id": "abc-y",
+    "voice": "dacey",
+    "text": "Y."
+  },
+  {
+    "id": "abc-z",
+    "voice": "dacey",
+    "text": "Z."
+  }
+]

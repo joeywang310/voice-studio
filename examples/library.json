@@ -1,0 +1,2132 @@
+[
+  {
+    "id": "warm",
+    "voice": "peach",
+    "text": "早上好呀！今天的天气真不错。我们带上水壶和小背包，一起去公园里走走吧。"
+  },
+  {
+    "id": "warm",
+    "voice": "dacey",
+    "text": "Good morning! It's a beautiful day. Let's grab our water bottles and take a walk in the park."
+  },
+  {
+    "id": "story",
+    "voice": "peach",
+    "text": "天刚蒙蒙亮，小松鼠就推开了窗户。树枝上停着一只蓝色的小鸟，正在轻轻地唱歌。"
+  },
+  {
+    "id": "story",
+    "voice": "dacey",
+    "text": "Just before sunrise, a little squirrel opened the window. A tiny blue bird was singing softly in the tree."
+  },
+  {
+    "id": "curious",
+    "voice": "peach",
+    "text": "咦，草丛里怎么有个小小的脚印？你猜猜看，昨天晚上是谁来过这里呢？"
+  },
+  {
+    "id": "curious",
+    "voice": "dacey",
+    "text": "Wait a minute. Is that a tiny footprint in the grass? Who do you think came to visit us last night?"
+  },
+  {
+    "id": "cheer",
+    "voice": "peach",
+    "text": "太棒啦！刚才那么难的一关，你居然自己想出了办法。快来看看，宝箱里藏着什么惊喜！"
+  },
+  {
+    "id": "cheer",
+    "voice": "dacey",
+    "text": "You did it! You figured out that tricky puzzle all by yourself. Let's see what's inside the treasure chest!"
+  },
+  {
+    "id": "calm",
+    "voice": "peach",
+    "text": "现在，轻轻闭上眼睛。慢慢吸一口气，再慢慢呼出来。听，窗外的雨声越来越小了。"
+  },
+  {
+    "id": "calm",
+    "voice": "dacey",
+    "text": "Close your eyes and take a slow, deep breath. Now let it out. Can you hear the rain getting softer?"
+  },
+  {
+    "id": "explain",
+    "voice": "peach",
+    "text": "先把纸对折，再沿着中间的折痕剪开。两张大小相同的长方形就做好了。"
+  },
+  {
+    "id": "explain",
+    "voice": "dacey",
+    "text": "First, fold the paper in half. Then cut along the crease. Now you have two rectangles of the same size."
+  },
+  {
+    "id": "intro",
+    "voice": "peach",
+    "text": "你好，欢迎来到今天的故事时间。找一个舒服的位置坐下来，准备好了吗？我们开始吧！"
+  },
+  {
+    "id": "intro",
+    "voice": "dacey",
+    "text": "Hi there, and welcome to story time. Find a cozy spot and make yourself comfortable. Are you ready? Let's begin!"
+  },
+  {
+    "id": "gentle",
+    "voice": "peach",
+    "text": "没关系，我们可以再试一次。先听清楚声音，然后用手指轻轻点一下你选中的图片。"
+  },
+  {
+    "id": "gentle",
+    "voice": "dacey",
+    "text": "That's okay. We can try again. Listen carefully, and then gently tap the picture you choose."
+  },
+  {
+    "id": "question",
+    "voice": "peach",
+    "text": "你更喜欢哪一种颜色呢？是草地一样的绿色，还是天空一样的蓝色？说说你的想法吧。"
+  },
+  {
+    "id": "question",
+    "voice": "dacey",
+    "text": "Which color do you like better? Is it the green of the grass, or the blue of the sky? Tell me what you think."
+  },
+  {
+    "id": "neutral",
+    "voice": "peach",
+    "text": "这座城市的中心有一条小河。过了桥，向右拐，你就能看到一家开满鲜花的小店。"
+  },
+  {
+    "id": "neutral",
+    "voice": "dacey",
+    "text": "A small river runs through the center of town. Cross the bridge and turn right. You'll see a little shop filled with flowers."
+  },
+  {
+    "id": "numbers",
+    "voice": "peach",
+    "text": "现在是下午三点一刻。还有十五分钟，开往海边的第二班小火车就要出发了。"
+  },
+  {
+    "id": "numbers",
+    "voice": "dacey",
+    "text": "It's a quarter past three in the afternoon. The next train to the beach leaves in fifteen minutes."
+  },
+  {
+    "id": "night",
+    "voice": "peach",
+    "text": "小兔子把胡萝卜放进篮子，关上小门，钻进了软软的被窝。晚安，明天见。"
+  },
+  {
+    "id": "night",
+    "voice": "dacey",
+    "text": "The little bunny put the carrots in a basket, closed the door, and curled up under a soft blanket. Good night."
+  },
+  {
+    "id": "adventure",
+    "voice": "peach",
+    "text": "前面有一座小岛！快把船帆升起来吧。再往前一点，我们就能看到藏在山后面的灯塔了。"
+  },
+  {
+    "id": "adventure",
+    "voice": "dacey",
+    "text": "There's an island ahead! Quick, raise the sail! Just a little farther and we'll see the lighthouse behind the hill."
+  },
+  {
+    "id": "guide",
+    "voice": "peach",
+    "text": "把手指放在绿色的起点上，跟着箭头慢慢往前走。如果画出了线，就从刚才的位置接着画。"
+  },
+  {
+    "id": "guide",
+    "voice": "dacey",
+    "text": "Place your finger on the green dot and follow the arrow. If you go outside the line, just pick up where you left off."
+  },
+  {
+    "id": "morning",
+    "voice": "peach",
+    "text": "你听，厨房里传来了什么声音？原来是爸爸在打鸡蛋。今天的早餐是香喷喷的煎饼！"
+  },
+  {
+    "id": "morning",
+    "voice": "dacey",
+    "text": "What's that sound in the kitchen? Dad is whisking the eggs. We're having pancakes for breakfast!"
+  },
+  {
+    "id": "science",
+    "voice": "peach",
+    "text": "雨后，阳光照进小水滴里，就有可能出现漂亮的彩虹。你能数一数有几种颜色吗？"
+  },
+  {
+    "id": "science",
+    "voice": "dacey",
+    "text": "After it rains, sunlight can shine through tiny drops of water and make a rainbow. How many colors can you count?"
+  },
+  {
+    "id": "clean",
+    "voice": "peach",
+    "text": "玩具也要回家啦。小汽车放进盒子，积木装进袋子。好了，地板又干干净净了。"
+  },
+  {
+    "id": "clean",
+    "voice": "dacey",
+    "text": "Time to put the toys away. The cars go in the box, and the blocks go in the bag. All clean!"
+  },
+  {
+    "id": "help",
+    "voice": "peach",
+    "text": "第一次来这里吗？我来带你逛一逛。点一下右上角的小喇叭，就可以再听一遍。"
+  },
+  {
+    "id": "help",
+    "voice": "dacey",
+    "text": "Is this your first visit? Let me show you around. Tap the little speaker in the top right corner to hear it again."
+  },
+  {
+    "id": "review-pets-0",
+    "voice": "peach",
+    "text": "找一找，小猫在哪里呢？"
+  },
+  {
+    "id": "review-pets-0",
+    "voice": "dacey",
+    "text": "Can you find the cat?"
+  },
+  {
+    "id": "example-pets-0",
+    "voice": "peach",
+    "text": "你好，小猫！"
+  },
+  {
+    "id": "review-pets-1",
+    "voice": "peach",
+    "text": "找一找，小狗在哪里呢？"
+  },
+  {
+    "id": "review-pets-1",
+    "voice": "dacey",
+    "text": "Where is the dog?"
+  },
+  {
+    "id": "example-pets-1",
+    "voice": "peach",
+    "text": "你好，小狗！"
+  },
+  {
+    "id": "review-pets-2",
+    "voice": "peach",
+    "text": "找一找，小鸭在哪里呢？"
+  },
+  {
+    "id": "review-pets-2",
+    "voice": "dacey",
+    "text": "Point to the duck."
+  },
+  {
+    "id": "example-pets-2",
+    "voice": "peach",
+    "text": "看那只小鸭！"
+  },
+  {
+    "id": "review-pets-3",
+    "voice": "peach",
+    "text": "找一找，兔子在哪里呢？"
+  },
+  {
+    "id": "review-pets-3",
+    "voice": "dacey",
+    "text": "Show me the rabbit."
+  },
+  {
+    "id": "example-pets-3",
+    "voice": "peach",
+    "text": "兔子会蹦蹦跳。"
+  },
+  {
+    "id": "review-fruit-0",
+    "voice": "peach",
+    "text": "找一找，苹果在哪里呢？"
+  },
+  {
+    "id": "review-fruit-0",
+    "voice": "dacey",
+    "text": "Can you find the apple?"
+  },
+  {
+    "id": "example-fruit-0",
+    "voice": "peach",
+    "text": "我喜欢苹果。"
+  },
+  {
+    "id": "review-fruit-1",
+    "voice": "peach",
+    "text": "找一找，香蕉在哪里呢？"
+  },
+  {
+    "id": "review-fruit-1",
+    "voice": "dacey",
+    "text": "Where is the banana?"
+  },
+  {
+    "id": "example-fruit-1",
+    "voice": "peach",
+    "text": "一根黄香蕉！"
+  },
+  {
+    "id": "review-fruit-2",
+    "voice": "peach",
+    "text": "找一找，橙子在哪里呢？"
+  },
+  {
+    "id": "review-fruit-2",
+    "voice": "dacey",
+    "text": "Point to the orange."
+  },
+  {
+    "id": "example-fruit-2",
+    "voice": "peach",
+    "text": "我有一个橙子。"
+  },
+  {
+    "id": "review-fruit-3",
+    "voice": "peach",
+    "text": "找一找，草莓在哪里呢？"
+  },
+  {
+    "id": "review-fruit-3",
+    "voice": "dacey",
+    "text": "Show me the strawberry."
+  },
+  {
+    "id": "example-fruit-3",
+    "voice": "peach",
+    "text": "一颗红草莓！"
+  },
+  {
+    "id": "review-toys-0",
+    "voice": "peach",
+    "text": "找一找，球在哪里呢？"
+  },
+  {
+    "id": "review-toys-0",
+    "voice": "dacey",
+    "text": "Can you find the ball?"
+  },
+  {
+    "id": "example-toys-0",
+    "voice": "peach",
+    "text": "接住球！"
+  },
+  {
+    "id": "review-toys-1",
+    "voice": "peach",
+    "text": "找一找，小汽车在哪里呢？"
+  },
+  {
+    "id": "review-toys-1",
+    "voice": "dacey",
+    "text": "Where is the car?"
+  },
+  {
+    "id": "example-toys-1",
+    "voice": "peach",
+    "text": "我的小汽车是红色的。"
+  },
+  {
+    "id": "review-toys-2",
+    "voice": "peach",
+    "text": "找一找，泰迪熊在哪里呢？"
+  },
+  {
+    "id": "review-toys-2",
+    "voice": "dacey",
+    "text": "Point to the teddy bear."
+  },
+  {
+    "id": "example-toys-2",
+    "voice": "peach",
+    "text": "抱抱泰迪熊。"
+  },
+  {
+    "id": "review-toys-3",
+    "voice": "peach",
+    "text": "找一找，风筝在哪里呢？"
+  },
+  {
+    "id": "review-toys-3",
+    "voice": "dacey",
+    "text": "Show me the kite."
+  },
+  {
+    "id": "example-toys-3",
+    "voice": "peach",
+    "text": "我的风筝会飞！"
+  },
+  {
+    "id": "review-sea-0",
+    "voice": "peach",
+    "text": "找一找，鱼在哪里呢？"
+  },
+  {
+    "id": "review-sea-0",
+    "voice": "dacey",
+    "text": "Can you find the fish?"
+  },
+  {
+    "id": "example-sea-0",
+    "voice": "peach",
+    "text": "小鱼会游泳。"
+  },
+  {
+    "id": "review-sea-1",
+    "voice": "peach",
+    "text": "找一找，鲸鱼在哪里呢？"
+  },
+  {
+    "id": "review-sea-1",
+    "voice": "dacey",
+    "text": "Where is the whale?"
+  },
+  {
+    "id": "example-sea-1",
+    "voice": "peach",
+    "text": "好大一头鲸鱼！"
+  },
+  {
+    "id": "review-sea-2",
+    "voice": "peach",
+    "text": "找一找，螃蟹在哪里呢？"
+  },
+  {
+    "id": "review-sea-2",
+    "voice": "dacey",
+    "text": "Point to the crab."
+  },
+  {
+    "id": "example-sea-2",
+    "voice": "peach",
+    "text": "我看到一只螃蟹。"
+  },
+  {
+    "id": "review-sea-3",
+    "voice": "peach",
+    "text": "找一找，海星在哪里呢？"
+  },
+  {
+    "id": "review-sea-3",
+    "voice": "dacey",
+    "text": "Show me the starfish."
+  },
+  {
+    "id": "example-sea-3",
+    "voice": "peach",
+    "text": "看那只海星！"
+  },
+  {
+    "id": "review-farm-0",
+    "voice": "peach",
+    "text": "找一找，奶牛在哪里呢？"
+  },
+  {
+    "id": "review-farm-0",
+    "voice": "dacey",
+    "text": "Can you find the cow?"
+  },
+  {
+    "id": "example-farm-0",
+    "voice": "peach",
+    "text": "奶牛哞哞叫。"
+  },
+  {
+    "id": "review-farm-1",
+    "voice": "peach",
+    "text": "找一找，绵羊在哪里呢？"
+  },
+  {
+    "id": "review-farm-1",
+    "voice": "dacey",
+    "text": "Where is the sheep?"
+  },
+  {
+    "id": "example-farm-1",
+    "voice": "peach",
+    "text": "绵羊是白色的。"
+  },
+  {
+    "id": "review-farm-2",
+    "voice": "peach",
+    "text": "找一找，小猪在哪里呢？"
+  },
+  {
+    "id": "review-farm-2",
+    "voice": "dacey",
+    "text": "Point to the pig."
+  },
+  {
+    "id": "example-farm-2",
+    "voice": "peach",
+    "text": "小猪是粉色的。"
+  },
+  {
+    "id": "review-farm-3",
+    "voice": "peach",
+    "text": "找一找，马在哪里呢？"
+  },
+  {
+    "id": "review-farm-3",
+    "voice": "dacey",
+    "text": "Show me the horse."
+  },
+  {
+    "id": "example-farm-3",
+    "voice": "peach",
+    "text": "马会跑。"
+  },
+  {
+    "id": "review-town-0",
+    "voice": "peach",
+    "text": "找一找，公共汽车在哪里呢？"
+  },
+  {
+    "id": "review-town-0",
+    "voice": "dacey",
+    "text": "Can you find the bus?"
+  },
+  {
+    "id": "example-town-0",
+    "voice": "peach",
+    "text": "公共汽车来了！"
+  },
+  {
+    "id": "review-town-1",
+    "voice": "peach",
+    "text": "找一找，飞机在哪里呢？"
+  },
+  {
+    "id": "review-town-1",
+    "voice": "dacey",
+    "text": "Where is the plane?"
+  },
+  {
+    "id": "example-town-1",
+    "voice": "peach",
+    "text": "看那架飞机！"
+  },
+  {
+    "id": "review-town-2",
+    "voice": "peach",
+    "text": "找一找，小船在哪里呢？"
+  },
+  {
+    "id": "review-town-2",
+    "voice": "dacey",
+    "text": "Point to the boat."
+  },
+  {
+    "id": "example-town-2",
+    "voice": "peach",
+    "text": "划小船。"
+  },
+  {
+    "id": "review-town-3",
+    "voice": "peach",
+    "text": "找一找，火车在哪里呢？"
+  },
+  {
+    "id": "review-town-3",
+    "voice": "dacey",
+    "text": "Show me the train."
+  },
+  {
+    "id": "example-town-3",
+    "voice": "peach",
+    "text": "火车来了！"
+  },
+  {
+    "id": "review-garden-0",
+    "voice": "peach",
+    "text": "找一找，树在哪里呢？"
+  },
+  {
+    "id": "review-garden-0",
+    "voice": "dacey",
+    "text": "Can you find the tree?"
+  },
+  {
+    "id": "example-garden-0",
+    "voice": "peach",
+    "text": "我看见一棵树。"
+  },
+  {
+    "id": "review-garden-1",
+    "voice": "peach",
+    "text": "找一找，花在哪里呢？"
+  },
+  {
+    "id": "review-garden-1",
+    "voice": "dacey",
+    "text": "Where is the flower?"
+  },
+  {
+    "id": "example-garden-1",
+    "voice": "peach",
+    "text": "闻闻这朵花。"
+  },
+  {
+    "id": "review-garden-2",
+    "voice": "peach",
+    "text": "找一找，蝴蝶在哪里呢？"
+  },
+  {
+    "id": "review-garden-2",
+    "voice": "dacey",
+    "text": "Point to the butterfly."
+  },
+  {
+    "id": "example-garden-2",
+    "voice": "peach",
+    "text": "飞吧，蝴蝶！"
+  },
+  {
+    "id": "review-garden-3",
+    "voice": "peach",
+    "text": "找一找，蘑菇在哪里呢？"
+  },
+  {
+    "id": "review-garden-3",
+    "voice": "dacey",
+    "text": "Show me the mushroom."
+  },
+  {
+    "id": "example-garden-3",
+    "voice": "peach",
+    "text": "一朵小蘑菇！"
+  },
+  {
+    "id": "review-bake-0",
+    "voice": "peach",
+    "text": "找一找，面包在哪里呢？"
+  },
+  {
+    "id": "review-bake-0",
+    "voice": "dacey",
+    "text": "Can you find the bread?"
+  },
+  {
+    "id": "example-bake-0",
+    "voice": "peach",
+    "text": "我喜欢面包。"
+  },
+  {
+    "id": "review-bake-1",
+    "voice": "peach",
+    "text": "找一找，牛奶在哪里呢？"
+  },
+  {
+    "id": "review-bake-1",
+    "voice": "dacey",
+    "text": "Where is the milk?"
+  },
+  {
+    "id": "example-bake-1",
+    "voice": "peach",
+    "text": "我喝牛奶。"
+  },
+  {
+    "id": "review-bake-2",
+    "voice": "peach",
+    "text": "找一找，鸡蛋在哪里呢？"
+  },
+  {
+    "id": "review-bake-2",
+    "voice": "dacey",
+    "text": "Point to the egg."
+  },
+  {
+    "id": "example-bake-2",
+    "voice": "peach",
+    "text": "请给我一个鸡蛋。"
+  },
+  {
+    "id": "review-bake-3",
+    "voice": "peach",
+    "text": "找一找，蛋糕在哪里呢？"
+  },
+  {
+    "id": "review-bake-3",
+    "voice": "dacey",
+    "text": "Show me the cake."
+  },
+  {
+    "id": "example-bake-3",
+    "voice": "peach",
+    "text": "我们一起吃蛋糕吧！"
+  },
+  {
+    "id": "review-zoo-0",
+    "voice": "peach",
+    "text": "找一找，狮子在哪里呢？"
+  },
+  {
+    "id": "review-zoo-0",
+    "voice": "dacey",
+    "text": "Can you find the lion?"
+  },
+  {
+    "id": "example-zoo-0",
+    "voice": "peach",
+    "text": "狮子会吼叫。"
+  },
+  {
+    "id": "review-zoo-1",
+    "voice": "peach",
+    "text": "找一找，老虎在哪里呢？"
+  },
+  {
+    "id": "review-zoo-1",
+    "voice": "dacey",
+    "text": "Where is the tiger?"
+  },
+  {
+    "id": "example-zoo-1",
+    "voice": "peach",
+    "text": "老虎身上有条纹。"
+  },
+  {
+    "id": "review-zoo-2",
+    "voice": "peach",
+    "text": "找一找，斑马在哪里呢？"
+  },
+  {
+    "id": "review-zoo-2",
+    "voice": "dacey",
+    "text": "Point to the zebra."
+  },
+  {
+    "id": "example-zoo-2",
+    "voice": "peach",
+    "text": "斑马是黑白相间的。"
+  },
+  {
+    "id": "review-zoo-3",
+    "voice": "peach",
+    "text": "找一找，长颈鹿在哪里呢？"
+  },
+  {
+    "id": "review-zoo-3",
+    "voice": "dacey",
+    "text": "Show me the giraffe."
+  },
+  {
+    "id": "example-zoo-3",
+    "voice": "peach",
+    "text": "长颈鹿的脖子很长。"
+  },
+  {
+    "id": "review-jungle-0",
+    "voice": "peach",
+    "text": "找一找，大象在哪里呢？"
+  },
+  {
+    "id": "review-jungle-0",
+    "voice": "dacey",
+    "text": "Can you find the elephant?"
+  },
+  {
+    "id": "example-jungle-0",
+    "voice": "peach",
+    "text": "大象很大。"
+  },
+  {
+    "id": "review-jungle-1",
+    "voice": "peach",
+    "text": "找一找，猴子在哪里呢？"
+  },
+  {
+    "id": "review-jungle-1",
+    "voice": "dacey",
+    "text": "Where is the monkey?"
+  },
+  {
+    "id": "example-jungle-1",
+    "voice": "peach",
+    "text": "猴子喜欢香蕉。"
+  },
+  {
+    "id": "review-jungle-2",
+    "voice": "peach",
+    "text": "找一找，熊猫在哪里呢？"
+  },
+  {
+    "id": "review-jungle-2",
+    "voice": "dacey",
+    "text": "Point to the panda."
+  },
+  {
+    "id": "example-jungle-2",
+    "voice": "peach",
+    "text": "熊猫吃竹子。"
+  },
+  {
+    "id": "review-jungle-3",
+    "voice": "peach",
+    "text": "找一找，考拉在哪里呢？"
+  },
+  {
+    "id": "review-jungle-3",
+    "voice": "dacey",
+    "text": "Show me the koala."
+  },
+  {
+    "id": "example-jungle-3",
+    "voice": "peach",
+    "text": "考拉在睡觉。"
+  },
+  {
+    "id": "review-woods-0",
+    "voice": "peach",
+    "text": "找一找，狐狸在哪里呢？"
+  },
+  {
+    "id": "review-woods-0",
+    "voice": "dacey",
+    "text": "Can you find the fox?"
+  },
+  {
+    "id": "example-woods-0",
+    "voice": "peach",
+    "text": "狐狸有一条毛茸茸的尾巴。"
+  },
+  {
+    "id": "review-woods-1",
+    "voice": "peach",
+    "text": "找一找，鹿在哪里呢？"
+  },
+  {
+    "id": "review-woods-1",
+    "voice": "dacey",
+    "text": "Where is the deer?"
+  },
+  {
+    "id": "example-woods-1",
+    "voice": "peach",
+    "text": "我看见一只鹿。"
+  },
+  {
+    "id": "review-woods-2",
+    "voice": "peach",
+    "text": "找一找，松鼠在哪里呢？"
+  },
+  {
+    "id": "review-woods-2",
+    "voice": "dacey",
+    "text": "Point to the squirrel."
+  },
+  {
+    "id": "example-woods-2",
+    "voice": "peach",
+    "text": "松鼠会爬树。"
+  },
+  {
+    "id": "review-woods-3",
+    "voice": "peach",
+    "text": "找一找，猫头鹰在哪里呢？"
+  },
+  {
+    "id": "review-woods-3",
+    "voice": "dacey",
+    "text": "Show me the owl."
+  },
+  {
+    "id": "example-woods-3",
+    "voice": "peach",
+    "text": "猫头鹰会飞。"
+  },
+  {
+    "id": "review-coast-0",
+    "voice": "peach",
+    "text": "找一找，海豚在哪里呢？"
+  },
+  {
+    "id": "review-coast-0",
+    "voice": "dacey",
+    "text": "Can you find the dolphin?"
+  },
+  {
+    "id": "example-coast-0",
+    "voice": "peach",
+    "text": "海豚会跳跃。"
+  },
+  {
+    "id": "review-coast-1",
+    "voice": "peach",
+    "text": "找一找，海龟在哪里呢？"
+  },
+  {
+    "id": "review-coast-1",
+    "voice": "dacey",
+    "text": "Where is the turtle?"
+  },
+  {
+    "id": "example-coast-1",
+    "voice": "peach",
+    "text": "海龟会游泳。"
+  },
+  {
+    "id": "review-coast-2",
+    "voice": "peach",
+    "text": "找一找，章鱼在哪里呢？"
+  },
+  {
+    "id": "review-coast-2",
+    "voice": "dacey",
+    "text": "Point to the octopus."
+  },
+  {
+    "id": "example-coast-2",
+    "voice": "peach",
+    "text": "章鱼有八条腕足。"
+  },
+  {
+    "id": "review-coast-3",
+    "voice": "peach",
+    "text": "找一找，企鹅在哪里呢？"
+  },
+  {
+    "id": "review-coast-3",
+    "voice": "dacey",
+    "text": "Show me the penguin."
+  },
+  {
+    "id": "example-coast-3",
+    "voice": "peach",
+    "text": "企鹅会走路。"
+  },
+  {
+    "id": "review-snacks-0",
+    "voice": "peach",
+    "text": "找一找，冰淇淋在哪里呢？"
+  },
+  {
+    "id": "review-snacks-0",
+    "voice": "dacey",
+    "text": "Can you find the ice cream?"
+  },
+  {
+    "id": "example-snacks-0",
+    "voice": "peach",
+    "text": "我的冰淇淋冰冰的。"
+  },
+  {
+    "id": "review-snacks-1",
+    "voice": "peach",
+    "text": "找一找，果汁在哪里呢？"
+  },
+  {
+    "id": "review-snacks-1",
+    "voice": "dacey",
+    "text": "Where is the juice?"
+  },
+  {
+    "id": "example-snacks-1",
+    "voice": "peach",
+    "text": "我喜欢橙汁。"
+  },
+  {
+    "id": "review-snacks-2",
+    "voice": "peach",
+    "text": "找一找，饼干在哪里呢？"
+  },
+  {
+    "id": "review-snacks-2",
+    "voice": "dacey",
+    "text": "Point to the cookie."
+  },
+  {
+    "id": "example-snacks-2",
+    "voice": "peach",
+    "text": "给你一块饼干！"
+  },
+  {
+    "id": "review-snacks-3",
+    "voice": "peach",
+    "text": "找一找，奶酪在哪里呢？"
+  },
+  {
+    "id": "review-snacks-3",
+    "voice": "dacey",
+    "text": "Show me the cheese."
+  },
+  {
+    "id": "example-snacks-3",
+    "voice": "peach",
+    "text": "我喜欢奶酪。"
+  },
+  {
+    "id": "review-veggies-0",
+    "voice": "peach",
+    "text": "找一找，胡萝卜在哪里呢？"
+  },
+  {
+    "id": "review-veggies-0",
+    "voice": "dacey",
+    "text": "Can you find the carrot?"
+  },
+  {
+    "id": "example-veggies-0",
+    "voice": "peach",
+    "text": "给兔子一根胡萝卜。"
+  },
+  {
+    "id": "review-veggies-1",
+    "voice": "peach",
+    "text": "找一找，西红柿在哪里呢？"
+  },
+  {
+    "id": "review-veggies-1",
+    "voice": "dacey",
+    "text": "Where is the tomato?"
+  },
+  {
+    "id": "example-veggies-1",
+    "voice": "peach",
+    "text": "西红柿是红色的。"
+  },
+  {
+    "id": "review-veggies-2",
+    "voice": "peach",
+    "text": "找一找，玉米在哪里呢？"
+  },
+  {
+    "id": "review-veggies-2",
+    "voice": "dacey",
+    "text": "Point to the corn."
+  },
+  {
+    "id": "example-veggies-2",
+    "voice": "peach",
+    "text": "玉米甜甜的。"
+  },
+  {
+    "id": "review-veggies-3",
+    "voice": "peach",
+    "text": "找一找，土豆在哪里呢？"
+  },
+  {
+    "id": "review-veggies-3",
+    "voice": "dacey",
+    "text": "Show me the potato."
+  },
+  {
+    "id": "example-veggies-3",
+    "voice": "peach",
+    "text": "我有一个土豆。"
+  },
+  {
+    "id": "review-sky-0",
+    "voice": "peach",
+    "text": "找一找，太阳在哪里呢？"
+  },
+  {
+    "id": "review-sky-0",
+    "voice": "dacey",
+    "text": "Can you find the sun?"
+  },
+  {
+    "id": "example-sky-0",
+    "voice": "peach",
+    "text": "太阳很明亮。"
+  },
+  {
+    "id": "review-sky-1",
+    "voice": "peach",
+    "text": "找一找，月亮在哪里呢？"
+  },
+  {
+    "id": "review-sky-1",
+    "voice": "dacey",
+    "text": "Where is the moon?"
+  },
+  {
+    "id": "example-sky-1",
+    "voice": "peach",
+    "text": "看月亮！"
+  },
+  {
+    "id": "review-sky-2",
+    "voice": "peach",
+    "text": "找一找，云朵在哪里呢？"
+  },
+  {
+    "id": "review-sky-2",
+    "voice": "dacey",
+    "text": "Point to the cloud."
+  },
+  {
+    "id": "example-sky-2",
+    "voice": "peach",
+    "text": "一朵白云！"
+  },
+  {
+    "id": "review-sky-3",
+    "voice": "peach",
+    "text": "找一找，彩虹在哪里呢？"
+  },
+  {
+    "id": "review-sky-3",
+    "voice": "dacey",
+    "text": "Show me the rainbow."
+  },
+  {
+    "id": "example-sky-3",
+    "voice": "peach",
+    "text": "我看见一道彩虹。"
+  },
+  {
+    "id": "review-weather-0",
+    "voice": "peach",
+    "text": "找一找，雨伞在哪里呢？"
+  },
+  {
+    "id": "review-weather-0",
+    "voice": "dacey",
+    "text": "Can you find the umbrella?"
+  },
+  {
+    "id": "example-weather-0",
+    "voice": "peach",
+    "text": "把雨伞撑开。"
+  },
+  {
+    "id": "review-weather-1",
+    "voice": "peach",
+    "text": "找一找，雨在哪里呢？"
+  },
+  {
+    "id": "review-weather-1",
+    "voice": "dacey",
+    "text": "Where is the rain?"
+  },
+  {
+    "id": "example-weather-1",
+    "voice": "peach",
+    "text": "我听见下雨的声音。"
+  },
+  {
+    "id": "review-weather-2",
+    "voice": "peach",
+    "text": "找一找，雪在哪里呢？"
+  },
+  {
+    "id": "review-weather-2",
+    "voice": "dacey",
+    "text": "Point to the snow."
+  },
+  {
+    "id": "example-weather-2",
+    "voice": "peach",
+    "text": "雪是白色的。"
+  },
+  {
+    "id": "review-weather-3",
+    "voice": "peach",
+    "text": "找一找，风在哪里呢？"
+  },
+  {
+    "id": "review-weather-3",
+    "voice": "dacey",
+    "text": "Show me the wind."
+  },
+  {
+    "id": "example-weather-3",
+    "voice": "peach",
+    "text": "感受一下风吧！"
+  },
+  {
+    "id": "review-clothes-0",
+    "voice": "peach",
+    "text": "找一找，帽子在哪里呢？"
+  },
+  {
+    "id": "review-clothes-0",
+    "voice": "dacey",
+    "text": "Can you find the hat?"
+  },
+  {
+    "id": "example-clothes-0",
+    "voice": "peach",
+    "text": "戴上你的帽子。"
+  },
+  {
+    "id": "review-clothes-1",
+    "voice": "peach",
+    "text": "找一找，鞋子在哪里呢？"
+  },
+  {
+    "id": "review-clothes-1",
+    "voice": "dacey",
+    "text": "Where is the shoe?"
+  },
+  {
+    "id": "example-clothes-1",
+    "voice": "peach",
+    "text": "我的鞋子在哪里？"
+  },
+  {
+    "id": "review-clothes-2",
+    "voice": "peach",
+    "text": "找一找，袜子在哪里呢？"
+  },
+  {
+    "id": "review-clothes-2",
+    "voice": "dacey",
+    "text": "Point to the sock."
+  },
+  {
+    "id": "example-clothes-2",
+    "voice": "peach",
+    "text": "我找到了一只袜子。"
+  },
+  {
+    "id": "review-clothes-3",
+    "voice": "peach",
+    "text": "找一找，连衣裙在哪里呢？"
+  },
+  {
+    "id": "review-clothes-3",
+    "voice": "dacey",
+    "text": "Show me the dress."
+  },
+  {
+    "id": "example-clothes-3",
+    "voice": "peach",
+    "text": "一条粉色的连衣裙！"
+  },
+  {
+    "id": "review-house-0",
+    "voice": "peach",
+    "text": "找一找，床在哪里呢？"
+  },
+  {
+    "id": "review-house-0",
+    "voice": "dacey",
+    "text": "Can you find the bed?"
+  },
+  {
+    "id": "example-house-0",
+    "voice": "peach",
+    "text": "该睡觉啦！"
+  },
+  {
+    "id": "review-house-1",
+    "voice": "peach",
+    "text": "找一找，椅子在哪里呢？"
+  },
+  {
+    "id": "review-house-1",
+    "voice": "dacey",
+    "text": "Where is the chair?"
+  },
+  {
+    "id": "example-house-1",
+    "voice": "peach",
+    "text": "坐在椅子上。"
+  },
+  {
+    "id": "review-house-2",
+    "voice": "peach",
+    "text": "找一找，桌子在哪里呢？"
+  },
+  {
+    "id": "review-house-2",
+    "voice": "dacey",
+    "text": "Point to the table."
+  },
+  {
+    "id": "example-house-2",
+    "voice": "peach",
+    "text": "杯子在桌子上。"
+  },
+  {
+    "id": "review-house-3",
+    "voice": "peach",
+    "text": "找一找，台灯在哪里呢？"
+  },
+  {
+    "id": "review-house-3",
+    "voice": "dacey",
+    "text": "Show me the lamp."
+  },
+  {
+    "id": "example-house-3",
+    "voice": "peach",
+    "text": "打开台灯。"
+  },
+  {
+    "id": "review-school-0",
+    "voice": "peach",
+    "text": "找一找，书在哪里呢？"
+  },
+  {
+    "id": "review-school-0",
+    "voice": "dacey",
+    "text": "Can you find the book?"
+  },
+  {
+    "id": "example-school-0",
+    "voice": "peach",
+    "text": "打开书。"
+  },
+  {
+    "id": "review-school-1",
+    "voice": "peach",
+    "text": "找一找，铅笔在哪里呢？"
+  },
+  {
+    "id": "review-school-1",
+    "voice": "dacey",
+    "text": "Where is the pencil?"
+  },
+  {
+    "id": "example-school-1",
+    "voice": "peach",
+    "text": "我用铅笔画画。"
+  },
+  {
+    "id": "review-school-2",
+    "voice": "peach",
+    "text": "找一找，书包在哪里呢？"
+  },
+  {
+    "id": "review-school-2",
+    "voice": "dacey",
+    "text": "Point to the bag."
+  },
+  {
+    "id": "example-school-2",
+    "voice": "peach",
+    "text": "这是我的书包。"
+  },
+  {
+    "id": "review-school-3",
+    "voice": "peach",
+    "text": "找一找，尺子在哪里呢？"
+  },
+  {
+    "id": "review-school-3",
+    "voice": "dacey",
+    "text": "Show me the ruler."
+  },
+  {
+    "id": "example-school-3",
+    "voice": "peach",
+    "text": "我的尺子是绿色的。"
+  },
+  {
+    "id": "review-music-0",
+    "voice": "peach",
+    "text": "找一找，小提琴在哪里呢？"
+  },
+  {
+    "id": "review-music-0",
+    "voice": "dacey",
+    "text": "Can you find the violin?"
+  },
+  {
+    "id": "example-music-0",
+    "voice": "peach",
+    "text": "我拉小提琴。"
+  },
+  {
+    "id": "review-music-1",
+    "voice": "peach",
+    "text": "找一找，木琴在哪里呢？"
+  },
+  {
+    "id": "review-music-1",
+    "voice": "dacey",
+    "text": "Where is the xylophone?"
+  },
+  {
+    "id": "example-music-1",
+    "voice": "peach",
+    "text": "敲一敲木琴。"
+  },
+  {
+    "id": "review-music-2",
+    "voice": "peach",
+    "text": "找一找，鼓在哪里呢？"
+  },
+  {
+    "id": "review-music-2",
+    "voice": "dacey",
+    "text": "Point to the drum."
+  },
+  {
+    "id": "example-music-2",
+    "voice": "peach",
+    "text": "敲一敲鼓。"
+  },
+  {
+    "id": "review-music-3",
+    "voice": "peach",
+    "text": "找一找，吉他在哪里呢？"
+  },
+  {
+    "id": "review-music-3",
+    "voice": "dacey",
+    "text": "Show me the guitar."
+  },
+  {
+    "id": "example-music-3",
+    "voice": "peach",
+    "text": "我弹吉他。"
+  },
+  {
+    "id": "review-playroom-0",
+    "voice": "peach",
+    "text": "找一找，悠悠球在哪里呢？"
+  },
+  {
+    "id": "review-playroom-0",
+    "voice": "dacey",
+    "text": "Can you find the yo-yo?"
+  },
+  {
+    "id": "example-playroom-0",
+    "voice": "peach",
+    "text": "我的悠悠球上上下下。"
+  },
+  {
+    "id": "review-playroom-1",
+    "voice": "peach",
+    "text": "找一找，机器人在哪里呢？"
+  },
+  {
+    "id": "review-playroom-1",
+    "voice": "dacey",
+    "text": "Where is the robot?"
+  },
+  {
+    "id": "example-playroom-1",
+    "voice": "peach",
+    "text": "机器人会跳舞。"
+  },
+  {
+    "id": "review-playroom-2",
+    "voice": "peach",
+    "text": "找一找，娃娃在哪里呢？"
+  },
+  {
+    "id": "review-playroom-2",
+    "voice": "dacey",
+    "text": "Point to the doll."
+  },
+  {
+    "id": "example-playroom-2",
+    "voice": "peach",
+    "text": "抱抱娃娃。"
+  },
+  {
+    "id": "review-playroom-3",
+    "voice": "peach",
+    "text": "找一找，拼图在哪里呢？"
+  },
+  {
+    "id": "review-playroom-3",
+    "voice": "dacey",
+    "text": "Show me the puzzle."
+  },
+  {
+    "id": "example-playroom-3",
+    "voice": "peach",
+    "text": "我们来玩拼图吧。"
+  },
+  {
+    "id": "review-palace-0",
+    "voice": "peach",
+    "text": "找一找，女王在哪里呢？"
+  },
+  {
+    "id": "review-palace-0",
+    "voice": "dacey",
+    "text": "Can you find the queen?"
+  },
+  {
+    "id": "example-palace-0",
+    "voice": "peach",
+    "text": "向女王挥挥手。"
+  },
+  {
+    "id": "review-palace-1",
+    "voice": "peach",
+    "text": "找一找，国王在哪里呢？"
+  },
+  {
+    "id": "review-palace-1",
+    "voice": "dacey",
+    "text": "Where is the king?"
+  },
+  {
+    "id": "example-palace-1",
+    "voice": "peach",
+    "text": "国王在微笑。"
+  },
+  {
+    "id": "review-palace-2",
+    "voice": "peach",
+    "text": "找一找，王冠在哪里呢？"
+  },
+  {
+    "id": "review-palace-2",
+    "voice": "dacey",
+    "text": "Point to the crown."
+  },
+  {
+    "id": "example-palace-2",
+    "voice": "peach",
+    "text": "一顶闪亮的王冠！"
+  },
+  {
+    "id": "review-palace-3",
+    "voice": "peach",
+    "text": "找一找，城堡在哪里呢？"
+  },
+  {
+    "id": "review-palace-3",
+    "voice": "dacey",
+    "text": "Show me the castle."
+  },
+  {
+    "id": "example-palace-3",
+    "voice": "peach",
+    "text": "好大一座城堡！"
+  },
+  {
+    "id": "review-nature-0",
+    "voice": "peach",
+    "text": "找一找，树叶在哪里呢？"
+  },
+  {
+    "id": "review-nature-0",
+    "voice": "dacey",
+    "text": "Can you find the leaf?"
+  },
+  {
+    "id": "example-nature-0",
+    "voice": "peach",
+    "text": "一片绿叶！"
+  },
+  {
+    "id": "review-nature-1",
+    "voice": "peach",
+    "text": "找一找，鸟巢在哪里呢？"
+  },
+  {
+    "id": "review-nature-1",
+    "voice": "dacey",
+    "text": "Where is the nest?"
+  },
+  {
+    "id": "example-nature-1",
+    "voice": "peach",
+    "text": "鸟巢里有一颗蛋。"
+  },
+  {
+    "id": "review-nature-2",
+    "voice": "peach",
+    "text": "找一找，石头在哪里呢？"
+  },
+  {
+    "id": "review-nature-2",
+    "voice": "dacey",
+    "text": "Point to the rock."
+  },
+  {
+    "id": "example-nature-2",
+    "voice": "peach",
+    "text": "这块石头很硬。"
+  },
+  {
+    "id": "review-nature-3",
+    "voice": "peach",
+    "text": "找一找，蜜蜂在哪里呢？"
+  },
+  {
+    "id": "review-nature-3",
+    "voice": "dacey",
+    "text": "Show me the bee."
+  },
+  {
+    "id": "example-nature-3",
+    "voice": "peach",
+    "text": "蜜蜂会嗡嗡叫。"
+  },
+  {
+    "id": "review-kitchen-0",
+    "voice": "peach",
+    "text": "找一找，篮子在哪里呢？"
+  },
+  {
+    "id": "review-kitchen-0",
+    "voice": "dacey",
+    "text": "Can you find the basket?"
+  },
+  {
+    "id": "example-kitchen-0",
+    "voice": "peach",
+    "text": "把它放进篮子里。"
+  },
+  {
+    "id": "review-kitchen-1",
+    "voice": "peach",
+    "text": "找一找，杯子在哪里呢？"
+  },
+  {
+    "id": "review-kitchen-1",
+    "voice": "dacey",
+    "text": "Where is the cup?"
+  },
+  {
+    "id": "example-kitchen-1",
+    "voice": "peach",
+    "text": "这个杯子是蓝色的。"
+  },
+  {
+    "id": "review-kitchen-2",
+    "voice": "peach",
+    "text": "找一找，勺子在哪里呢？"
+  },
+  {
+    "id": "review-kitchen-2",
+    "voice": "dacey",
+    "text": "Point to the spoon."
+  },
+  {
+    "id": "example-kitchen-2",
+    "voice": "peach",
+    "text": "我用勺子。"
+  },
+  {
+    "id": "review-kitchen-3",
+    "voice": "peach",
+    "text": "找一找，碗在哪里呢？"
+  },
+  {
+    "id": "review-kitchen-3",
+    "voice": "dacey",
+    "text": "Show me the bowl."
+  },
+  {
+    "id": "example-kitchen-3",
+    "voice": "peach",
+    "text": "碗是空的。"
+  },
+  {
+    "id": "review-colors-0",
+    "voice": "peach",
+    "text": "找一找，红色在哪里呢？"
+  },
+  {
+    "id": "review-colors-0",
+    "voice": "dacey",
+    "text": "Can you find something red?"
+  },
+  {
+    "id": "example-colors-0",
+    "voice": "peach",
+    "text": "苹果是红色的。"
+  },
+  {
+    "id": "review-colors-1",
+    "voice": "peach",
+    "text": "找一找，蓝色在哪里呢？"
+  },
+  {
+    "id": "review-colors-1",
+    "voice": "dacey",
+    "text": "Can you find something blue?"
+  },
+  {
+    "id": "example-colors-1",
+    "voice": "peach",
+    "text": "天空是蓝色的。"
+  },
+  {
+    "id": "review-colors-2",
+    "voice": "peach",
+    "text": "找一找，绿色在哪里呢？"
+  },
+  {
+    "id": "review-colors-2",
+    "voice": "dacey",
+    "text": "Can you find something green?"
+  },
+  {
+    "id": "example-colors-2",
+    "voice": "peach",
+    "text": "树叶是绿色的。"
+  },
+  {
+    "id": "review-colors-3",
+    "voice": "peach",
+    "text": "找一找，黄色在哪里呢？"
+  },
+  {
+    "id": "review-colors-3",
+    "voice": "dacey",
+    "text": "Can you find something yellow?"
+  },
+  {
+    "id": "example-colors-3",
+    "voice": "peach",
+    "text": "香蕉是黄色的。"
+  },
+  {
+    "id": "cue-01",
+    "voice": "peach",
+    "text": "准备好了吗？我们出发吧！"
+  },
+  {
+    "id": "cue-01",
+    "voice": "dacey",
+    "text": "Ready? Off we go!"
+  },
+  {
+    "id": "cue-02",
+    "voice": "peach",
+    "text": "欢迎回来！我们接着上次的地方继续吧。"
+  },
+  {
+    "id": "cue-02",
+    "voice": "dacey",
+    "text": "Welcome back! Let's pick up where we left off."
+  },
+  {
+    "id": "cue-03",
+    "voice": "peach",
+    "text": "用手指轻轻点一下屏幕。"
+  },
+  {
+    "id": "cue-03",
+    "voice": "dacey",
+    "text": "Tap the screen with your finger."
+  },
+  {
+    "id": "cue-04",
+    "voice": "peach",
+    "text": "把它拖到合适的位置，然后松手。"
+  },
+  {
+    "id": "cue-04",
+    "voice": "dacey",
+    "text": "Drag it into place and let go."
+  },
+  {
+    "id": "cue-05",
+    "voice": "peach",
+    "text": "按住这个按钮，听到声音再松开。"
+  },
+  {
+    "id": "cue-05",
+    "voice": "dacey",
+    "text": "Hold this button until you hear the sound."
+  },
+  {
+    "id": "cue-06",
+    "voice": "peach",
+    "text": "小手往左滑一滑。"
+  },
+  {
+    "id": "cue-06",
+    "voice": "dacey",
+    "text": "Swipe to the left."
+  },
+  {
+    "id": "cue-07",
+    "voice": "peach",
+    "text": "试试往右边滑一下。"
+  },
+  {
+    "id": "cue-07",
+    "voice": "dacey",
+    "text": "Try swiping to the right."
+  },
+  {
+    "id": "cue-08",
+    "voice": "peach",
+    "text": "别着急，想一想。"
+  },
+  {
+    "id": "cue-08",
+    "voice": "dacey",
+    "text": "Take your time. Think it over."
+  },
+  {
+    "id": "cue-09",
+    "voice": "peach",
+    "text": "再听一次，注意最后一个音。"
+  },
+  {
+    "id": "cue-09",
+    "voice": "dacey",
+    "text": "Listen again. Pay attention to the last sound."
+  },
+  {
+    "id": "cue-10",
+    "voice": "peach",
+    "text": "轮到你了，大声说出来吧！"
+  },
+  {
+    "id": "cue-10",
+    "voice": "dacey",
+    "text": "Your turn! Say it out loud."
+  },
+  {
+    "id": "cue-11",
+    "voice": "peach",
+    "text": "我们一起慢慢读。"
+  },
+  {
+    "id": "cue-11",
+    "voice": "dacey",
+    "text": "Let's read it slowly together."
+  },
+  {
+    "id": "cue-12",
+    "voice": "peach",
+    "text": "这个单词，你还记得吗？"
+  },
+  {
+    "id": "cue-12",
+    "voice": "dacey",
+    "text": "Do you remember this word?"
+  },
+  {
+    "id": "cue-13",
+    "voice": "peach",
+    "text": "谁能帮我找到一模一样的图案？"
+  },
+  {
+    "id": "cue-13",
+    "voice": "dacey",
+    "text": "Can you help me find a matching picture?"
+  },
+  {
+    "id": "cue-14",
+    "voice": "peach",
+    "text": "选出不一样的那一个。"
+  },
+  {
+    "id": "cue-14",
+    "voice": "dacey",
+    "text": "Which one is different?"
+  },
+  {
+    "id": "cue-15",
+    "voice": "peach",
+    "text": "刚才少了什么东西？"
+  },
+  {
+    "id": "cue-15",
+    "voice": "dacey",
+    "text": "What's missing?"
+  },
+  {
+    "id": "cue-16",
+    "voice": "peach",
+    "text": "来数一数，一共有几个？"
+  },
+  {
+    "id": "cue-16",
+    "voice": "dacey",
+    "text": "Let's count. How many are there?"
+  },
+  {
+    "id": "cue-17",
+    "voice": "peach",
+    "text": "哇，你一下就找到了！"
+  },
+  {
+    "id": "cue-17",
+    "voice": "dacey",
+    "text": "Wow! You found it right away!"
+  },
+  {
+    "id": "cue-18",
+    "voice": "peach",
+    "text": "答对啦！送你一颗小星星！"
+  },
+  {
+    "id": "cue-18",
+    "voice": "dacey",
+    "text": "That's right! Here's a star for you!"
+  },
+  {
+    "id": "cue-19",
+    "voice": "peach",
+    "text": "差一点点！再试一次吧。"
+  },
+  {
+    "id": "cue-19",
+    "voice": "dacey",
+    "text": "So close! Give it another try."
+  },
+  {
+    "id": "cue-20",
+    "voice": "peach",
+    "text": "再来一局，还是休息一下？"
+  },
+  {
+    "id": "cue-20",
+    "voice": "dacey",
+    "text": "One more round, or is it time for a break?"
+  },
+  {
+    "id": "cue-21",
+    "voice": "peach",
+    "text": "停一停，让眼睛休息一会儿。"
+  },
+  {
+    "id": "cue-21",
+    "voice": "dacey",
+    "text": "Let's stop and rest our eyes for a moment."
+  },
+  {
+    "id": "cue-22",
+    "voice": "peach",
+    "text": "今天的任务完成啦！"
+  },
+  {
+    "id": "cue-22",
+    "voice": "dacey",
+    "text": "You finished all your tasks for today!"
+  },
+  {
+    "id": "cue-23",
+    "voice": "peach",
+    "text": "恭喜你，解锁了新的故事！"
+  },
+  {
+    "id": "cue-23",
+    "voice": "dacey",
+    "text": "You've unlocked a new story!"
+  },
+  {
+    "id": "cue-24",
+    "voice": "peach",
+    "text": "还有最后一步，加油！"
+  },
+  {
+    "id": "cue-24",
+    "voice": "dacey",
+    "text": "Just one more step. You can do it!"
+  },
+  {
+    "id": "cue-25",
+    "voice": "peach",
+    "text": "第一关，听声音，找图片。"
+  },
+  {
+    "id": "cue-25",
+    "voice": "dacey",
+    "text": "Level one. Listen and find the picture."
+  },
+  {
+    "id": "cue-26",
+    "voice": "peach",
+    "text": "第二关，跟着我读。"
+  },
+  {
+    "id": "cue-26",
+    "voice": "dacey",
+    "text": "Level two. Repeat after me."
+  },
+  {
+    "id": "cue-27",
+    "voice": "peach",
+    "text": "第三关，把字母排好队。"
+  },
+  {
+    "id": "cue-27",
+    "voice": "dacey",
+    "text": "Level three. Put the letters in order."
+  },
+  {
+    "id": "cue-28",
+    "voice": "peach",
+    "text": "挑战开始！三，二，一！"
+  },
+  {
+    "id": "cue-28",
+    "voice": "dacey",
+    "text": "Get ready! Three, two, one, go!"
+  },
+  {
+    "id": "cue-29",
+    "voice": "peach",
+    "text": "快看，那里有一扇神秘的小门。"
+  },
+  {
+    "id": "cue-29",
+    "voice": "dacey",
+    "text": "Look! There's a tiny secret door."
+  },
+  {
+    "id": "cue-30",
+    "voice": "peach",
+    "text": "我们要坐船，还是坐火车呢？"
+  },
+  {
+    "id": "cue-30",
+    "voice": "dacey",
+    "text": "Should we take the boat or the train?"
+  },
+  {
+    "id": "cue-31",
+    "voice": "peach",
+    "text": "打开麦克风，录下你的声音。"
+  },
+  {
+    "id": "cue-31",
+    "voice": "dacey",
+    "text": "Turn on the microphone and record your voice."
+  },
+  {
+    "id": "cue-32",
+    "voice": "peach",
+    "text": "录好啦，听听自己的声音吧。"
+  },
+  {
+    "id": "cue-32",
+    "voice": "dacey",
+    "text": "All done! Let's hear your recording."
+  },
+  {
+    "id": "cue-33",
+    "voice": "peach",
+    "text": "想从头再听一遍吗？"
+  },
+  {
+    "id": "cue-33",
+    "voice": "dacey",
+    "text": "Would you like to hear it from the beginning?"
+  },
+  {
+    "id": "cue-34",
+    "voice": "peach",
+    "text": "轻轻翻到下一页。"
+  },
+  {
+    "id": "cue-34",
+    "voice": "dacey",
+    "text": "Gently turn the page."
+  },
+  {
+    "id": "cue-35",
+    "voice": "peach",
+    "text": "故事讲完啦。你最喜欢谁呢？"
+  },
+  {
+    "id": "cue-35",
+    "voice": "dacey",
+    "text": "The end. Who was your favorite character?"
+  },
+  {
+    "id": "cue-36",
+    "voice": "peach",
+    "text": "今天读得真认真，明天见！"
+  },
+  {
+    "id": "cue-36",
+    "voice": "dacey",
+    "text": "You worked hard today. See you tomorrow!"
+  },
+  {
+    "id": "cue-37",
+    "voice": "peach",
+    "text": "把小手放在膝盖上，坐坐好。"
+  },
+  {
+    "id": "cue-37",
+    "voice": "dacey",
+    "text": "Sit up tall and put your hands on your knees."
+  },
+  {
+    "id": "cue-38",
+    "voice": "peach",
+    "text": "我们来唱一首歌吧！"
+  },
+  {
+    "id": "cue-38",
+    "voice": "dacey",
+    "text": "Let's sing a song together!"
+  },
+  {
+    "id": "cue-39",
+    "voice": "peach",
+    "text": "跟着节奏拍手。"
+  },
+  {
+    "id": "cue-39",
+    "voice": "dacey",
+    "text": "Clap your hands to the beat."
+  },
+  {
+    "id": "cue-40",
+    "voice": "peach",
+    "text": "快听！远处传来了什么声音？"
+  },
+  {
+    "id": "cue-40",
+    "voice": "dacey",
+    "text": "Listen! What's that sound in the distance?"
+  },
+  {
+    "id": "cue-41",
+    "voice": "peach",
+    "text": "新的一天开始了，早上好！"
+  },
+  {
+    "id": "cue-41",
+    "voice": "dacey",
+    "text": "It's a brand new day. Good morning!"
+  },
+  {
+    "id": "cue-42",
+    "voice": "peach",
+    "text": "午饭时间到了，先去洗手吧。"
+  },
+  {
+    "id": "cue-42",
+    "voice": "dacey",
+    "text": "It's lunchtime. Let's wash our hands first."
+  },
+  {
+    "id": "cue-43",
+    "voice": "peach",
+    "text": "你想要苹果，还是香蕉？"
+  },
+  {
+    "id": "cue-43",
+    "voice": "dacey",
+    "text": "Would you like an apple or a banana?"
+  },
+  {
+    "id": "cue-44",
+    "voice": "peach",
+    "text": "喝一口水，我们就出发。"
+  },
+  {
+    "id": "cue-44",
+    "voice": "dacey",
+    "text": "Have a sip of water before we go."
+  },
+  {
+    "id": "cue-45",
+    "voice": "peach",
+    "text": "关上小灯，做个好梦。"
+  },
+  {
+    "id": "cue-45",
+    "voice": "dacey",
+    "text": "Turn off the light. Sweet dreams."
+  }
+]

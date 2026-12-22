@@ -1,0 +1,14 @@
+.env*
+*.key
+*.token
+.cache/
+audio/
+*.part
+*.log
+node_modules/
+.DS_Store
+
+.venv/
+models/
+__pycache__/
+voice-studio-*.zip

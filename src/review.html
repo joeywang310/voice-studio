@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; media-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>光的接力 · 配音试听</title>
+<style>
+:root{font:16px/1.6 -apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif;color:#163b36;background:#f4f6f1}
+body{width:min(820px,92%);margin:34px auto}
+*{box-sizing:border-box}
+header,nav,.row,#group,.version,.cue{display:flex;align-items:center;gap:10px}
+header,.row{justify-content:space-between}
+header{border-bottom:1px solid #d9e3db;padding-bottom:16px}
+header b{font-size:19px;letter-spacing:-.5px}
+svg{width:33px;height:33px;padding:7px;background:#00725e;border-radius:10px;vertical-align:middle;margin-right:6px}
+h1{font-size:clamp(28px,5vw,40px);line-height:1.3;margin:24px 0 3px;letter-spacing:-1px}
+p,small,#tip{color:#5d736b;font-size:14px;margin:0}
+button{font:inherit;cursor:pointer;border:1px solid transparent;border-radius:10px;color:inherit;background:none;padding:8px 14px}
+nav{background:#e4ebe4;border-radius:12px;gap:0;padding:3px;font-size:14px}
+nav button{padding:6px 12px}
+nav button[aria-pressed=true]{background:white;box-shadow:0 1px 3px #192c250d}
+.lead{margin:0 0 21px;align-items:end}
+#group{margin-bottom:12px;align-items:stretch}
+.version{border-radius:14px;background:#fff;border-color:#dbe5dd;flex:1;flex-direction:column;align-items:flex-start;gap:0;padding:13px 16px;text-align:left}
+.version[aria-pressed=true]{border-color:#00816a;background:#e7f5ec;box-shadow:0 0 0 1px #00816a}
+.version[aria-pressed=true] b:before{content:"● ";color:#00816a;font-size:13px}
+.player{padding:18px 22px;background:#113d37;color:#fff;border-radius:15px}
+.player .row{margin-bottom:10px;flex-wrap:wrap}
+.player a{color:#b8f1d4;font-size:13px;text-decoration:none}
+audio{display:block;width:100%;height:40px}
+#tip{margin:12px 0 20px;min-height:44px}
+h2{font-size:18px;margin:0}
+#whole{font-size:14px;font-weight:600;color:#007561}
+#cues{background:white;border:1px solid #dbe5dd;border-radius:15px;padding:3px 14px;margin-top:4px}
+.cue{border-radius:0;border:0;border-bottom:1px solid #edf0ed;padding:13px 8px;text-align:left;font-size:15px;width:100%;gap:13px}
+.cue:last-child{border-bottom:0}
+.cue:hover,#whole:hover{background:#f2f8f5}
+.cue[aria-pressed=true]{color:#006c56;background:#f0faf5;font-weight:600}
+.cue span:first-child{color:#19866f;font-size:13px}
+.cue small{white-space:nowrap;min-width:45px}
+.cue time{font:12px monospace;margin-left:auto;color:#728680}
+footer{font-size:12px;margin:18px 0;color:#677b73}
+@media(max-width:590px){
+body{margin-top:18px}.lead{display:block}nav{margin-top:14px}nav button{flex:1}header small{font-size:12px}
+.version{padding:10px 8px}#group{gap:6px}.version b{font-size:14px}.version small{font-size:12px}
+.cue{font-size:14px;gap:7px;padding:12px 2px}.cue time{display:none}.cue small{min-width:40px;font-size:12px}
+#cues{padding:3px 10px}.player{padding:14px}}
+</style>
+<header><b><svg viewBox="0 0 24 24"><path stroke="#fff" stroke-linecap="round" stroke-width="2" d="M3 9v6m4-10v14m5-17v20m5-16v12m4-8v4"/></svg>Voice Studio</b><small>本地试听 · 无需联网</small></header>
+<div class="row lead"><div><h1>光的接力</h1><p>奈克赛斯奥特曼 · 5 句故事旁白</p></div><nav><button aria-pressed="true" id="demo">成品试听</button><button aria-pressed="false" id="ab">微调对照</button></nav></div>
+<div id="group"></div>
+<div class="player"><div class="row"><strong id="now"></strong><a id="dl" download>下载当前 MP3 ↓</a></div><audio id="audio" controls preload="metadata"></audio></div>
+<div id="tip"></div>
+<div class="row"><h2>逐句比较</h2><button id="whole">从头播放全部 ▶</button></div>
+<div id="cues"></div>
+<footer>全部音轨由 AI 合成。云端版使用豆包语音 2.0，其余版本在 Mac 本地合成。</footer>
+<script>
+const clips=/*RECORDINGS*/{}
+const el=s=>document.getElementById(s),audio=el('audio')
+let key='peach',focusLine=-1,sequence=0
+const modes=['好奇','揭晓','惊喜','低语','温柔']
+function focusCue(i){
+ focusLine=i
+ Array.from(el('cues').children).forEach((b,n)=>b.setAttribute('aria-pressed',n===i))
+ el('now').textContent=clips[key].name+' · '+(i<0?'完整旁白':'第 '+(i+1)+' 句')
+}
+function playCue(i){
+ audio.pause()
+ focusCue(i)
+ const current=++sequence
+ const start=()=>{
+  if(current!==sequence)return
+  audio.currentTime=i<0?0:clips[key].lines[i][1]
+  audio.play().catch(()=>{})
+ }
+ if(audio.readyState>=1)start()
+ else audio.addEventListener('loadedmetadata',start,{once:true})
+}
+function setVoice(k,run){
+ audio.pause();sequence++;key=k
+ const clip=clips[k]
+ audio.src=clip.src
+ el('dl').href=clip.src
+ el('dl').download='光的接力-'+clip.name+'.mp3'
+ for(const b of el('group').children)b.setAttribute('aria-pressed',b.dataset.key===k)
+ el('cues').replaceChildren()
+ clip.lines.forEach(([text,a,b],i)=>{
+  const btn=document.createElement('button')
+  btn.className='cue'
+  btn.innerHTML='<span>▶</span><small></small><span></span><time></time>'
+  btn.children[1].textContent=modes[i]
+  btn.children[2].textContent=text
+  btn.children[3].textContent=(b-a).toFixed(1)+'s'
+  btn.onclick=()=>playCue(i)
+  el('cues').append(btn)
+ })
+ focusCue(focusLine)
+ if(run)playCue(focusLine)
+}
+function mode(ab){
+ el('ab').setAttribute('aria-pressed',ab)
+ el('demo').setAttribute('aria-pressed',!ab)
+ el('tip').textContent=ab?'两版使用相同台词、参考录音、随机种子、语速和停顿，只切换微调参数。点选下方一句，再切换 A 和 B 可比较同一句。':'点下方任一句，再切换上方音色，即可重听同一句。甜美桃子离线版逐句选录并调整节奏，小柚使用本地设计的声音。'
+ const keys=ab?['base','tuned']:['peach','cloud','yuzu']
+ el('group').replaceChildren()
+ for(const k of keys){
+  const b=document.createElement('button')
+  b.className='version';b.dataset.key=k
+  b.innerHTML='<b></b><small></small>'
+  b.firstChild.textContent=clips[k].name
+  b.lastChild.textContent=clips[k].desc
+  b.onclick=()=>setVoice(k,true)
+  el('group').append(b)
+ }
+ setVoice(keys[0],false)
+}
+function progress(){
+ if(focusLine>=0 && !audio.paused && audio.currentTime>=clips[key].lines[focusLine][2])audio.pause()
+ if(!audio.paused)requestAnimationFrame(progress)
+}
+audio.onplaying=progress
+audio.onseeking=()=>{if(focusLine>=0){const [,a,b]=clips[key].lines[focusLine];if(audio.currentTime<a-.05||audio.currentTime>b+.05)focusCue(-1)}}
+el('ab').onclick=()=>mode(true)
+el('demo').onclick=()=>mode(false)
+el('whole').onclick=()=>playCue(-1)
+mode(false)
+</script></html>

@@ -1,0 +1,28 @@
+{
+  "peach": {
+    "name": "甜美桃子 2.0",
+    "language": "zh-CN",
+    "speaker": "zh_female_tianmeitaozi_uranus_bigtts",
+    "rate": 0
+  },
+  "dacey": {
+    "name": "Dacey",
+    "language": "en-US",
+    "speaker": "en_female_dacey_uranus_bigtts",
+    "rate": -10
+  },
+  "tingting": {
+    "name": "婷婷 · 本机",
+    "language": "zh-CN",
+    "speaker": "Tingting",
+    "rate": 0,
+    "local": true
+  },
+  "samantha": {
+    "name": "Samantha · 本机",
+    "language": "en-US",
+    "speaker": "Samantha",
+    "rate": 0,
+    "local": true
+  }
+}
