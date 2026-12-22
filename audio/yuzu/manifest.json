@@ -1,0 +1,47 @@
+[
+  {
+    "voice": "yuzu",
+    "file": "warm.wav",
+    "id": "warm",
+    "text": "小院里的石榴树长出了新叶，小鸟也在树上搭好了窝。",
+    "from": "anchor",
+    "source": "Qwen3-TTS-12Hz-1.7B-VoiceDesign-4bit",
+    "sha256": "3f72205e094410612954fb987b497a1c6d2db56ce91e3d250b0431fc46517921"
+  },
+  {
+    "voice": "yuzu",
+    "file": "curious.wav",
+    "id": "curious",
+    "text": "小蜗牛也有牙齿？它的牙齿藏在哪儿呢？",
+    "from": "wonder-18",
+    "source": "Qwen3-TTS-12Hz-1.7B-VoiceDesign-4bit",
+    "sha256": "2800374ac01d7ff3e57568de1957ef14bbd68837e8a58706ffef8747a807459e"
+  },
+  {
+    "voice": "yuzu",
+    "file": "adventure.wav",
+    "id": "adventure",
+    "text": "别眨眼，精彩的魔术马上就要开始啦！",
+    "from": "spark-17",
+    "source": "Qwen3-TTS-12Hz-1.7B-VoiceDesign-4bit",
+    "sha256": "cecaa48e8c6be60b555610538215f4beab41e560d29a981fa974be85bead5732"
+  },
+  {
+    "voice": "yuzu",
+    "file": "night.wav",
+    "id": "night",
+    "text": "你知道吗？这封信已经等了整整一百年。",
+    "from": "hush-14",
+    "source": "Qwen3-TTS-12Hz-1.7B-VoiceDesign-4bit",
+    "sha256": "3edff48dc0ef17e72e4c056d4b9bb36e579b8373b3236063f365f3b9a9bf3562"
+  },
+  {
+    "voice": "yuzu",
+    "file": "gentle.wav",
+    "id": "gentle",
+    "text": "有时候，一个拥抱就能让人觉得好温暖。",
+    "from": "tender-02",
+    "source": "Qwen3-TTS-12Hz-1.7B-VoiceDesign-4bit",
+    "sha256": "19760b6dbec61490fe6a653478a1fcda13f66291a56dcdb84c3fdb49dbf2f3e2"
+  }
+]

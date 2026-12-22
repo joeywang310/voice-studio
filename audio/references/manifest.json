@@ -1,0 +1,506 @@
+[
+  {
+    "id": "warm",
+    "voice": "peach",
+    "file": "peach/warm.mp3",
+    "hash": "da816b62094053d9098a300697c1d77874d66f231e97021b5f642d5eb8157a4f",
+    "text": "早上好呀！今天的天气真不错。我们带上水壶和小背包，一起去公园里走走吧。",
+    "speaker": "zh_female_tianmeitaozi_uranus_bigtts",
+    "audio_params": {
+      "format": "mp3",
+      "sample_rate": 24000,
+      "speech_rate": 0
+    },
+    "sha256": "11724a3aa1d303c70b42dcda0a8ab9735c69d9e001468a771f5709aa745d848c"
+  },
+  {
+    "id": "warm",
+    "voice": "dacey",
+    "file": "dacey/warm.mp3",
+    "hash": "1113a1fa0955067941242b3187bdb58ddffebc524ad1293a8f23306988fa002a",
+    "text": "Good morning! It's a beautiful day. Let's grab our water bottles and take a walk in the park.",
+    "speaker": "en_female_dacey_uranus_bigtts",
+    "audio_params": {
+      "format": "mp3",
+      "sample_rate": 24000,
+      "speech_rate": -10
+    },
+    "sha256": "47903d6ef381ae3c671caf37b7d1bd7fc854b1f09c1be3a77091dc0c5e9b1f48"
+  },
+  {
+    "id": "story",
+    "voice": "peach",
+    "file": "peach/story.mp3",
+    "hash": "e86a21b2ca55c1742c4e409a1c5f034542804786bd5bb17c1d5f0ad8effca9a0",
+    "text": "天刚蒙蒙亮，小松鼠就推开了窗户。树枝上停着一只蓝色的小鸟，正在轻轻地唱歌。",
+    "speaker": "zh_female_tianmeitaozi_uranus_bigtts",
+    "audio_params": {
+      "format": "mp3",
+      "sample_rate": 24000,
+      "speech_rate": 0
+    },
+    "sha256": "d58317c5656731d38e51c31a94c4361a17625aa0d2e5420bbdb02da46e3ae656"
+  },
+  {
+    "id": "story",
+    "voice": "dacey",
+    "file": "dacey/story.mp3",
+    "hash": "149b39279bb1f086dec7e2ff105146a19af83ed1e80dcdc220850789b88b2e3d",
+    "text": "Just before sunrise, a little squirrel opened the window. A tiny blue bird was singing softly in the tree.",
+    "speaker": "en_female_dacey_uranus_bigtts",
+    "audio_params": {
+      "format": "mp3",
+      "sample_rate": 24000,
+      "speech_rate": -10
+    },
+    "sha256": "6c78f4b678a5a42b0b0706a184645c475c86625bb88da90d0b3769891b667c3e"
+  },
+  {
+    "id": "curious",
+    "voice": "peach",
+    "file": "peach/curious.mp3",
+    "hash": "d5c4fe22eef653c1fd44ab5b6aafa1ef78d46068cd0699b676bd35021a6477b4",
+    "text": "咦，草丛里怎么有个小小的脚印？你猜猜看，昨天晚上是谁来过这里呢？",
+    "speaker": "zh_female_tianmeitaozi_uranus_bigtts",
+    "audio_params": {
+      "format": "mp3",
+      "sample_rate": 24000,
+      "speech_rate": 0
+    },
+    "sha256": "f682ce93b77582a1c21b5bf56bd000e756c4495a3c1de9d8b9291aeb1275919b"
+  },
+  {
+    "id": "curious",
+    "voice": "dacey",
+    "file": "dacey/curious.mp3",
+    "hash": "392586adf6cc34d19a2fee655871b7d2d9221e07a9473788c55f122341bae8f2",
+    "text": "Wait a minute. Is that a tiny footprint in the grass? Who do you think came to visit us last night?",
+    "speaker": "en_female_dacey_uranus_bigtts",
+    "audio_params": {
+      "format": "mp3",
+      "sample_rate": 24000,
+      "speech_rate": -10
+    },
+    "sha256": "03af6145a24048845b89148f2c1111dc10c93a0f5581c706f8ad94824e7f3cce"
+  },
+  {
+    "id": "cheer",
+    "voice": "peach",
+    "file": "peach/cheer.mp3",
+    "hash": "de872cbd540bd937124fe29438f34d61d51a811280587ffeeefba6389e9b9aac",
+    "text": "太棒啦！刚才那么难的一关，你居然自己想出了办法。快来看看，宝箱里藏着什么惊喜！",
+    "speaker": "zh_female_tianmeitaozi_uranus_bigtts",
+    "audio_params": {
+      "format": "mp3",
+      "sample_rate": 24000,
+      "speech_rate": 0
+    },
+    "sha256": "d420a662943c1d5c6e20de39c962c1d3662d854d7270b4a7f2afc61752354cd7"
+  },
+  {
+    "id": "cheer",
+    "voice": "dacey",
+    "file": "dacey/cheer.mp3",
+    "hash": "483ee5bbca621d14ae30304817480d425ad1eca24951ba1181b27e5b53071034",
+    "text": "You did it! You figured out that tricky puzzle all by yourself. Let's see what's inside the treasure chest!",
+    "speaker": "en_female_dacey_uranus_bigtts",
+    "audio_params": {
+      "format": "mp3",
+      "sample_rate": 24000,
+      "speech_rate": -10
+    },
+    "sha256": "a315f7a8579f2247ebca0bb403d015a3b39496e582cc6242b1c220326d728d5c"
+  },
+  {
+    "id": "calm",
+    "voice": "peach",
+    "file": "peach/calm.mp3",
+    "hash": "2fa33babaaedb713a695911b07b7a46ee38fb5527cc4536a9eb4a81b553d35bc",
+    "text": "现在，轻轻闭上眼睛。慢慢吸一口气，再慢慢呼出来。听，窗外的雨声越来越小了。",
+    "speaker": "zh_female_tianmeitaozi_uranus_bigtts",
+    "audio_params": {
+      "format": "mp3",
+      "sample_rate": 24000,
+      "speech_rate": 0
+    },
+    "sha256": "e618192920e77d6df6cb6b19ae2e57650f69ea17636045d8f85a7a85b52a3f4a"
+  },
+  {
+    "id": "calm",
+    "voice": "dacey",
+    "file": "dacey/calm.mp3",
+    "hash": "8659e8d6b1900487b415ffb5ceb685731459945a5d65c574657ea7b7f913878a",
+    "text": "Close your eyes and take a slow, deep breath. Now let it out. Can you hear the rain getting softer?",
+    "speaker": "en_female_dacey_uranus_bigtts",
+    "audio_params": {
+      "format": "mp3",
+      "sample_rate": 24000,
+      "speech_rate": -10
+    },
+    "sha256": "5bac65e313c27edf1cda9e65caa237dd9856d0ebe02e15fd508d1475b587461d"
+  },
+  {
+    "id": "explain",
+    "voice": "peach",
+    "file": "peach/explain.mp3",
+    "hash": "0dc3a03933dbeb9fb2eb3b2124079133ac3b755d10f0450ae03605cd85f048ac",
+    "text": "先把纸对折，再沿着中间的折痕剪开。两张大小相同的长方形就做好了。",
+    "speaker": "zh_female_tianmeitaozi_uranus_bigtts",
+    "audio_params": {
+      "format": "mp3",
+      "sample_rate": 24000,
+      "speech_rate": 0
+    },
+    "sha256": "f3de2080097f9972d87b660fa2569648c07b03b26b988b70f1d8890bf98b0ba5"
+  },
+  {
+    "id": "explain",
+    "voice": "dacey",
+    "file": "dacey/explain.mp3",
+    "hash": "aaeb5142b8cb173949c2720f799b9c7d503ce8120a37671d4b1a598da6e68e76",
+    "text": "First, fold the paper in half. Then cut along the crease. Now you have two rectangles of the same size.",
+    "speaker": "en_female_dacey_uranus_bigtts",
+    "audio_params": {
+      "format": "mp3",
+      "sample_rate": 24000,
+      "speech_rate": -10
+    },
+    "sha256": "4b28d3ba537882ab96ffaf0118aae816ea70df95065f57d344df9bffeba1f84f"
+  },
+  {
+    "id": "intro",
+    "voice": "peach",
+    "file": "peach/intro.mp3",
+    "hash": "6d9a3a48fda5538b89e724eed71a0d5e6cec79a27a96a09b46c967ecca4bc7e6",
+    "text": "你好，欢迎来到今天的故事时间。找一个舒服的位置坐下来，准备好了吗？我们开始吧！",
+    "speaker": "zh_female_tianmeitaozi_uranus_bigtts",
+    "audio_params": {
+      "format": "mp3",
+      "sample_rate": 24000,
+      "speech_rate": 0
+    },
+    "sha256": "1ccfe1fabae20ac6150dbfeaf796b4cf0f07ea8de6abd2e3187aebd0ac968fbb"
+  },
+  {
+    "id": "intro",
+    "voice": "dacey",
+    "file": "dacey/intro.mp3",
+    "hash": "ef088d8f1c10118a789c3eb45d40e290a75719afe37652af0ffaaaad86b6aa55",
+    "text": "Hi there, and welcome to story time. Find a cozy spot and make yourself comfortable. Are you ready? Let's begin!",
+    "speaker": "en_female_dacey_uranus_bigtts",
+    "audio_params": {
+      "format": "mp3",
+      "sample_rate": 24000,
+      "speech_rate": -10
+    },
+    "sha256": "9dbe0aa893e09707fd2717f379ff3071b1f395bd7ed393f59ed1d9f70a65b181"
+  },
+  {
+    "id": "gentle",
+    "voice": "peach",
+    "file": "peach/gentle.mp3",
+    "hash": "bdeb2a235e2a9cd267318632f35f958cfee4c278b1a276f377972a8f37c6beed",
+    "text": "没关系，我们可以再试一次。先听清楚声音，然后用手指轻轻点一下你选中的图片。",
+    "speaker": "zh_female_tianmeitaozi_uranus_bigtts",
+    "audio_params": {
+      "format": "mp3",
+      "sample_rate": 24000,
+      "speech_rate": 0
+    },
+    "sha256": "58c37ea096c320311131bcf5c9e05c9f1b39001741acdd664765174f288fe731"
+  },
+  {
+    "id": "gentle",
+    "voice": "dacey",
+    "file": "dacey/gentle.mp3",
+    "hash": "ea0827e7169f34cf4d9cb16503124dca46d6503a903999e7f9fdb1db730560a5",
+    "text": "That's okay. We can try again. Listen carefully, and then gently tap the picture you choose.",
+    "speaker": "en_female_dacey_uranus_bigtts",
+    "audio_params": {
+      "format": "mp3",
+      "sample_rate": 24000,
+      "speech_rate": -10
+    },
+    "sha256": "6a1966e83f169aef3e65e8565b8f0cae972753c5344aac383e275661e8131690"
+  },
+  {
+    "id": "question",
+    "voice": "peach",
+    "file": "peach/question.mp3",
+    "hash": "998be2dc1b7794443292ff46dd7f8e54a265d9c04acd7c63b94e375e8a9d128e",
+    "text": "你更喜欢哪一种颜色呢？是草地一样的绿色，还是天空一样的蓝色？说说你的想法吧。",
+    "speaker": "zh_female_tianmeitaozi_uranus_bigtts",
+    "audio_params": {
+      "format": "mp3",
+      "sample_rate": 24000,
+      "speech_rate": 0
+    },
+    "sha256": "903359660d890a223e23ba6b7d5f5b1b299868b0662375b2d5e9f70793c0952b"
+  },
+  {
+    "id": "question",
+    "voice": "dacey",
+    "file": "dacey/question.mp3",
+    "hash": "f725ea96c5ada28b93d9a3cfdafe3d8b3b1f5d6b4dfc5d35e68ba9e07585d60a",
+    "text": "Which color do you like better? Is it the green of the grass, or the blue of the sky? Tell me what you think.",
+    "speaker": "en_female_dacey_uranus_bigtts",
+    "audio_params": {
+      "format": "mp3",
+      "sample_rate": 24000,
+      "speech_rate": -10
+    },
+    "sha256": "6281c492dc4885080fa78b848316d3763bf0cf197ae5fd08932d3b612cfef8fe"
+  },
+  {
+    "id": "neutral",
+    "voice": "peach",
+    "file": "peach/neutral.mp3",
+    "hash": "a69d5848685b1443389fed29c87b533965ca7a1dfb74c8d7d62e229e8bafb044",
+    "text": "这座城市的中心有一条小河。过了桥，向右拐，你就能看到一家开满鲜花的小店。",
+    "speaker": "zh_female_tianmeitaozi_uranus_bigtts",
+    "audio_params": {
+      "format": "mp3",
+      "sample_rate": 24000,
+      "speech_rate": 0
+    },
+    "sha256": "3b19c71d7795830ced0887bceb9c8f5498020a9018fbd3445442a9e0ee7bf6ca"
+  },
+  {
+    "id": "neutral",
+    "voice": "dacey",
+    "file": "dacey/neutral.mp3",
+    "hash": "c24c5e63201790568f2b71b50d3860e49237228a1897705c96692d6978a3beaa",
+    "text": "A small river runs through the center of town. Cross the bridge and turn right. You'll see a little shop filled with flowers.",
+    "speaker": "en_female_dacey_uranus_bigtts",
+    "audio_params": {
+      "format": "mp3",
+      "sample_rate": 24000,
+      "speech_rate": -10
+    },
+    "sha256": "6aa6e71be386de41c710b931fdf775810e078d922d4120de7b1b358091369853"
+  },
+  {
+    "id": "numbers",
+    "voice": "peach",
+    "file": "peach/numbers.mp3",
+    "hash": "15a78d6179b2f55496090603f1aa0a6b10cc17140b24db960d3b22ab097bc26c",
+    "text": "现在是下午三点一刻。还有十五分钟，开往海边的第二班小火车就要出发了。",
+    "speaker": "zh_female_tianmeitaozi_uranus_bigtts",
+    "audio_params": {
+      "format": "mp3",
+      "sample_rate": 24000,
+      "speech_rate": 0
+    },
+    "sha256": "5efa5c111b92e0aa3f0e01dadc8327dcc09991a4ae0c41f8916d3212edf42291"
+  },
+  {
+    "id": "numbers",
+    "voice": "dacey",
+    "file": "dacey/numbers.mp3",
+    "hash": "a181574a0b9a11142abad8ea4f74d61eeaae25891a5af743a73e1ec64e3e5397",
+    "text": "It's a quarter past three in the afternoon. The next train to the beach leaves in fifteen minutes.",
+    "speaker": "en_female_dacey_uranus_bigtts",
+    "audio_params": {
+      "format": "mp3",
+      "sample_rate": 24000,
+      "speech_rate": -10
+    },
+    "sha256": "ac34609878f5b7d6696ae8c8bf593d57a16895d084618959ab0d81d805b24441"
+  },
+  {
+    "id": "night",
+    "voice": "peach",
+    "file": "peach/night.mp3",
+    "hash": "38b98ece0eecbeddc24ff9eaa36e1a816372abdbbf330a95ac6496b583562cee",
+    "text": "小兔子把胡萝卜放进篮子，关上小门，钻进了软软的被窝。晚安，明天见。",
+    "speaker": "zh_female_tianmeitaozi_uranus_bigtts",
+    "audio_params": {
+      "format": "mp3",
+      "sample_rate": 24000,
+      "speech_rate": 0
+    },
+    "sha256": "d66bfa1a10ade8bee23bc4bb217934bdfd7c9a3f3ac4151a04a2a22a9f1da59b"
+  },
+  {
+    "id": "night",
+    "voice": "dacey",
+    "file": "dacey/night.mp3",
+    "hash": "ca7bfc2b2e18e1e8d4c4def620cca4dc5e59daa356bce79b6ac7f23f493a5b5a",
+    "text": "The little bunny put the carrots in a basket, closed the door, and curled up under a soft blanket. Good night.",
+    "speaker": "en_female_dacey_uranus_bigtts",
+    "audio_params": {
+      "format": "mp3",
+      "sample_rate": 24000,
+      "speech_rate": -10
+    },
+    "sha256": "42dd64cbe69ec8eafe7e9e800f666a6f96f9a16d0818905b2a2ce8911994a010"
+  },
+  {
+    "id": "adventure",
+    "voice": "peach",
+    "file": "peach/adventure.mp3",
+    "hash": "f5da8506f8d13b42093bfad1b96fa71fec53ada5c2d23751325a070e1e8b020e",
+    "text": "前面有一座小岛！快把船帆升起来吧。再往前一点，我们就能看到藏在山后面的灯塔了。",
+    "speaker": "zh_female_tianmeitaozi_uranus_bigtts",
+    "audio_params": {
+      "format": "mp3",
+      "sample_rate": 24000,
+      "speech_rate": 0
+    },
+    "sha256": "adbdbdc9e09ae0f67dedb8874fc40ef890c09137fa05051b54b947e49b1145c5"
+  },
+  {
+    "id": "adventure",
+    "voice": "dacey",
+    "file": "dacey/adventure.mp3",
+    "hash": "bcddfa57dc585a618d6c2387ed0237d38882ef5902dcdb18f38db5a80e6e5bcf",
+    "text": "There's an island ahead! Quick, raise the sail! Just a little farther and we'll see the lighthouse behind the hill.",
+    "speaker": "en_female_dacey_uranus_bigtts",
+    "audio_params": {
+      "format": "mp3",
+      "sample_rate": 24000,
+      "speech_rate": -10
+    },
+    "sha256": "cedcda1472eaf382c39c5d2eff5eb73ef18fe9ca742dee1148156a2e63b042e1"
+  },
+  {
+    "id": "guide",
+    "voice": "peach",
+    "file": "peach/guide.mp3",
+    "hash": "61563c74bd091fc352b2592059ad1f721203ad2486a5b4a6570f23d5d5b63ecb",
+    "text": "把手指放在绿色的起点上，跟着箭头慢慢往前走。如果画出了线，就从刚才的位置接着画。",
+    "speaker": "zh_female_tianmeitaozi_uranus_bigtts",
+    "audio_params": {
+      "format": "mp3",
+      "sample_rate": 24000,
+      "speech_rate": 0
+    },
+    "sha256": "f025a20ce38523bb4e84f62a283b44efaf3e5bc2f853297f97fe763956d6aea4"
+  },
+  {
+    "id": "guide",
+    "voice": "dacey",
+    "file": "dacey/guide.mp3",
+    "hash": "3be16aab851089a108477a08f7479dd4d3d0aba0cfff48038d7e07bc9c224830",
+    "text": "Place your finger on the green dot and follow the arrow. If you go outside the line, just pick up where you left off.",
+    "speaker": "en_female_dacey_uranus_bigtts",
+    "audio_params": {
+      "format": "mp3",
+      "sample_rate": 24000,
+      "speech_rate": -10
+    },
+    "sha256": "e5e71c5c999f07bfff6982244a3089191dcc641306012d3fa10303fc05a41c2d"
+  },
+  {
+    "id": "morning",
+    "voice": "peach",
+    "file": "peach/morning.mp3",
+    "hash": "7057779f4382f809cb6c4186d13f6088519c0f65311df2962bd66e4306a15343",
+    "text": "你听，厨房里传来了什么声音？原来是爸爸在打鸡蛋。今天的早餐是香喷喷的煎饼！",
+    "speaker": "zh_female_tianmeitaozi_uranus_bigtts",
+    "audio_params": {
+      "format": "mp3",
+      "sample_rate": 24000,
+      "speech_rate": 0
+    },
+    "sha256": "d5b24ef10793407e0171ea2519f66a37aa273201c4271555d26f0325486de9e1"
+  },
+  {
+    "id": "morning",
+    "voice": "dacey",
+    "file": "dacey/morning.mp3",
+    "hash": "8acbc0023786e8b0187ab814b0d2eff9ac3f4b1336b7ec3365ff94d360adfba1",
+    "text": "What's that sound in the kitchen? Dad is whisking the eggs. We're having pancakes for breakfast!",
+    "speaker": "en_female_dacey_uranus_bigtts",
+    "audio_params": {
+      "format": "mp3",
+      "sample_rate": 24000,
+      "speech_rate": -10
+    },
+    "sha256": "53606a5bb133ac3e5040b634895c8a97f3945f34009810a37c25b27035ea117a"
+  },
+  {
+    "id": "science",
+    "voice": "peach",
+    "file": "peach/science.mp3",
+    "hash": "89dab19547e885acd32c974fab49a275965a707ed167e97e5b352b7b232107ed",
+    "text": "雨后，阳光照进小水滴里，就有可能出现漂亮的彩虹。你能数一数有几种颜色吗？",
+    "speaker": "zh_female_tianmeitaozi_uranus_bigtts",
+    "audio_params": {
+      "format": "mp3",
+      "sample_rate": 24000,
+      "speech_rate": 0
+    },
+    "sha256": "fb04acc2199202129620efec60398d90b21083e1a71195edb0f32343efccdec3"
+  },
+  {
+    "id": "science",
+    "voice": "dacey",
+    "file": "dacey/science.mp3",
+    "hash": "32d3cac8e50fe5a116addff4ab6c1a298a1cfa2e479511c6652bbda5a63243f4",
+    "text": "After it rains, sunlight can shine through tiny drops of water and make a rainbow. How many colors can you count?",
+    "speaker": "en_female_dacey_uranus_bigtts",
+    "audio_params": {
+      "format": "mp3",
+      "sample_rate": 24000,
+      "speech_rate": -10
+    },
+    "sha256": "baeb6c20b9c552b119e91329d238b5a6fa1808eee4a33a52763c9b5c21510396"
+  },
+  {
+    "id": "clean",
+    "voice": "peach",
+    "file": "peach/clean.mp3",
+    "hash": "1091de64ea45f355bef1ac0feba12f92e0ba8f4b2196d0f02392772921d14d27",
+    "text": "玩具也要回家啦。小汽车放进盒子，积木装进袋子。好了，地板又干干净净了。",
+    "speaker": "zh_female_tianmeitaozi_uranus_bigtts",
+    "audio_params": {
+      "format": "mp3",
+      "sample_rate": 24000,
+      "speech_rate": 0
+    },
+    "sha256": "d7cd2b9b2a56cf997955a72f1cb20caee31fe95c57519becb5dac9fd1b710ccf"
+  },
+  {
+    "id": "clean",
+    "voice": "dacey",
+    "file": "dacey/clean.mp3",
+    "hash": "6a555f90f4e898b9176c79c8be696d42b4fbb1f9bb4e48a562e001e3ce996f23",
+    "text": "Time to put the toys away. The cars go in the box, and the blocks go in the bag. All clean!",
+    "speaker": "en_female_dacey_uranus_bigtts",
+    "audio_params": {
+      "format": "mp3",
+      "sample_rate": 24000,
+      "speech_rate": -10
+    },
+    "sha256": "6a93b68d0ec495ec210d54e5265e1c31ec9a3ee64d2bfefb0376cfd953dbe1ef"
+  },
+  {
+    "id": "help",
+    "voice": "peach",
+    "file": "peach/help.mp3",
+    "hash": "a804880fec7766415d6b9b2bc78239b2b2721001d47526722d3c22f904ea26f9",
+    "text": "第一次来这里吗？我来带你逛一逛。点一下右上角的小喇叭，就可以再听一遍。",
+    "speaker": "zh_female_tianmeitaozi_uranus_bigtts",
+    "audio_params": {
+      "format": "mp3",
+      "sample_rate": 24000,
+      "speech_rate": 0
+    },
+    "sha256": "20e5503f564c3c07bbbf6c0be9dbfc7d7b7f9b77498ab16b778997d7e2207f7a"
+  },
+  {
+    "id": "help",
+    "voice": "dacey",
+    "file": "dacey/help.mp3",
+    "hash": "238c681398a5ff705d5b19a5f10f54c6e9af50ec41e7d7d233dae002f96820d6",
+    "text": "Is this your first visit? Let me show you around. Tap the little speaker in the top right corner to hear it again.",
+    "speaker": "en_female_dacey_uranus_bigtts",
+    "audio_params": {
+      "format": "mp3",
+      "sample_rate": 24000,
+      "speech_rate": -10
+    },
+    "sha256": "e424a3c611e96e48d14f3da340a3990c118412cf6db9f53f5aac6baaeeca8a46"
+  }
+]

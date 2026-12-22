@@ -6,9 +6,33 @@
 
 ## 从 GitHub 恢复
 
-仓库包含源码、命令行工具、测试、示例文案和情感微调参数。模型、Python 虚拟环境、人物档案、参考录音和视频工程只保存在本机。文档中的音频链接需恢复对应文件后才能使用。
+仓库包含运行用的甜美桃子和 Dacey 各 18 条参考音频、小柚 5 条样音、沈林人物档案、工作台试听样音及已有的情感微调参数。千问模型权重、虚拟环境、其他个人录音和历史工程不随仓库分发。文档中的历史试听和作品链接仅在恢复相应备份后可用。
 
-在 Apple Silicon Mac 上用 Python 3.12 创建 `.venv`，安装 `requirements-mac.txt` 中的依赖。从自己的备份恢复 `models/` 和 `audio/`。本机创建的沈林等人物保存在 `audio/characters/`，内置参考录音位于 `audio/references/` 和 `audio/yuzu/`。也可用 [CLI](VIDEO-CLI.md) 添加自有录音作为人物参考。
+在 Apple Silicon Mac 上使用 Python 3.12 和 uv，在仓库根目录执行以下命令。
+
+```sh
+uv venv --python 3.12 .venv
+uv pip install --python .venv/bin/python -r requirements-mac.txt
+./voice voices
+```
+
+## 不加载千问的实验性本地试听
+
+需要 macOS 系统语音 Tingting 和 Samantha。先由系统朗读新台词，再用参考录音的基频中位数和平均频谱做有限的变调、均衡。音高和语速会一起改变，发音、节奏主要来自系统，无法精确复现人物音色。输出文件必须尚不存在。这个独立脚本只用 NumPy、SciPy、SoundFile 和系统 say。
+
+```sh
+.venv/bin/python local_match.py peach '清晨的森林里，谁在唱歌呀？' --out audio/demo-cn.wav
+.venv/bin/python local_match.py dacey 'Can you hear the birds?' --out audio/demo-en.wav
+```
+
+## 恢复完整配音功能
+
+网页配音和 `./voice render` 仍使用本地千问。首次联网下载或从备份恢复 models 目录后即可离线使用。只有按文字描述设计新人物才需要第二条命令。
+
+```sh
+.venv/bin/python restore_model.py
+.venv/bin/python restore_model.py --design
+```
 
 ## 配音工作台
 
@@ -130,7 +154,7 @@ unset VOLC_TTS_API_KEY
 ## 本地备份与恢复
 
 - 本机的 Python 3.12 虚拟环境是 .venv，已安装依赖。模型目录 models/Qwen3-TTS-12Hz-1.7B-Base-8bit 约 3.1 GB，模型修订号 e7dd0585652209fa0d7783659aad4e8a324de11c。macOS 26.0 的 M5 会在此 Python 进程内使用兼容的 Metal 运算内核。
-- 备份项目时要包含 audio、.cache 和 models，三者都不在 Git 中。只复制源代码无法恢复现有的参考音频。迁移到另一台 Apple Silicon Mac 时，复制这些文件后用 `uv venv --python 3.12 .venv` 和 `uv pip install --python .venv/bin/python -r requirements-mac.txt` 重建虚拟环境。
+- 备份项目时要包含 audio、.cache 和 models，Git 只包含上述运行用音频，不包含后续创建的人物和工程。迁移到另一台 Apple Silicon Mac 时，复制这些文件后用 `uv venv --python 3.12 .venv` 和 `uv pip install --python .venv/bin/python -r requirements-mac.txt` 重建虚拟环境。
 - 模型被删除时，可在项目根目录运行 `.venv/bin/python restore_model.py` 重新下载、核对权重。官方语音接口的密钥不参与本地模型运行或恢复。
 - `npm test` 和 `npm run test:studio` 测试缓存、重试、分句、适配参数与字幕。可选 `npm run test:editor` 使用 Playwright 和 Chrome 在临时目录运行真实离线配音，测试暂停、单句重录、导入、撤销和下载。本机可用 `NODE_PATH=../pomelo-abc/node_modules npm run test:editor`。
 
