@@ -1,19 +1,28 @@
 {
   "name": "voice-studio",
-  "version": "1.0.0",
-  "description": "本机配音素材库与火山引擎语音合成工具",
+  "version": "2.0.0",
+  "description": "本地千问 Qwen3-TTS 人物训练、配音工作台和 Agent CLI",
   "private": true,
   "type": "module",
-  "engines": { "node": ">=22.13" },
+  "engines": {
+    "node": ">=22.13"
+  },
   "scripts": {
     "test": "node --test test/*.test.mjs",
     "test:studio": ".venv/bin/python -m unittest discover -s test",
-    "desk": ".venv/bin/python desk.py",
+    "desk": "./voice serve",
+    "desk:cloud": "./voice serve --cloud",
     "test:desk": "node test/desk.mjs",
     "test:editor": "node test/editor.mjs",
     "plan": "node cli.mjs plan",
     "generate": "node cli.mjs generate",
     "export": "node cli.mjs export",
-    "start": "node cli.mjs listen"
+    "start": "./voice serve",
+    "test:characters": "node test/characters.mjs",
+    "test:browser": "npm run test:desk && npm run test:editor && npm run test:characters",
+    "listen": "node cli.mjs listen"
+  },
+  "devDependencies": {
+    "playwright": "1.66.1"
   }
 }

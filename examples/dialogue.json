@@ -1,0 +1,9 @@
+{
+  "title": "山谷的回声",
+  "precise": true,
+  "lines": [
+    {"voice": "yuzu", "text": "你听，山谷里有回声吗？", "seed": 42, "mood": "wonder", "strength": 0.75, "pause": 450},
+    {"voice": "peach", "text": "我们一起喊一声。", "seed": 43, "tempo": 0.98, "pause": 250},
+    {"voice": "yuzu", "text": "你好，远方的朋友！", "seed": 44, "mood": "spark", "strength": 0.5, "pause": 300}
+  ]
+}

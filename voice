@@ -1,4 +1,11 @@
 #!/bin/sh
 set -eu
 root=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
-exec "$root/.venv/bin/python" "$root/narrate.py" "$@"
+python="$root/.venv/bin/python"
+if [ ! -x "$python" ]; then
+    case "${1:-}" in
+        --help|-h|--version|schema|doctor) python=python3 ;;
+        *) printf '%s\n' '{"code":"setup","error":"缺少 .venv，请先按 README.md 安装 Python 环境。"}' >&2; exit 1 ;;
+    esac
+fi
+exec "$python" "$root/narrate.py" "$@"

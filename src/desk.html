@@ -5,7 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>配音工作台 · Voice Studio</title>
     <link rel="stylesheet" href="/desk.css" />
-    <script src="/desk.js" defer></script>
+    <link rel="stylesheet" href="/characters.css" />
+    <script type="module" src="/desk.js"></script>
   </head>
   <body>
     <svg xmlns="http://www.w3.org/2000/svg" style="display: none">
@@ -73,152 +74,493 @@
       <symbol id="cloud" viewBox="0 0 24 24">
         <path d="M7 19a5 5 0 0 1-1-10 7 7 0 0 1 13 2 4 4 0 0 1 0 8z" />
       </symbol>
+      <symbol id="people" viewBox="0 0 24 24">
+        <circle cx="9" cy="8" r="3.5" />
+        <path d="M2 20v-1c0-3 2.5-5 7-5s7 2 7 5v1M15 5a3.5 3.5 0 0 1 0 6.5M18 14c3 1 4 2.5 4 6" />
+      </symbol>
+      <symbol id="plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14" /></symbol>
+      <symbol id="terminal" viewBox="0 0 24 24">
+        <rect x="2" y="4" width="20" height="16" rx="4" />
+        <path d="m7 9 3 3-3 3m6 0h4" />
+      </symbol>
+      <symbol id="search" viewBox="0 0 24 24">
+        <circle cx="10" cy="10" r="6.5" />
+        <path d="m15 15 6 6" />
+      </symbol>
+      <symbol id="forward" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6" /></symbol>
+      <symbol id="copy" viewBox="0 0 24 24">
+        <rect x="8" y="8" width="12" height="13" rx="3" />
+        <path d="M15 5V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v10a1 1 0 0 0 1 1h1" />
+      </symbol>
+      <symbol id="headphones" viewBox="0 0 24 24">
+        <path d="M3 16v-4a9 9 0 0 1 18 0v4" />
+        <rect x="3" y="13" width="5" height="8" rx="2" />
+        <rect x="16" y="13" width="5" height="8" rx="2" />
+      </symbol>
+      <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7" /></symbol>
+      <symbol id="up" viewBox="0 0 24 24"><path d="M12 21V4m-7 7 7-7 7 7" /></symbol>
+      <symbol id="edit" viewBox="0 0 24 24"><path d="M4 15 16 3l5 5-12 12-6 1zM13 6l5 5" /></symbol>
+      <symbol id="layers" viewBox="0 0 24 24">
+        <path d="m2 8 10-5 10 5-10 5zM2 13l10 5 10-5M2 18l10 5 10-5" />
+      </symbol>
+      <symbol id="stop" viewBox="0 0 24 24">
+        <rect x="5" y="5" width="14" height="14" rx="2" fill="currentColor" stroke="none" />
+      </symbol>
     </svg>
     <header>
       <div class="wrap bar">
-        <div class="logo">
-          <b
+        <a class="logo" href="#studio"
+          ><b
             ><svg><use href="#wave" /></svg></b
-          >Voice Studio
-        </div>
+          >Voice Studio</a
+        >
         <nav>
-          <a class="active" href="/" aria-current="page"
+          <a id="deskTab" class="active" href="#studio" aria-current="page"
             ><svg><use href="#mic" /></svg>配音工作台</a
-          ><a href="/video" target="_blank" rel="noopener"
-            ><svg><use href="#film" /></svg>视频旁白</a
+          >
+          <a id="voicesTab" href="#voices"
+            ><svg><use href="#people" /></svg>人物音色</a
+          >
+          <a href="/video" target="_blank" rel="noopener"
+            ><svg><use href="#film" /></svg>逐句编辑</a
           >
         </nav>
-        <span id="modelState" class="connection"></span>
-        <button id="keys">
-          <svg><use href="#gear" /></svg>接口设置
+        <button
+          id="modelState"
+          class="connection"
+          title="查看本机环境与模型状态"
+          aria-label="查看本机环境与模型状态"
+        ></button>
+        <button id="agent" class="square" title="Agent CLI" aria-label="Agent CLI">
+          <svg><use href="#terminal" /></svg>
+        </button>
+        <button id="keys" class="square" title="接口设置" hidden aria-label="接口设置">
+          <svg><use href="#gear" /></svg>
         </button>
       </div>
     </header>
     <main class="wrap">
-      <div class="grid">
-        <section class="card editor">
-          <div class="bar">
-            <h2>
-              <svg><use href="#text" /></svg>配音文本
-            </h2>
-            <button id="example">
-              <svg><use href="#shine" /></svg>示例文案
-            </button>
-            <button id="import">
-              <svg><use href="#add" /></svg>导入文本
-            </button>
-            <input hidden type="file" id="file" accept=".txt,.md,text/plain" />
-          </div>
-          <textarea
-            id="script"
-            spellcheck="false"
-            placeholder="在这里输入或粘贴配音文本，换行可以分句…"
-            aria-label="配音文本"
-          ></textarea>
-          <div class="bar foot">
-            <button id="clear">
-              <svg><use href="#del" /></svg>清空
-            </button>
-            <span id="count"></span><span id="estimate"></span>
-          </div>
-        </section>
-        <section class="card settings">
-          <div class="bar">
-            <h2>
-              <svg><use href="#sliders" /></svg>配音设置
-            </h2>
-            <button id="reset">
-              <svg><use href="#reset" /></svg>重置
-            </button>
-          </div>
-          <div class="field">
-            <label for="engine">合成引擎</label>
-            <div class="select">
-              <svg class="leading"><use id="typeIcon" href="#cpu" /></svg>
-              <select id="engine">
-                <option value="local">本地模型 · Qwen3-TTS</option>
-                <option value="volc">火山引擎 · 豆包语音 2.0</option>
-                <option value="silicon">硅基流动 · CosyVoice2</option></select
-              ><svg><use href="#chev" /></svg>
+      <div id="job" class="job" hidden aria-live="polite">
+        <svg><use href="#wave" /></svg><span id="jobText"></span>
+        <progress id="jobProgress"></progress><button id="cancelJob">取消任务</button>
+        <button id="showJob" hidden>
+          查看人物 <svg><use href="#forward" /></svg>
+        </button>
+        <button id="hideJob" aria-label="关闭消息" hidden>
+          <svg><use href="#close" /></svg>
+        </button>
+      </div>
+      <div id="workbench">
+        <div class="grid">
+          <section class="card editor">
+            <div class="bar toolbar">
+              <div class="tabs" id="mode" role="group" aria-label="配音模式">
+                <button aria-pressed="true" id="solo">
+                  <svg><use href="#mic" /></svg>单人配音
+                </button>
+                <button aria-pressed="false" id="dialogue">
+                  <svg><use href="#people" /></svg>多人对白
+                </button>
+              </div>
+              <button id="example">
+                <svg><use href="#shine" /></svg>示例文案
+              </button>
+              <button id="import">
+                <svg><use href="#add" /></svg>导入文本
+              </button>
+              <input hidden type="file" id="file" accept=".txt,.md,text/plain" />
             </div>
-            <button id="cloudNote" hidden></button>
-          </div>
-          <div class="field">
+            <div id="dialogueHint" hidden>每行用「人物 ID：台词」，点击人物头像可插入 ID。</div>
+            <textarea
+              id="script"
+              spellcheck="false"
+              placeholder="在这里输入或粘贴配音文本，换行可以分句…"
+              aria-label="配音文本"
+            ></textarea>
+            <div class="bar foot">
+              <button id="clear">
+                <svg><use href="#del" /></svg>清空
+              </button>
+              <span id="draftState"></span>
+              <span id="count"></span><span id="estimate"></span>
+            </div>
+          </section>
+          <section class="card settings">
             <div class="bar">
-              <span>选择音色</span
-              ><button id="sample">
-                <svg><use href="#play" /></svg>试听音色
+              <h2>
+                <svg><use href="#sliders" /></svg>配音设置
+              </h2>
+              <button id="reset">
+                <svg><use href="#reset" /></svg>重置
               </button>
             </div>
-            <div id="voices" role="group" aria-label="选择音色"></div>
-          </div>
-          <div class="field" id="moodField">
-            <label for="mood">朗读语气</label>
-            <div class="select">
-              <select id="mood"></select
-              ><svg><use href="#chev" /></svg>
+            <div id="engineField" class="field" hidden>
+              <label for="engine">合成引擎</label>
+              <div class="select">
+                <svg class="leading"><use id="typeIcon" href="#cpu" /></svg>
+                <select id="engine">
+                  <option value="local">本地模型 · Qwen3-TTS</option>
+                  <option value="volc">火山引擎 · 豆包语音 2.0</option>
+                  <option value="silicon">硅基流动 · CosyVoice2</option></select
+                ><svg><use href="#chev" /></svg>
+              </div>
+              <button id="cloudNote" hidden></button>
             </div>
-          </div>
-          <div class="field adjust">
-            <label for="tempo">语速</label
-            ><input type="range" id="tempo" min="80" max="120" step="5" value="100" /><output
-              for="tempo"
-            ></output>
-          </div>
-          <div class="field adjust" id="pauseField">
-            <label for="gap">句间停顿</label
-            ><input type="range" id="gap" min="0" max="1500" step="50" value="300" /><output
-              for="gap"
-            ></output>
-          </div>
-          <div class="generate">
-            <button id="make" class="primary">
-              <svg><use href="#wave" /></svg>生成配音
-            </button>
-            <div id="status" role="status" hidden></div>
-          </div>
-        </section>
-        <section class="card player">
+            <div class="field">
+              <div class="bar voicetitle">
+                <span id="voiceTitle">人物音色</span>
+                <button id="sample">
+                  <svg><use href="#play" /></svg>试听音色
+                </button>
+              </div>
+              <div id="voices" role="group" aria-label="选择音色"></div>
+              <div class="bar manage">
+                <button id="newVoice">
+                  <svg><use href="#plus" /></svg>新建 / 训练人物</button
+                ><a href="#voices" id="manage"
+                  >管理音色<svg><use href="#forward" /></svg
+                ></a>
+              </div>
+            </div>
+            <div class="field" id="moodField">
+              <label for="mood">朗读语气</label>
+              <div class="select">
+                <select id="mood"></select
+                ><svg><use href="#chev" /></svg>
+              </div>
+            </div>
+            <div class="field adjust">
+              <label for="tempo">语速</label
+              ><input type="range" id="tempo" min="80" max="120" step="5" value="100" /><output
+                for="tempo"
+              ></output>
+            </div>
+            <div class="field adjust" id="pauseField">
+              <label for="gap">句间停顿</label
+              ><input type="range" id="gap" min="0" max="3000" step="50" value="300" /><output
+                for="gap"
+              ></output>
+            </div>
+            <details id="advanced">
+              <summary>
+                更多设置 <svg><use href="#chev" /></svg>
+              </summary>
+              <div class="two">
+                <label
+                  >目标时长（秒）<input
+                    type="number"
+                    min="0.5"
+                    max="1800"
+                    step="0.001"
+                    id="target"
+                    placeholder="自动"
+                /></label>
+                <label
+                  >随机种子<input
+                    type="number"
+                    id="seed"
+                    min="0"
+                    max="2147483647"
+                    placeholder="每次随机"
+                /></label>
+              </div>
+              <label class="check"
+                ><input id="precise" type="checkbox" />精准字幕，按短句分别录制</label
+              >
+              <label class="check" id="referenceField" hidden
+                ><input id="referenceOnly" type="checkbox" />仅用参考录音，关闭人物训练参数</label
+              >
+            </details>
+            <div class="generate">
+              <button id="make" class="primary" disabled>
+                <svg><use href="#wave" /></svg>生成配音
+              </button>
+              <div id="status" role="status" hidden></div>
+              <button id="retryNatural" hidden>取消目标时长并重试</button>
+            </div>
+          </section>
+          <section class="card player">
+            <div class="bar">
+              <h2 id="track">音频试听</h2>
+              <a id="editTake" href="/video" target="_blank" rel="noopener" hidden
+                ><svg><use href="#edit" /></svg>逐句编辑</a
+              >
+              <div class="downloads">
+                <button id="download" aria-haspopup="true" aria-expanded="false">
+                  <svg><use href="#down" /></svg>下载音频<svg><use href="#chev" /></svg>
+                </button>
+                <div id="menu" hidden></div>
+              </div>
+            </div>
+            <div id="details"></div>
+            <div class="bar transport">
+              <button id="toggle" aria-label="播放" disabled>
+                <svg><use href="#play" /></svg>
+              </button>
+              <div class="seek">
+                <canvas id="waveform"></canvas>
+                <input
+                  id="position"
+                  type="range"
+                  min="0"
+                  max="1000"
+                  value="0"
+                  aria-label="播放位置"
+                />
+              </div>
+            </div>
+            <div class="times"><time id="elapsed">00:00</time><time id="duration">00:00</time></div>
+            <audio id="audio" preload="metadata"></audio><audio id="preview"></audio>
+          </section>
+        </div>
+        <section class="card history">
           <div class="bar">
-            <h2 id="track">音频试听</h2>
-            <div class="downloads">
-              <button id="download" aria-haspopup="true" aria-expanded="false">
-                <svg><use href="#down" /></svg>下载音频<svg><use href="#chev" /></svg>
-              </button>
-              <div id="menu" hidden></div>
-            </div>
-          </div>
-          <div id="details"></div>
-          <div class="bar transport">
-            <button id="toggle" aria-label="播放">
-              <svg><use href="#play" /></svg>
-            </button>
-            <div class="seek">
-              <canvas id="waveform"></canvas
+            <h2>
+              <svg><use href="#history" /></svg>生成记录 <span id="historyCount"></span>
+            </h2>
+            <label class="search" id="historyFilter"
+              ><svg><use href="#search" /></svg
               ><input
-                id="position"
-                type="range"
-                min="0"
-                max="1000"
-                value="0"
-                aria-label="播放位置"
-              />
-            </div>
+                id="findTrack"
+                placeholder="搜索标题、人物"
+                type="search"
+                aria-label="搜索生成记录"
+            /></label>
+            <button id="more">查看全部</button>
           </div>
-          <div class="times"><time id="elapsed">00:00</time><time id="duration">00:00</time></div>
-          <audio id="audio" preload="metadata"></audio><audio id="preview"></audio>
+          <div id="list"></div>
         </section>
       </div>
-      <section class="card history">
-        <div class="bar">
-          <h2>
-            <svg><use href="#history" /></svg>生成记录
-          </h2>
-          <button id="more">查看全部</button>
+      <section id="library" hidden>
+        <div class="bar libraryHeading">
+          <div>
+            <h1>人物音色 <span id="voiceCount"></span></h1>
+            <p>试听样音、训练专属音色，或直接选择人物开始配音。</p>
+          </div>
+          <div class="bar libraryButtons">
+            <button id="openBundle" class="outlined">
+              <svg><use href="#add" /></svg>导入人物
+            </button>
+            <button id="createVoice" class="primary">
+              <svg><use href="#plus" /></svg>新建人物
+            </button>
+          </div>
         </div>
-        <div id="list"></div>
+        <div class="libraryGrid">
+          <section class="card collection">
+            <div class="bar filterRow">
+              <label class="search"
+                ><svg><use href="#search" /></svg
+                ><input
+                  id="findVoice"
+                  placeholder="搜索名称或 ID"
+                  type="search"
+                  aria-label="搜索人物"
+              /></label>
+              <select aria-label="音色来源" id="filterKind">
+                <option value="">全部来源</option>
+                <option value="trained">多段训练</option>
+                <option value="reference">参考录音</option>
+                <option value="design">文字设计</option>
+                <option value="builtin">预设音色</option>
+              </select>
+            </div>
+            <div id="catalog"></div>
+            <p id="profileErrors" class="error" hidden></p>
+          </section>
+          <section class="card" id="profile">
+            <div id="person"></div>
+            <div class="bar personActions">
+              <button id="listenPerson" class="outlined">
+                <svg><use href="#headphones" /></svg>试听样音
+              </button>
+              <a id="pack" class="outlined" hidden
+                ><svg><use href="#down" /></svg>导出人物</a
+              >
+              <button id="usePerson" class="primary">
+                使用此音色 <svg><use href="#arrow" /></svg>
+              </button>
+            </div>
+            <div id="report" hidden></div>
+            <div class="audition">
+              <div class="bar">
+                <h2 id="tryHeading">台词试音</h2>
+                <span class="fine">本机合成</span>
+              </div>
+              <textarea id="tryText" maxlength="240" rows="3" aria-label="试音台词"></textarea>
+              <button id="tryVoice" class="outlined">
+                <svg><use href="#wave" /></svg>生成试音
+              </button>
+              <div id="tryStatus" class="fine" role="status"></div>
+              <div id="comparisons"></div>
+            </div>
+          </section>
+        </div>
       </section>
     </main>
+    <dialog id="importBundle" aria-labelledby="bundleHeading">
+      <form id="bundleForm">
+        <div class="bar">
+          <h2 id="bundleHeading">导入人物</h2>
+          <button type="button" class="square" aria-label="关闭导入" data-close>
+            <svg><use href="#close" /></svg>
+          </button>
+        </div>
+        <p>
+          选择由 Voice Studio
+          导出的人物包，其中含参考音、档案和可选的训练向量。请核对录音来源与授权。
+        </p>
+        <label>人物包 ZIP<input type="file" id="bundleFile" accept=".zip" required /></label>
+        <label
+          >新 ID（可选）<input
+            id="bundleId"
+            maxlength="40"
+            pattern="[a-z][a-z0-9_\-]{0,39}"
+            placeholder="ID 已存在时请换一个"
+        /></label>
+        <label
+          >新名称（可选）<input id="bundleName" maxlength="32" placeholder="留空沿用原名称"
+        /></label>
+        <p id="bundleError" class="error" role="alert"></p>
+        <button type="submit" class="primary">导入人物</button>
+      </form>
+    </dialog>
+    <dialog id="creator" aria-labelledby="creatorHeading">
+      <form id="characterForm" autocomplete="off">
+        <div class="bar">
+          <h2 id="creatorHeading">新建人物</h2>
+          <button type="button" class="square" id="closeCreator" aria-label="关闭新建人物">
+            <svg><use href="#close" /></svg>
+          </button>
+        </div>
+        <div id="methods" role="group" aria-label="创建方式">
+          <button type="button" data-mode="trained" aria-pressed="true">
+            <svg><use href="#layers" /></svg><span>多段训练<small>学习专属音色</small></span>
+          </button>
+          <button type="button" data-mode="reference" aria-pressed="false">
+            <svg><use href="#mic" /></svg><span>参考录音<small>一段快速建档</small></span>
+          </button>
+          <button type="button" data-mode="design" aria-pressed="false">
+            <svg><use href="#shine" /></svg><span>文字设计<small>描述原创声线</small></span>
+          </button>
+        </div>
+        <div class="identity">
+          <label for="personName"
+            >人物名称<input id="personName" required maxlength="32" placeholder="例如，晚星"
+          /></label>
+          <label for="personId"
+            >人物 ID<input
+              id="personId"
+              required
+              spellcheck="false"
+              maxlength="40"
+              placeholder="例如，wanxing"
+              pattern="[a-z][a-z0-9_\-]{0,39}"
+              title="小写字母开头，可包含小写字母、数字、短横线和下划线"
+          /></label>
+          <label for="language"
+            >语言<select id="language">
+              <option value="chinese">中文</option>
+              <option value="english">英语</option>
+            </select></label
+          >
+        </div>
+        <div id="uploads">
+          <div class="bar clipHead">
+            <strong id="clipHeading">训练录音</strong><span id="clipCount"></span>
+            <button type="button" id="demoSet">
+              <svg><use href="#shine" /></svg>试用小柚样本
+            </button>
+          </div>
+          <p id="clipHelp"></p>
+          <div id="drop">
+            <div class="bar">
+              <button class="outlined" type="button" id="browse">
+                <svg><use href="#add" /></svg>选择录音
+              </button>
+              <button class="outlined" type="button" id="record">
+                <svg><use href="#mic" /></svg>麦克风录制
+              </button>
+            </div>
+            <span id="dropInfo">也可拖入 WAV、MP3 等浏览器支持的音频</span>
+            <input
+              hidden
+              id="recordings"
+              type="file"
+              multiple
+              accept="audio/*,.wav,.mp3,.flac,.m4a"
+            />
+          </div>
+          <div class="bar" id="clipTools" hidden>
+            <span>台词需与每段录音的原文一致</span>
+            <button type="button" id="transcripts">导入逐行台词</button>
+            <input id="transcriptFile" type="file" accept="text/plain,.txt" hidden />
+            <button type="button" id="saveDataset" title="下载全部录音与台词，便于日后重新训练">
+              导出训练集
+            </button>
+            <button type="button" id="removeClips">清空</button>
+          </div>
+          <div id="clipList"></div>
+          <div id="epochsRow" class="bar">
+            <label for="epochs">最多训练轮数</label
+            ><input id="epochs" type="number" min="1" max="12" value="5" required />
+            <span class="fine">自动选取验证损失最低的一轮</span>
+          </div>
+        </div>
+        <div id="designForm" hidden>
+          <label for="instruction">声音描述</label>
+          <textarea
+            id="instruction"
+            rows="3"
+            maxlength="600"
+            placeholder="描述声线、发音和说话方式"
+          ></textarea>
+          <label for="designText">样音台词</label>
+          <textarea
+            id="designText"
+            rows="2"
+            maxlength="240"
+            placeholder="写一句供新人物朗读的台词"
+          ></textarea>
+          <div class="bar">
+            <label for="designSeed">随机种子</label
+            ><input id="designSeed" type="number" min="0" max="2147483647" value="42" />
+            <button type="button" id="shuffle">
+              <svg><use href="#reset" /></svg>换一个
+            </button>
+          </div>
+        </div>
+        <p id="consent">仅使用本人或已获授权的录音。样音和人物参数保存在本机。</p>
+        <div id="creatorStatus" role="alert" hidden></div>
+        <div class="bar creatorFoot">
+          <button id="back" type="button">取消</button>
+          <button id="submitVoice" class="primary" type="submit">
+            <svg><use href="#wave" /></svg>开始训练
+          </button>
+        </div>
+      </form>
+    </dialog>
+    <dialog id="system" aria-labelledby="systemHeading">
+      <div class="bar">
+        <h2 id="systemHeading">本机环境</h2>
+        <button class="square" aria-label="关闭环境" data-close>
+          <svg><use href="#close" /></svg>
+        </button>
+      </div>
+      <div id="systemInfo"></div>
+      <button id="release" class="outlined">释放模型内存</button>
+      <p id="systemStatus" role="status"></p>
+    </dialog>
+    <dialog id="cli" aria-labelledby="cliHeading">
+      <div class="bar">
+        <h2 id="cliHeading">Agent CLI</h2>
+        <button class="square" aria-label="关闭 CLI" data-close>
+          <svg><use href="#close" /></svg>
+        </button>
+      </div>
+      <p>在项目根目录执行。生成命令按当前输入填写，结果以 JSON 返回。</p>
+      <div id="commands"></div>
+    </dialog>
     <dialog id="config">
       <form id="configForm" autocomplete="off">
         <div class="bar">

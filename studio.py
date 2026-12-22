@@ -1,20 +1,24 @@
 """Loopback-only UI. Only this process can render. No cloud engine or credentials."""
 
 import argparse
+import contextlib
+import gc
 import json
 import re
 import secrets
-import threading
+import sys
 import traceback
 import webbrowser
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from typing import ClassVar
 
 import video_server
 from emotion import MOODS
 from offline import REFERENCES, ROOT, load, render
+from voice_studio.compute import Busy, exclusive
+from voice_studio.paths import DATA
 
-OUT = ROOT / "audio/offline"
-LOCK = threading.Lock()
+OUT = DATA / "offline"
 MODEL = None
 STYLES = {
     "warm": "日常对话",
@@ -45,7 +49,30 @@ def get_model():
     return MODEL
 
 
+def release_model():
+    global MODEL
+    MODEL = None
+    gc.collect()
+    if "mlx.core" in sys.modules:
+        sys.modules["mlx.core"].clear_cache()
+
+
 class Handler(BaseHTTPRequestHandler):
+    workbench = False
+    limits: ClassVar = {
+        "/generate": 8192,
+        **{
+            "/video/" + route: 524288
+            for route in ("take", "export", "split", "restore", "character", "segment")
+        },
+    }
+    serialized: ClassVar = {"/video/take", "/video/export", "/generate"}
+
+    def end_headers(self):
+        self.send_header("Cross-Origin-Resource-Policy", "same-origin")
+        self.send_header("Referrer-Policy", "no-referrer")
+        super().end_headers()
+
     def log_message(self, *args):
         pass
 
@@ -59,7 +86,7 @@ class Handler(BaseHTTPRequestHandler):
         self.send_header("X-Content-Type-Options", "nosniff")
         self.send_header(
             "Content-Security-Policy",
-            "default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; frame-ancestors 'none'; base-uri 'none'",
+            "default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; media-src 'self' blob:; object-src 'none'; frame-ancestors 'none'; base-uri 'none'",
         )
         self.end_headers()
         self.wfile.write(data)
@@ -130,96 +157,68 @@ class Handler(BaseHTTPRequestHandler):
 
     def do_POST(self):
         host = self.server.host
-        video_route = self.path in (
-            "/video/take",
-            "/video/export",
-            "/video/split",
-            "/video/restore",
-            "/video/character",
-            "/video/segment",
-        )
         if (
-            (not video_route and self.path != "/generate")
+            self.path not in self.limits
             or self.headers.get("Host") != host
             or self.headers.get("Origin") != "http://" + host
             or self.headers.get_content_type() != "application/json"
         ):
             return self.send_error(403)
         try:
-            length = int(self.headers.get("Content-Length", 0))
-            if not 0 < length <= (524288 if video_route else 8192):
-                raise ValueError
-            body = json.loads(self.rfile.read(length))
+            size = int(self.headers.get("Content-Length", 0))
+            if not 0 < size <= self.limits[self.path]:
+                return self.reply({"error": "内容为空或超过大小限制。"}, status=413)
+            body = json.loads(self.rfile.read(size))
             if not isinstance(body, dict):
                 raise TypeError
-            if video_route:
-                need_lock = self.path in ("/video/take", "/video/export")
-                if need_lock and not LOCK.acquire(blocking=False):
-                    return self.reply(
-                        {"error": "已有任务正在配音，请稍后再试。"}, status=409
-                    )
-                try:
-                    result = video_server.action(self.path, body, get_model)
-                except (ValueError, TypeError, KeyError, AttributeError) as e:
-                    return self.reply(
-                        {
-                            "error": str(e)
-                            if isinstance(e, ValueError)
-                            else "请检查配音参数。"
-                        },
-                        status=400,
-                    )
-                except (Exception, SystemExit):  # noqa: BLE001 -- contain model failures in the request
-                    traceback.print_exc()
-                    return self.reply(
-                        {
-                            "error": "本地处理失败，请查看启动窗口。已生成的句子仍可使用。"
-                        },
-                        status=500,
-                    )
-                finally:
-                    if need_lock:
-                        LOCK.release()
-                return self.reply(result)
-            voice, style = body["voice"], body["style"]
-            mood = body.get("mood", "natural")
-            if mood not in MOODS or (voice != "peach" and mood != "natural"):
-                raise ValueError
-            text = body["text"].strip()
-            if (
-                voice not in ("peach", "dacey")
-                or style not in STYLES
-                or not 0 < len(text) <= 480
-                or "\n" in text
+            with (
+                exclusive()
+                if self.path in self.serialized
+                else contextlib.nullcontext()
             ):
-                raise ValueError
-        except (ValueError, TypeError, KeyError, AttributeError):
-            return self.reply(
-                {"error": "请选择音色，并输入一行 1 至 480 字符的台词。"}, status=400
-            )
-        if not LOCK.acquire(blocking=False):
-            return self.reply({"error": "上一条还在制作，请稍后再试。"}, status=409)
-        try:
-            filename = f"{voice}-{style}-{secrets.token_hex(8)}.wav"
-            render(
-                get_model(),
-                text,
-                voice,
-                style,
-                OUT / filename,
-                seed=secrets.randbelow(2**31),
-                mood=mood,
-                strength=0.75,
-            )
-        except (Exception, SystemExit):  # noqa: BLE001 -- contain model failures in the request
+                result = self.action(body)
+        except Busy as exc:
+            return self.reply({"error": str(exc)}, status=409)
+        except (ValueError, TypeError, KeyError, AttributeError) as exc:
+            message = str(exc) if isinstance(exc, ValueError) else "请检查输入参数。"
+            return self.reply({"error": message}, status=400)
+        except (Exception, SystemExit):  # noqa: BLE001 - keep the local HTTP server alive
             traceback.print_exc()
             return self.reply(
-                {"error": "本地生成失败，请查看启动窗口或换一段较短的文字。"},
+                {"error": "本地处理失败，请查看启动窗口。已完成的句子可继续使用。"},
                 status=500,
             )
-        finally:
-            LOCK.release()
-        self.reply({"file": "/out/" + filename})
+        if isinstance(result, bytes):
+            return self.reply(result, "application/zip")
+        return self.reply(result)
+
+    def action(self, body):
+        if self.path.startswith("/video/"):
+            return video_server.action(self.path, body, get_model)
+        voice, style = body["voice"], body["style"]
+        mood = body.get("mood", "natural")
+        text = body["text"].strip()
+        if (
+            voice not in ("peach", "dacey")
+            or style not in STYLES
+            or mood not in MOODS
+            or (voice != "peach" and mood != "natural")
+            or not 0 < len(text) <= 480
+            or "\n" in text
+        ):
+            raise ValueError("请选择音色，并输入一行 1 至 480 字符的台词。")
+        filename = f"{voice}-{style}-{secrets.token_hex(8)}.wav"
+        render(
+            get_model(),
+            text,
+            voice,
+            style,
+            OUT / filename,
+            seed=secrets.randbelow(2**31),
+            mood=mood,
+            strength=0.75,
+        )
+        return {"file": "/out/" + filename}
 
 
 if __name__ == "__main__":

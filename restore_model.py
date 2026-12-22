@@ -2,9 +2,8 @@
 
 import argparse
 import hashlib
-from pathlib import Path
 
-from huggingface_hub import snapshot_download
+from voice_studio.paths import ROOT
 
 MODELS = {
     "Base-8bit": (
@@ -18,37 +17,58 @@ MODELS = {
 }
 
 
-def restore(variant):
-    revision, main_hash = MODELS[variant]
-    model = "Qwen3-TTS-12Hz-1.7B-" + variant
-    folder = Path(__file__).resolve().parent / "models" / model
-    weights = {
+def weights(variant):
+    main_hash = MODELS[variant][1]
+    return {
         "model.safetensors": main_hash,
         "speech_tokenizer/model.safetensors": "836b7b357f5ea43e889936a3709af68dfe3751881acefe4ecf0dbd30ba571258",
     }
-    if not all(
-        (folder / file).is_file()
-        for file in [
-            *weights,
-            "config.json",
-            "vocab.json",
-            "merges.txt",
-            "tokenizer_config.json",
-            "generation_config.json",
-            "speech_tokenizer/config.json",
-        ]
-    ):
+
+
+REQUIRED = (
+    "config.json",
+    "vocab.json",
+    "merges.txt",
+    "tokenizer_config.json",
+    "generation_config.json",
+    "speech_tokenizer/config.json",
+)
+
+
+def missing(folder, variant):
+    return [
+        name
+        for name in (*REQUIRED, *weights(variant))
+        if not (folder / name).is_file() or (folder / name).stat().st_size == 0
+    ]
+
+
+def damaged(folder, variant):
+    failures = []
+    for name, expected in weights(variant).items():
+        with (folder / name).open("rb") as f:
+            if hashlib.file_digest(f, "sha256").hexdigest() != expected:
+                failures.append(name)
+    return failures
+
+
+def restore(variant):
+    revision = MODELS[variant][0]
+    model = "Qwen3-TTS-12Hz-1.7B-" + variant
+    folder = ROOT / "models" / model
+    if missing(folder, variant):
+        from huggingface_hub import snapshot_download
+
         snapshot_download(
             "mlx-community/" + model,
             revision=revision,
             local_dir=folder,
             allow_patterns=["*.safetensors", "*.json", "*.txt", "README.md"],
         )
-    for name, expected in weights.items():
-        with (folder / name).open("rb") as f:
-            if hashlib.file_digest(f, "sha256").hexdigest() != expected:
-                raise ValueError("文件校验失败，请移走此文件后重试 " + name)
-            print("OK", variant, name)
+    failures = missing(folder, variant) or damaged(folder, variant)
+    if failures:
+        raise ValueError("文件校验失败，请移走无效文件后重试 " + "、".join(failures))
+    print("OK", variant, *weights(variant))
 
 
 if __name__ == "__main__":

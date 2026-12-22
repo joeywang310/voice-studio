@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>视频旁白 · Voice Studio</title>
+    <title>逐句编辑 · Voice Studio</title>
     <link rel="stylesheet" href="/video.css" />
     <script src="/video.js" defer></script>
   </head>
@@ -33,14 +33,17 @@
             ><svg><use href="#wave" /></svg></b
           >Voice Studio</a
         >
-        <nav><a href="/">单句配音</a><a href="/video" aria-current="page">视频旁白</a></nav>
+        <nav>
+          <a id="home" href="/">单句配音</a><a href="/#voices" hidden id="people">人物音色</a
+          ><a href="/video" aria-current="page">逐句编辑</a>
+        </nav>
         <span class="online"><i></i> 本机离线</span>
       </div>
     </header>
     <main>
       <aside>
         <div class="row">
-          <h2>我的旁白</h2>
+          <h2>我的工程</h2>
           <button class="primary" id="new">
             <svg><use href="#plus" /></svg>新建
           </button>
@@ -55,10 +58,7 @@
         </div>
         <div id="history"></div>
 
-        <p class="tip">
-          配音和字幕保存在
-          <code>audio/video</code>。更换语气可以单句重录，调整语速和停顿只需重新导出。
-        </p>
+        <p class="tip">修改台词、人物或语气后只重录变动的句子。调整语速和停顿可以直接重新混音。</p>
       </aside>
       <section id="work" hidden>
         <div class="heading">
@@ -108,32 +108,37 @@
         </div>
         <div class="row listhead">
           <h2>分句配音</h2>
-          <small id="hint">点击文字直接修改</small>
+          <small id="hint">点击文字修改台词，点「···」调整读音</small>
         </div>
         <div id="lines"></div>
         <button id="add">
           <svg><use href="#plus" /></svg>加一句
         </button>
         <footer>
-          中文支持四组本地情感微调。Dacey
-          使用英文语气样本。关闭精准字幕时按停顿估算句内切点，剪辑前请试听校对。
+          中文支持四组情感微调。英文使用原始参考语气。开启精准字幕会分别录制短句，剪辑前请试听校对。
         </footer>
       </section>
       <section id="empty">
-        <h1>视频旁白</h1>
+        <h1>逐句编辑</h1>
         <p id="welcome">正在读取本地项目…</p>
       </section>
     </main>
     <dialog id="sheetModal">
       <form id="newScript">
         <div class="row">
-          <h2>新建视频旁白</h2>
+          <h2>新建配音工程</h2>
           <button type="button" class="icon" aria-label="关闭" id="close">×</button>
         </div>
         <label for="newName">项目名称</label>
         <input id="newName" placeholder="例如，森林探险第一集" maxlength="72" />
-        <label for="newVoice">人物音色</label
-        ><select id="newVoice"></select>
+        <label
+          ><input type="checkbox" id="newDialogue" style="width: auto" /> 多人对白，按每行开头的人物
+          ID 分配音色</label
+        >
+        <div id="singleCast">
+          <label for="newVoice">人物音色</label
+          ><select id="newVoice"></select>
+        </div>
         <label for="script">旁白文案</label>
         <textarea
           id="script"
@@ -175,13 +180,31 @@
               <svg><use href="#more" /></svg>
             </summary>
             <div class="menu">
+              <button data-op="pronounce">调整读音</button>
               <button data-op="up">上移</button><button data-op="down">下移</button
               ><button data-op="insert">下方插入</button><button data-op="remove">删除本句</button>
             </div>
           </details>
         </div>
+        <div class="reading" hidden>
+          <label
+            >实际朗读 · 字幕保留上方原文
+            <textarea
+              class="spoken"
+              rows="1"
+              maxlength="240"
+              aria-label="实际朗读内容"
+              placeholder="例如把 2026 改为二零二六"
+            ></textarea>
+          </label>
+          <button class="clearReading">恢复原文</button>
+        </div>
         <div class="properties">
           <select class="voice" aria-label="本句音色"></select>
+          <select class="reference" aria-label="训练音色模式" hidden>
+            <option value="trained">训练音色</option>
+            <option value="original">仅参考音</option>
+          </select>
           <select class="mood" aria-label="情绪"></select>
           <select class="strength" aria-label="微调强度">
             <option value="0">微调关</option>

@@ -11,10 +11,14 @@ patterns = (
     "*.txt",
     "*.py",
     "voice",
+    "voice_studio/*.py",
     "audio/characters/*/profile.json",
+    "audio/characters/*/speaker.npy",
+    "audio/video/drafts/*.json",
     "*.command",
     ".gitignore",
     "package.json",
+    "package-lock.json",
     "voices.json",
     "cli.mjs",
     "src/*.mjs",
@@ -22,6 +26,8 @@ patterns = (
     "src/*.css",
     "src/*.html",
     "examples/*.json",
+    "examples/*.py",
+    "examples/*.txt",
     "test/*.py",
     "test/*.mjs",
     "training/*.py",
@@ -49,13 +55,17 @@ def backup():
         "voice-studio-" + datetime.now().strftime("%Y%m%d-%H%M%S") + ".zip"
     )
     files = {p for pattern in patterns for p in root.glob(pattern)}
-    for path in (root / ".cache").iterdir():
+    for path in (root / ".cache").glob("*"):
         if re.fullmatch(r"[0-9a-f]{64}\.(json|wav|mp3)", path.name):
             files.add(path)
     with ZipFile(archive, "x", ZIP_DEFLATED, compresslevel=3) as out:
         for path in sorted(files):
             if (
-                path.is_file()
+                not any(
+                    part.startswith(".") and part != ".cache"
+                    for part in path.relative_to(root).parts[:-1]
+                )
+                and path.is_file()
                 and path.resolve() == path
                 and not path.name.endswith(".part.wav")
             ):

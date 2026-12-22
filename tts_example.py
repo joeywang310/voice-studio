@@ -6,9 +6,8 @@ import json
 from pathlib import Path
 
 # 先加载项目的离线配置和 M5 兼容设置，再在 speak 里导入 MLX。
-from offline import MODEL, ROOT
-
-DESIGN = ROOT / "models/Qwen3-TTS-12Hz-1.7B-VoiceDesign-4bit"
+from offline import MODEL
+from voice_studio.paths import DATA, DESIGN
 
 
 def speak(
@@ -66,7 +65,7 @@ def speak(
         **inputs,
     }
     tag = hashlib.sha256(json.dumps(meta, sort_keys=True).encode()).hexdigest()[:12]
-    path = Path(out).expanduser() if out else ROOT / "audio/offline" / f"demo-{tag}.wav"
+    path = Path(out).expanduser() if out else DATA / "offline" / f"demo-{tag}.wav"
     if path.suffix.lower() != ".wav":
         raise ValueError("请用 .wav 文件名。")
     note = path.with_suffix(".json")

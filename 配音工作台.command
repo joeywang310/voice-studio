@@ -10,4 +10,4 @@ for executable in "${installed[@]}"; do
     break
   fi
 done
-exec .venv/bin/python desk.py "$@"
+exec ./voice serve "$@"

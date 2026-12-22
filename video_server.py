@@ -1,36 +1,33 @@
 """Public paths for the loopback video editor. All file names are allow-listed."""
 
-import json
 import re
 from pathlib import Path
 
 from video import (
-    MAX_LINES,
     MOODS,
     ROOT,
     TAKES,
     VIDEO,
+    cached,
     characters,
     choices,
     ensure,
     export,
     segment,
-    split_script,
     take_path,
     validate,
+    validate_project,
 )
+from voice_studio.history import projects
+from voice_studio.projects import prepare
 
 
 def restore(title, lines):
-    if not isinstance(lines, list) or not 1 <= len(lines) <= MAX_LINES:
-        raise ValueError("请使用 Voice Studio 导出的 project.json。")
-    if not isinstance(title, str) or not 0 < len(title.strip()) <= 72:
-        raise ValueError("项目名无效。")
+    normalized = validate_project(title, lines)
     items = []
-    for line in lines:
-        item = validate(line)
+    for item, line in zip(normalized, lines, strict=True):
         path = take_path(item)
-        if path.is_file():
+        if cached(path):
             item["take"] = path.stem
         variants = choices(item, line)
         if variants:
@@ -50,31 +47,16 @@ def read(handler):
             (ROOT / "src" / name).read_bytes(), kind + "; charset=utf-8"
         )
     if path == "/video/info":
-        projects = []
-        if VIDEO.exists():
-            for d in sorted(
-                VIDEO.iterdir(), key=lambda p: p.stat().st_mtime, reverse=True
-            ):
-                if (
-                    re.fullmatch("[a-f0-9]{16}", d.name)
-                    and (d / "project.json").is_file()
-                ):
-                    try:
-                        item = json.loads((d / "project.json").read_text())
-                        projects.append(
-                            {
-                                "title": item["title"],
-                                "id": d.name,
-                                "duration": item["duration"],
-                                "saved": int(d.stat().st_mtime),
-                            }
-                        )
-                    except (OSError, KeyError, ValueError):
-                        continue
-                    if len(projects) == 40:
-                        break
+        history = projects(VIDEO)[:40]
+        for item in history:
+            item["saved"] //= 1000
         return handler.reply(
-            {**characters.catalog(), "moods": MOODS, "history": projects}
+            {
+                **characters.catalog(),
+                "moods": MOODS,
+                "history": history,
+                "workbench": handler.workbench,
+            }
         )
     if re.fullmatch("/video/takes/[a-f0-9]{32}\\.wav", path):
         f = TAKES / Path(path).name
@@ -99,20 +81,30 @@ def read(handler):
 
 def action(path, body, get_model):
     if path == "/video/split":
-        return {
-            "lines": split_script(
-                body.get("script"), body.get("voice"), body.get("precise", False)
-            )
-        }
+        return prepare(
+            script=body.get("script"),
+            voice=body.get("voice"),
+            dialogue=body.get("dialogue", False),
+            precise=body.get("precise", False),
+            seed=body.get("seed"),
+            tempo=body.get("tempo"),
+            pause=body.get("pause"),
+            mood=body.get("mood"),
+            strength=body.get("strength"),
+            target=body.get("target"),
+            reference_only=body.get("referenceOnly"),
+        )
     if path == "/video/character":
         row = body["line"]
         path = take_path(validate(row))
-        if not path.is_file() or path.stem != row.get("take"):
+        if not cached(path) or path.stem != row.get("take"):
             raise ValueError("请先生成并选定录音")
         lang = (
             "english" if row["voice"] in characters.catalog()["english"] else "chinese"
         )
-        characters.save(body["id"], body["name"], path, row["text"], lang)
+        characters.save(
+            body["id"], body["name"], path, row.get("spokenText", row["text"]), lang
+        )
         return characters.catalog()
     if path == "/video/segment":
         return {"lines": segment(restore(body["title"], body["lines"])["lines"])}

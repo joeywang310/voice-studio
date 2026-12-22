@@ -4,13 +4,13 @@
     BlinkMacSystemFont,
     'PingFang SC',
     sans-serif;
-  --fg: #192e2b;
-  --muted: #687a75;
-  --edge: #dde4de;
-  --pale: #e3f3ea;
-  --accent: #007662;
+  --fg: #202235;
+  --muted: #6d7187;
+  --edge: #e5e7ef;
+  --pale: #edeaff;
+  --accent: #5e50d9;
   color: var(--fg);
-  background: #f6f7f3;
+  background: #f5f6fa;
 }
 * {
   box-sizing: border-box;
@@ -54,8 +54,8 @@ summary,
   align-items: center;
 }
 .top {
-  height: 76px;
-  gap: 70px;
+  height: 70px;
+  gap: 56px;
 }
 a,
 button,
@@ -86,7 +86,7 @@ button,
 }
 button:hover,
 summary:hover {
-  background: #f0f6f1;
+  background: #f0eff9;
 }
 button:disabled {
   opacity: 0.47;
@@ -100,7 +100,7 @@ a:hover {
   color: var(--accent);
 }
 :focus-visible {
-  outline: 3px solid #62bba998;
+  outline: 3px solid #a49af9;
   outline-offset: 2px;
 }
 svg {
@@ -125,7 +125,7 @@ svg {
   width: 36px;
   height: 36px;
   color: white;
-  background: #006957;
+  background: #6657e7;
   border-radius: 11px;
 }
 .logo svg {
@@ -191,7 +191,7 @@ h2 {
   padding: 8px 14px;
 }
 .primary:hover {
-  background: #005548;
+  background: #5243c0;
 }
 .primary.large {
   padding: 13px 20px;
@@ -236,11 +236,11 @@ footer,
   font-size: 14px;
 }
 #history button:hover {
-  background: #edf0e9;
+  background: #efeff9;
 }
 #history button.active {
   background: var(--pale);
-  color: #005c50;
+  color: #5446c2;
 }
 #history strong {
   display: block;
@@ -255,7 +255,7 @@ footer,
   font-variant-numeric: tabular-nums;
 }
 #history .active small {
-  color: #397967;
+  color: #6759d9;
 }
 .tip,
 footer {
@@ -302,7 +302,7 @@ footer {
 }
 #master {
   border-radius: 17px;
-  background: #103e38;
+  background: linear-gradient(125deg, #282848, #433f7a);
   color: white;
   overflow: hidden;
 }
@@ -321,13 +321,13 @@ summary {
   padding: 0;
   justify-content: center;
   color: var(--accent);
-  background: #e6f3ee;
+  background: #f1efff;
 }
 .round {
   width: 48px;
   height: 48px;
-  background: #bdface;
-  color: #103e38;
+  background: #ffffff;
+  color: #282848;
 }
 .round svg {
   width: 23px;
@@ -342,7 +342,7 @@ summary {
   font-weight: 500;
 }
 #elapsed {
-  color: #c6dfd6;
+  color: #dfdeff;
   font:
     13px ui-monospace,
     monospace;
@@ -365,28 +365,28 @@ summary {
   cursor: pointer;
 }
 .track:focus-within {
-  outline: 1px solid #aaf7cf;
+  outline: 1px solid #aeb0f7;
 }
 .bundle {
-  border: 1px solid #64998b;
+  border: 1px solid #8685ba;
   padding: 9px 12px;
   border-radius: 10px;
   color: #fff;
 }
 .bundle:hover,
 .downloads a:hover {
-  color: #beffd3;
+  color: #c6c0ff;
 }
 .downloads {
-  background: #164b45;
+  background: #393863;
   padding: 12px 22px;
   gap: 12px 22px;
   font-size: 13px;
   flex-wrap: wrap;
-  color: #eefbf7;
+  color: #f2f1ff;
 }
 .downloads > span {
-  color: #adcdc4;
+  color: #d4d4fa;
 }
 .listhead {
   margin: 26px 0 13px;
@@ -405,7 +405,7 @@ article {
 }
 article:focus-within,
 article.playing {
-  border-color: #6abaaa;
+  border-color: #9e94f2;
 }
 article.working {
   box-shadow: inset 4px 0 var(--accent);
@@ -416,7 +416,7 @@ article.working {
 .idx {
   width: 23px;
   flex: none;
-  color: #72847e;
+  color: #74778d;
   font:
     13px ui-monospace,
     monospace;
@@ -435,7 +435,7 @@ article.working {
 }
 .words:focus {
   outline: 0;
-  background: #fafbf8;
+  background: #f9f9fd;
 }
 .redo {
   padding: 7px 9px;
@@ -453,7 +453,7 @@ details {
 summary {
   background: transparent;
   list-style: none;
-  color: #526b65;
+  color: #62667e;
   width: 24px;
 }
 summary::-webkit-details-marker {
@@ -479,17 +479,47 @@ summary::-webkit-details-marker {
 [data-op='remove'] {
   color: #b03a26;
 }
+.reading {
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+  margin: 10px 0 12px 79px;
+  color: #63677f;
+  font-size: 12px;
+}
+.reading label {
+  flex: 1;
+  min-width: 0;
+}
+.spoken {
+  display: block;
+  width: 100%;
+  margin-top: 5px;
+  padding: 6px 10px;
+  resize: none;
+  overflow: hidden;
+  min-height: 37px;
+  line-height: 1.6;
+  font-size: 14px;
+  background: #f7f6ff;
+}
+.clearReading {
+  font-size: 12px;
+  padding: 6px;
+  flex: none;
+  min-height: 37px;
+}
 .properties {
   gap: 8px;
   margin: 10px 0 0 79px;
   flex-wrap: wrap;
-  color: #52635e;
+  color: #62667e;
   font-size: 12px;
 }
 .properties :is(label, select) {
   border: 0;
   border-radius: 7px;
-  background: #f3f5f2;
+  background: #f3f4f9;
   padding: 5px 8px;
   min-height: 29px;
 }
@@ -550,10 +580,10 @@ dialog {
   border-radius: 18px;
   color: var(--fg);
   padding: 28px;
-  box-shadow: 0 12px 60px #0e383126;
+  box-shadow: 0 12px 60px #21175426;
 }
 dialog::backdrop {
-  background: #102d2961;
+  background: #21204061;
 }
 dialog label {
   font-size: 14px;
@@ -645,8 +675,10 @@ dialog :is(input, textarea, select) {
 }
 @media (max-width: 630px) {
   .top {
-    height: 62px;
-    gap: 16px;
+    height: auto;
+    padding-block: 12px 0;
+    flex-wrap: wrap;
+    gap: 8px;
     justify-content: space-between;
   }
   .logo {
@@ -663,6 +695,9 @@ dialog :is(input, textarea, select) {
   nav {
     font-size: 14px;
     gap: 14px;
+    width: 100%;
+    height: 44px;
+    justify-content: space-between;
   }
   main,
   .top {
@@ -723,7 +758,8 @@ dialog :is(input, textarea, select) {
   .redo span {
     display: none;
   }
-  .properties {
+  .properties,
+  .reading {
     margin: 9px 0 0 24px;
   }
   .feedback {
@@ -776,4 +812,11 @@ dialog :is(input, textarea, select) {
 }
 .properties .voice {
   max-width: 170px;
+}
+
+#newDialogue {
+  accent-color: var(--accent);
+}
+#status {
+  overflow-wrap: anywhere;
 }

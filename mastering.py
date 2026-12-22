@@ -10,6 +10,7 @@ import numpy as np
 import soundfile as sf
 
 RATE = 48000
+LIMITER = "alimiter=limit=0.81:attack=5:release=80:level=0:latency=1"
 FFMPEG = imageio_ffmpeg.get_ffmpeg_exe()
 
 
@@ -145,6 +146,10 @@ def write_caption(path, entries):
     )
 
 
+class DurationError(ValueError):
+    """The requested duration cannot be reached without truncation or long silence."""
+
+
 def fit(lines, paths, target):
     """Use actual atempo output lengths. Never truncate speech to fit a deadline."""
     if type(target) not in (float, int) or not 0.5 <= target <= 1800:
@@ -171,7 +176,7 @@ def fit(lines, paths, target):
             speeds[:] = 1.2
             length = measure()
         if length > budget:
-            raise ValueError(
+            raise DurationError(
                 f"目标过短，最快语速也需要约 {(length + 10560) / RATE:.3f} 秒，请删减文案或延长时长。"
             )
     elif length + pauses.sum() < budget - RATE * 0.03:
@@ -182,7 +187,7 @@ def fit(lines, paths, target):
             length = measure()
     slack = budget - length
     if slack > pauses.sum() + len(lines) * RATE * 1.5:
-        raise ValueError(
+        raise DurationError(
             f"目标过长，放慢后仍需补 {(slack - pauses.sum()) / RATE:.2f} 秒静音，请增加台词或缩短目标。"
         )
     if slack < pauses.sum():
@@ -258,7 +263,7 @@ def master(
             "-i",
             str(folder / "mix.part"),
             "-af",
-            "alimiter=limit=0.81:attack=5:release=80:level=0:latency=1",
+            LIMITER,
             "-ar",
             "48000",
             "-c:a",

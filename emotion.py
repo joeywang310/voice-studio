@@ -4,19 +4,13 @@ import hashlib
 import json
 import math
 from contextlib import contextmanager
-from pathlib import Path
 
 import numpy as np
 
-ROOT = Path(__file__).resolve().parent
+from voice_studio.paths import ROOT
+from voice_studio.spec import MOODS
+
 ADAPTERS = ROOT / "adapters"
-MOODS = {
-    "natural": "自然",
-    "wonder": "好奇",
-    "spark": "惊喜",
-    "hush": "悄悄话",
-    "tender": "温柔",
-}
 
 
 def report():

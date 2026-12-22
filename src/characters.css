@@ -1,0 +1,791 @@
+/* The library and creator share typography, buttons and fields with the desk. */
+.libraryHeading {
+  justify-content: space-between;
+  margin: 32px 0 24px;
+  gap: 16px;
+}
+.libraryHeading h1 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 26px;
+  font-weight: 670;
+}
+.libraryHeading p {
+  margin-top: 6px;
+  color: var(--sub);
+}
+.libraryHeading .primary,
+.creatorFoot .primary {
+  font-size: 14px;
+  height: 42px;
+  width: auto;
+  flex: none;
+  padding: 0 21px;
+  border-radius: 10px;
+}
+.libraryGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(375px, 1fr);
+  align-items: start;
+  gap: 20px;
+}
+.collection {
+  padding: 21px;
+}
+.card .filterRow {
+  margin-bottom: 16px;
+  gap: 12px;
+}
+.filterRow .search {
+  flex: 1;
+  height: 40px;
+  padding: 8px 12px;
+  font-size: 14px;
+}
+.filterRow select,
+.identity select {
+  appearance: auto;
+  padding: 0 9px;
+  height: 40px;
+  font-size: 14px;
+}
+.filterRow select {
+  width: 122px;
+}
+#catalog {
+  max-height: 62vh;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  padding: 3px;
+  margin: -3px;
+}
+.personRow,
+.choose,
+.personTop {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+  gap: 12px;
+}
+.personRow {
+  padding: 0 16px;
+  border: 1px solid transparent;
+  border-radius: 12px;
+}
+.personRow + .personRow {
+  margin-top: 4px;
+}
+.personRow.selected {
+  border-color: #c3baff;
+  background: #f4f3ff;
+}
+.personRow:not(.selected):hover {
+  background: #f8f9fc;
+}
+.personRow .avatar {
+  margin: 0;
+}
+.choose {
+  flex: 1;
+  color: var(--ink);
+  justify-content: flex-start;
+  gap: 17px;
+  padding: 15px 0;
+  text-align: left;
+}
+.choose small {
+  color: var(--sub);
+  font-size: 13px;
+  font-weight: 430;
+}
+.personName {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+  flex: 1;
+}
+.personName strong {
+  font-size: 15px;
+  font-weight: 600;
+}
+.personName small,
+.personName strong {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+#library .badge,
+#clipList .badge {
+  background: #f1f3f8;
+  color: #646d85;
+  font-weight: 500;
+  font-size: 12px;
+  padding: 4px 9px;
+  border-radius: 7px;
+  flex: none;
+  white-space: nowrap;
+}
+#library .selected .badge,
+#clipList .badge {
+  color: var(--accent);
+  background: #e8e6ff;
+}
+.personRow .round,
+.playClip {
+  border: 1px solid #e1e3ef;
+  background: #fff;
+  border-radius: 50%;
+  color: var(--accent);
+}
+.personRow .round:hover,
+.playClip:hover {
+  background: var(--accent);
+  color: white;
+}
+.personRow .round svg,
+.playClip svg {
+  width: 14px;
+  height: 14px;
+}
+.noResults {
+  padding: 40px 10px;
+  text-align: center;
+  color: var(--muted);
+}
+#profileErrors {
+  font-size: 13px;
+  margin-top: 14px;
+  overflow-wrap: anywhere;
+}
+#profile {
+  padding: 26px;
+  scroll-margin-top: 16px;
+}
+#person {
+  overflow-wrap: anywhere;
+}
+.personTop {
+  gap: 16px;
+}
+.personTop .avatar {
+  width: 68px;
+  height: 68px;
+  margin: 0;
+}
+.personInfo {
+  min-width: 0;
+  flex: 1;
+}
+.personInfo .bar {
+  gap: 9px;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+}
+.personInfo h2 {
+  margin: 0;
+  font-size: 21px;
+}
+.personInfo code {
+  color: var(--sub);
+  font-size: 13px;
+}
+.personInfo .bar + .bar {
+  margin-top: 6px;
+}
+.sampleText {
+  padding: 12px 15px;
+  margin: 18px 0;
+  background: #f7f8fb;
+  border-radius: 9px;
+  line-height: 1.8;
+  color: var(--sub);
+  max-height: 120px;
+  overflow: auto;
+}
+.personActions {
+  margin-top: 22px;
+  gap: 13px;
+}
+.personActions button {
+  flex: 1;
+  min-height: 43px;
+  font-size: 14px;
+  border-radius: 10px;
+}
+.personActions .primary {
+  height: 43px;
+}
+#report,
+.audition {
+  margin-top: 23px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+}
+#report .bar,
+.audition .bar {
+  justify-content: space-between;
+  gap: 10px;
+}
+.metrics {
+  margin: 14px 0;
+}
+.metrics strong {
+  font-size: 18px;
+  font-variant-numeric: tabular-nums;
+  color: var(--accent);
+}
+.chart {
+  flex: 1;
+  display: flex;
+  gap: 4px;
+  justify-content: flex-end;
+  align-items: end;
+  height: 42px;
+}
+.chart i {
+  background: #d8d4fd;
+  width: 12px;
+  border-radius: 3px 3px 0 0;
+}
+.chart .best {
+  background: var(--accent);
+}
+.audition h2 {
+  font-size: 16px;
+}
+.audition textarea {
+  margin: 14px 0 10px;
+  padding: 12px 14px;
+}
+.audition button {
+  width: 100%;
+  color: var(--accent);
+  background: #f6f5ff;
+  border-color: #dedafb;
+}
+#tryStatus:not(:empty) {
+  margin-top: 11px;
+}
+.compareRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 14px;
+}
+.compareRow strong {
+  font-size: 13px;
+  font-weight: 550;
+  min-width: 106px;
+}
+.compareRow audio {
+  min-width: 0;
+  height: 38px;
+  flex: 1;
+}
+
+#creator {
+  width: min(710px, 95%);
+  padding: 0;
+  scrollbar-width: thin;
+}
+#characterForm {
+  padding: 24px 28px 0;
+}
+#creatorHeading {
+  font-size: 21px;
+}
+#methods,
+.identity {
+  display: grid;
+  gap: 12px;
+  margin-top: 20px;
+}
+#methods {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+#methods button {
+  justify-content: start;
+  gap: 11px;
+  border-radius: 12px;
+  background: #fff;
+  border: 1px solid var(--line);
+  padding: 14px 13px;
+  color: var(--ink);
+  font-weight: 600;
+  text-align: left;
+}
+#methods button:hover {
+  border-color: #b6abfc;
+}
+#methods svg {
+  width: 22px;
+  height: 22px;
+  color: var(--sub);
+}
+#methods [aria-pressed='true'] {
+  background: #f5f4ff;
+  border-color: #8176ed;
+  box-shadow: inset 0 0 0 0.4px #8176ed;
+  color: var(--accent);
+}
+#methods [aria-pressed='true'] svg {
+  color: var(--accent);
+}
+#methods small {
+  display: block;
+  font-size: 12px;
+  font-weight: 440;
+  color: var(--sub);
+  margin-top: 2px;
+}
+.identity {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr) minmax(90px, 0.67fr);
+}
+.identity label {
+  margin: 0;
+  min-width: 0;
+}
+.identity input,
+.identity select {
+  margin-top: 7px;
+  height: 40px;
+}
+#creator label {
+  font-size: 14px;
+  font-weight: 550;
+}
+#creator input,
+#creator select {
+  min-width: 0;
+  font-size: 14px;
+  font-weight: 420;
+}
+#creator p {
+  font-size: 13px;
+  line-height: 1.7;
+}
+.clipHead {
+  gap: 9px;
+  margin-top: 23px;
+}
+.clipHead strong {
+  font-weight: 600;
+}
+#clipCount,
+#dropInfo {
+  color: var(--muted);
+  font-size: 12px;
+}
+#demoSet {
+  margin-left: auto;
+  color: var(--accent);
+  font-size: 13px;
+}
+#clipHelp {
+  margin-top: 5px;
+}
+#drop {
+  padding: 20px 10px 16px;
+  margin: 13px 0;
+  text-align: center;
+  border: 1px dashed #c3bfec;
+  border-radius: 13px;
+  background: #f8f8ff;
+}
+#drop.hover {
+  background: var(--pale);
+  border-color: var(--accent);
+}
+#drop .bar {
+  justify-content: center;
+  gap: 11px;
+  margin-bottom: 9px;
+}
+#drop .outlined {
+  font-size: 13px;
+  min-height: 37px;
+  color: var(--accent);
+}
+#drop .recording {
+  color: #d34857;
+  background: #fff2f2;
+  border-color: #f0c2c2;
+}
+#clipTools {
+  font-size: 13px;
+  gap: 14px;
+  color: var(--sub);
+  margin-top: 16px;
+}
+#clipTools span {
+  flex: 1;
+}
+#clipTools button {
+  color: var(--accent);
+}
+#clipList {
+  max-height: 32vh;
+  overflow: auto;
+  scrollbar-width: thin;
+  overscroll-behavior: auto;
+  margin: 9px -3px;
+  padding: 0 3px;
+}
+.clip {
+  padding: 10px 0 11px;
+}
+.clip + .clip {
+  border-top: 1px solid var(--line);
+}
+.clip .bar {
+  gap: 9px;
+  margin-bottom: 8px;
+}
+.clip .square {
+  height: 28px;
+  width: 28px;
+}
+.clip .square:not(.playClip) {
+  width: 24px;
+}
+.clip .transcript {
+  height: 38px;
+  font-size: 14px;
+}
+.clip .filename {
+  min-width: 0;
+  flex: 1;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  font-size: 13px;
+}
+.clip .meter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1px;
+  width: 28%;
+  height: 26px;
+}
+.meter i {
+  flex: 1;
+  background: #8d81f2;
+  border-radius: 1px;
+}
+#epochsRow,
+#designForm .bar {
+  gap: 11px;
+  margin-top: 14px;
+}
+#epochsRow label,
+#designForm .bar label {
+  margin: 0;
+}
+#epochsRow input,
+#designSeed {
+  height: 34px;
+  width: 72px;
+}
+#creator #designSeed {
+  width: 132px;
+}
+#shuffle {
+  font-size: 13px;
+  color: var(--accent);
+}
+#creatorStatus {
+  color: #b4384d;
+  background: #fff3f5;
+  margin-top: 11px;
+  padding: 10px 14px;
+  border-radius: 9px;
+  font-size: 13px;
+}
+#creatorStatus.success {
+  color: #187258;
+  background: #edf9f4;
+}
+#consent {
+  padding: 6px 0 3px;
+}
+.creatorFoot {
+  position: sticky;
+  bottom: 0;
+  background: #fff;
+  gap: 22px;
+  justify-content: end;
+  padding: 16px 0 20px;
+  border-top: 1px solid var(--line);
+  margin-top: 14px;
+}
+#back {
+  padding: 8px;
+}
+@media (max-width: 1000px) {
+  .libraryGrid {
+    gap: 14px;
+    grid-template-columns: minmax(0, 1fr) minmax(356px, 1fr);
+  }
+  .collection,
+  #profile {
+    padding: 18px;
+  }
+  .choose {
+    gap: 10px;
+  }
+  .personRow {
+    padding: 0 11px;
+  }
+  #report .fine {
+    font-size: 12px;
+  }
+}
+@media (max-width: 799px) {
+  .libraryGrid {
+    display: flex;
+    flex-direction: column;
+  }
+  .collection,
+  #profile {
+    width: 100%;
+  }
+  #catalog {
+    max-height: 330px;
+  }
+  .libraryHeading {
+    margin: 18px 0 16px;
+  }
+  .libraryHeading h1 {
+    font-size: 21px;
+  }
+  .libraryHeading p {
+    font-size: 13px;
+  }
+  .creatorFoot .primary {
+    font-size: 14px;
+  }
+}
+@media (max-width: 595px) {
+  .libraryHeading p {
+    display: none;
+  }
+  .libraryHeading .primary {
+    padding: 0 15px;
+    height: 38px;
+    font-size: 13px;
+  }
+  .collection,
+  #profile {
+    padding: 14px;
+  }
+  .personRow {
+    padding: 0 8px;
+    gap: 6px;
+  }
+  .choose {
+    gap: 8px;
+    padding: 10px 0;
+  }
+  .choose > .avatar {
+    width: 37px;
+    height: 37px;
+  }
+  .personName strong {
+    font-size: 14px;
+  }
+  .personName small,
+  .choose small {
+    font-size: 12px;
+  }
+  .filterRow select {
+    width: 106px;
+    font-size: 13px;
+  }
+  .filterRow .search {
+    font-size: 13px;
+  }
+  .personTop {
+    gap: 12px;
+  }
+  .personTop .avatar {
+    width: 52px;
+    height: 52px;
+  }
+  .personInfo h2 {
+    font-size: 17px;
+  }
+  .personActions button {
+    font-size: 13px;
+    padding-inline: 5px;
+    gap: 5px;
+  }
+  .personActions {
+    gap: 8px;
+  }
+  #library .badge {
+    font-size: 11px;
+    padding: 3px 5px;
+  }
+  #characterForm {
+    padding: 16px 15px 0;
+  }
+  #methods,
+  .identity {
+    margin-top: 13px;
+    gap: 7px;
+  }
+  #methods button {
+    justify-content: center;
+    gap: 4px;
+    padding: 9px 4px;
+    font-size: 13px;
+    text-align: center;
+  }
+  #methods small {
+    font-size: 10px;
+  }
+  #methods svg,
+  .meter i {
+    display: none;
+  }
+  .identity {
+    grid-template-columns: 1fr 1fr;
+  }
+  .identity label:last-child {
+    grid-column: 1/-1;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .identity select {
+    width: 104px;
+    height: 35px;
+  }
+  #creator label {
+    font-size: 13px;
+  }
+  #creatorHeading {
+    font-size: 18px;
+  }
+  .clipHead {
+    margin-top: 15px;
+  }
+  #creator p {
+    font-size: 12px;
+  }
+  #drop {
+    padding: 12px 6px;
+  }
+  #drop .bar {
+    gap: 6px;
+  }
+  #drop .outlined {
+    padding: 6px 9px;
+    font-size: 12px;
+    gap: 5px;
+  }
+  #dropInfo {
+    font-size: 11px;
+  }
+  #epochsRow {
+    flex-wrap: wrap;
+  }
+  .clip .meter {
+    display: none;
+  }
+  .clip .bar {
+    gap: 6px;
+  }
+  #clipTools span {
+    display: none;
+  }
+  #creator #designSeed {
+    width: 106px;
+  }
+  .compareRow {
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+  .compareRow audio {
+    flex: 1 0 100%;
+    width: 100%;
+  }
+  .creatorFoot {
+    padding: 12px 0 15px;
+    margin-top: 10px;
+  }
+}
+@media (max-width: 360px) {
+  .choose > small {
+    display: none;
+  }
+  #report .bar {
+    flex-wrap: wrap;
+  }
+  #drop .outlined svg {
+    display: none;
+  }
+}
+.libraryButtons {
+  gap: 12px;
+  flex: none;
+}
+.libraryButtons button {
+  height: 42px;
+}
+.personActions a {
+  flex: 1;
+  font-size: 14px;
+  min-height: 43px;
+}
+#bundleFile {
+  display: block;
+  padding: 8px;
+}
+#importBundle .primary {
+  margin-top: 14px;
+}
+@media (max-width: 1024px) {
+  .personActions {
+    gap: 8px;
+  }
+  .personActions :is(button, a) {
+    padding: 6px 3px;
+    font-size: 13px;
+  }
+  #pack svg {
+    display: none;
+  }
+}
+@media (max-width: 595px) {
+  .libraryButtons {
+    gap: 6px;
+  }
+  .libraryButtons :is(button.primary, button.outlined) {
+    font-size: 12px;
+    padding: 0 9px;
+    height: 36px;
+    min-height: 36px;
+    gap: 3px;
+  }
+  .libraryButtons svg {
+    width: 14px;
+  }
+  .personActions :is(button, a) {
+    font-size: 12px;
+    gap: 3px;
+  }
+  #usePerson svg {
+    display: none;
+  }
+}
+@media (max-width: 365px) {
+  #voiceCount,
+  .personActions svg,
+  .libraryButtons svg {
+    display: none;
+  }
+}

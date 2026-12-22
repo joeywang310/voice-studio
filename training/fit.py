@@ -6,6 +6,7 @@ and optimize only two low-rank matrices per style. No provider audio is read.
 
 # Load device-specific Metal settings before importing MLX.
 # isort: off
+from training.codec import teacher_forcing
 from training.design import examples, path_of, STYLES, ROOT, DATA
 import json
 import hashlib
@@ -32,17 +33,8 @@ def encode(model, path, text, audio, reference):
     prefix, _, pad, _ = model._prepare_icl_generation_inputs(
         text, audio, reference, "chinese"
     )
-    codes = model.speech_tokenizer.encode(mx.array(samples)[None, None, :]).astype(
-        mx.int32
-    )
-    codec = model.talker.get_input_embeddings()(codes[:, 0, :])
-    for i, embedding in enumerate(model.talker.code_predictor.codec_embedding):
-        codec = codec + embedding(codes[:, i + 1, :])
-    # The final reference state predicts target[0]. Exclude the EOS target to
-    # avoid pushing the stop probability towards the training phrase lengths.
-    inp = mx.concatenate([prefix, (codec + pad)[:, :-1, :]], axis=1)
+    inp, y = teacher_forcing(model, prefix, pad, samples)
     x = model.talker.model(inp)[:, prefix.shape[1] - 1 :, :]
-    y = codes[:, 0, :]
     assert x.shape[1] == y.shape[1]
     mx.eval(x, y)
     return np.asarray(x[0].astype(mx.float32)), np.asarray(y[0])

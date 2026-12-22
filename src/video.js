@@ -68,7 +68,7 @@ function applySettings(data) {
   $('#target').value = data.target ?? ''
   $('#precise').checked = data.precise ?? true
 }
-$('#target').onchange = mark
+$('#target').oninput = mark
 $('#precise').onchange = mark
 function variants(i) {
   const row = lines[i]
@@ -212,13 +212,16 @@ function updateStates() {
     el.querySelector('.strength').hidden =
       model.english.includes(row.voice) || row.mood === 'natural'
     el.querySelector('.mood').dataset.key = row.mood
+    const reference = el.querySelector('.reference')
+    reference.hidden = !model.items.some((item) => item.id === row.voice && item.kind === 'trained')
+    reference.value = row.referenceOnly ? 'original' : 'trained'
   })
   total()
 }
 function insert(i) {
   if (lines.length >= 80) return status('每次最多制作 80 句。', true)
   keepUndo()
-  const voice = lines[Math.max(i - 1, 0)]?.voice || 'peach'
+  const voice = lines[Math.max(i - 1, 0)]?.voice || 'yuzu'
   lines.splice(i, 0, {
     text: '',
     voice,
@@ -240,19 +243,42 @@ function render() {
     const field = (name) => el.querySelector('.' + name)
     field('idx').textContent = String(i + 1).padStart(2, '0')
     field('words').value = row.text
+    const reading = field('reading')
+    const spoken = field('spoken')
+    reading.hidden = !row.spokenText
+    spoken.value = row.spokenText || row.text
     let firstInput = true
-    field('words').onfocus = () => {
+    field('words').onfocus = spoken.onfocus = () => {
       firstInput = true
     }
-    field('words').oninput = (e) => {
+    field('words').oninput = spoken.oninput = (e) => {
       if (firstInput) {
         keepUndo()
         firstInput = false
       }
-      row.text = e.target.value.replace(/[\r\n]+/g, ' ')
-      e.target.value = row.text
+      const previous = row.spokenText || row.text
+      e.target.value = e.target.value.replace(/[\r\n]+/g, ' ')
+      if (e.target === spoken) {
+        const value = spoken.value.trim()
+        if (value && value !== row.text.trim()) row.spokenText = value
+        else delete row.spokenText
+      } else {
+        row.text = e.target.value
+        if (!row.spokenText) spoken.value = row.text
+      }
       grow(e.target)
-      resetLine(i)
+      // Editing the subtitle alone does not invalidate the selected performance.
+      if (previous === (row.spokenText || row.text)) mark()
+      else resetLine(i)
+    }
+    field('clearReading').onclick = () => {
+      if (row.spokenText) {
+        keepUndo()
+        delete row.spokenText
+        resetLine(i)
+      }
+      reading.hidden = true
+      spoken.value = row.text
     }
     for (const [key, choices] of [
       ['voice', model.voices],
@@ -262,10 +288,17 @@ function render() {
       field(key).onchange = (e) => {
         keepUndo()
         row[key] = e.target.value
+        if (key === 'voice') delete row.referenceOnly
         row.strength = model.english.includes(row.voice) || row.mood === 'natural' ? 0 : 0.75
         strengthValue()
         resetLine(i)
       }
+    }
+    field('reference').onchange = (e) => {
+      keepUndo()
+      if (e.target.value === 'original') row.referenceOnly = true
+      else delete row.referenceOnly
+      resetLine(i)
     }
     function strengthValue() {
       const sel = field('strength')
@@ -318,6 +351,13 @@ function render() {
         b.hidden = true
       b.onclick = () => {
         el.querySelector('details').open = false
+        if (op === 'pronounce') {
+          reading.hidden = false
+          spoken.value = row.spokenText || row.text
+          grow(spoken)
+          spoken.focus()
+          return
+        }
         if (op === 'insert') return insert(i + 1)
         keepUndo()
         if (op === 'remove') lines.splice(i, 1)
@@ -334,10 +374,11 @@ function render() {
     setList.append(el)
     variants(i)
     grow(field('words'))
+    if (!reading.hidden) grow(spoken)
   })
   updateStates()
 }
-function history() {
+function renderHistory() {
   $('#history').replaceChildren()
   $('#number').textContent = model.history.length
   for (const p of model.history) {
@@ -389,7 +430,7 @@ function newWork(name, data) {
   $('#master').hidden = true
   $('#undo').hidden = true
   render()
-  history()
+  renderHistory()
 }
 async function openProject(data, id = '') {
   const restored = await api('restore', data)
@@ -398,7 +439,8 @@ async function openProject(data, id = '') {
   modified = !id
   active = id
   if (id) {
-    history()
+    window.history.replaceState(null, '', '#' + id)
+    renderHistory()
     showMaster(id, data.duration)
     status('已打开本地成品，可逐句试听或重录。')
   } else status('项目已载入，缺少的录音可在本机重新生成。')
@@ -456,10 +498,10 @@ function paint(part) {
     w = c.width / bars
   for (let i = 0; i < bars; i++) {
     const h = samples.length ? Math.max(4, c.height * Math.sqrt(samples[i])) : 6
-    ctx.fillStyle = i / bars < part ? '#bcffce' : '#6ca99d'
+    ctx.fillStyle = i / bars < part ? '#f7f7ff' : '#a5a0f2'
     ctx.fillRect(i * w, (c.height - h) / 2, w * 0.62, h)
   }
-  ctx.fillStyle = '#eefff6'
+  ctx.fillStyle = '#fff'
   ctx.fillRect(Math.max(0, c.width * part - 2), 0, 4, c.height)
 }
 function showPosition(t) {
@@ -612,12 +654,13 @@ async function compose() {
     status('正在合成音轨和字幕…')
     const project = await api('export', { title: title.value, lines, ...settings() })
     active = project.id
+    window.history.replaceState(null, '', '#' + active)
     modified = false
     $('#undo').hidden = true
     showMaster(active, project.duration)
     model.history.unshift({ ...project, saved: Date.now() / 1000 })
-    history()
-    status('已导出到 audio/video/' + active + '，时长 ' + project.duration + ' 秒，可下载剪辑包。')
+    renderHistory()
+    status('已导出到本地工程 ' + active + '，时长 ' + project.duration + ' 秒，可下载剪辑包。')
     $('#master').scrollIntoView({ block: 'nearest' })
   } catch (e) {
     error(e)
@@ -657,16 +700,36 @@ title.oninput = () => {
   }
   mark()
 }
-$('#new').onclick = () => {
+$('#newDialogue').onchange = () => {
+  const multi = $('#newDialogue').checked
+  $('#singleCast').hidden = multi
+  $('#script').placeholder = multi
+    ? 'yuzu：早上好！\npeach：今天去哪里？'
+    : '粘贴文案，换行可以分句。'
+  $('#newHint').classList.remove('error')
+  $('#newHint').textContent = multi
+    ? '每行使用「人物 ID：台词」。在人物音色中可以复制 ID。'
+    : '自动推荐语气，分句后可逐句调整。最多 80 句。'
+}
+$('#new').onclick = async () => {
   if (!busy) {
     stopSound()
     sheet.showModal()
+    const option = $('#newVoice').value
+    try {
+      const updated = await api('info')
+      model = updated
+      options($('#newVoice'), model.voices, model.voices[option] ? option : 'yuzu')
+    } catch (e) {
+      error(e)
+    }
   }
 }
 $('#close').onclick = () => sheet.close()
 $('#example').onclick = () => {
-  $('#script').value =
-    '咦？你有没有听见树上的声音？\n快看，一只小松鼠跳出来啦！\n悄悄告诉你，它在给冬天准备礼物呢。\n谢谢你，陪我走完今天的森林小径。'
+  $('#script').value = $('#newDialogue').checked
+    ? 'yuzu：你听见树上的声音了吗？\npeach：是小松鼠，它在找松果呢！'
+    : '咦？你有没有听见树上的声音？\n快看，一只小松鼠跳出来啦！\n悄悄告诉你，它在给冬天准备礼物呢。\n谢谢你，陪我走完今天的森林小径。'
   $('#newName').value = '森林里的声音'
 }
 $('#newScript').onsubmit = async (e) => {
@@ -676,7 +739,8 @@ $('#newScript').onsubmit = async (e) => {
     const r = await api('split', {
       script: $('#script').value,
       precise: $('#newPrecise').checked,
-      voice: $('#newVoice').value,
+      dialogue: $('#newDialogue').checked,
+      voice: $('#newDialogue').checked ? null : $('#newVoice').value,
     })
     newWork($('#newName').value.trim() || '未命名旁白', r.lines)
     $('#precise').checked = $('#newPrecise').checked
@@ -716,7 +780,7 @@ $('#saveDraft').onclick = () => {
 document.addEventListener('click', (e) => {
   for (const el of $$('details[open]')) if (!el.contains(e.target)) el.open = false
 })
-window.onresize = () => $$('.words').forEach(grow)
+window.onresize = () => $$('.words, .reading:not([hidden]) .spoken').forEach(grow)
 window.onbeforeunload = (e) => {
   if (modified || busy) {
     e.preventDefault()
@@ -727,10 +791,16 @@ async function init() {
   $('#new').disabled = true
   try {
     model = await api('info')
-    options($('#newVoice'), model.voices, 'peach')
-    history()
-    if (model.history.length) {
-      const id = model.history[0].id
+    if (model.workbench) {
+      $('#home').textContent = '配音工作台'
+      $('#people').hidden = false
+      $('.logo').href = '/'
+    }
+    options($('#newVoice'), model.voices, 'yuzu')
+    renderHistory()
+    const requested = location.hash.slice(1)
+    if (model.history.length || /^[a-f0-9]{16}$/.test(requested)) {
+      const id = /^[a-f0-9]{16}$/.test(requested) ? requested : model.history[0].id
       await openProject(await api(id + '/project.json'), id)
     } else {
       $('#welcome').textContent = '点击「新建」，粘贴你的第一段文案。'

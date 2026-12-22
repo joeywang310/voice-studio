@@ -1,13 +1,17 @@
 """Voice Studio's unified, loopback-only workspace. The offline launchers stay offline."""
 
 import argparse
+import base64
+import contextlib
 import json
 import os
 import re
 import shutil
 import subprocess
+import sys
 import webbrowser
 from http.server import ThreadingHTTPServer
+from typing import ClassVar
 from uuid import uuid4
 
 import numpy as np
@@ -15,53 +19,26 @@ import soundfile as sf
 
 import studio
 import video
-from offline import MODEL, ROOT
+from voice_studio import bundles, datasets
+from voice_studio.diagnostics import check, model_status
+from voice_studio.history import projects
+from voice_studio.jobs import CharacterJobs, recordings
+from voice_studio.paths import DATA, DESIGN, MODEL, ROOT, SAMPLES
 
-CLOUD = ROOT / "audio/cloud"
+CLOUD = DATA / "cloud"
 PROVIDERS = {"volc": "VOLC_TTS_API_KEY", "silicon": "SILICONFLOW_API_KEY"}
-SAMPLES = {
-    "peach": ROOT / "audio/offline/peach.wav",
-    "yuzu": ROOT / "audio/yuzu/warm.wav",
-    "dacey": ROOT / "audio/offline/dacey.wav",
-}
+JOBS = CharacterJobs()
 UI = {
     "/": "desk.html",
     "/desk.js": "desk.js",
     "/desk.css": "desk.css",
+    "/characters.js": "characters.js",
+    "/characters.css": "characters.css",
+    "/recording.js": "recording.js",
+    "/playback.js": "playback.js",
+    "/studio-ui.js": "studio-ui.js",
     "/single": "offline.html",
 }
-
-
-def history():
-    items = []
-    for base in (video.VIDEO, CLOUD):
-        for path in base.glob("*/project.json"):
-            uid = path.parent.name
-            if (
-                not re.fullmatch("[a-f0-9]{16}", uid)
-                or path.is_symlink()
-                or path.parent.is_symlink()
-            ):
-                continue
-            try:
-                data = json.loads(path.read_text())
-                if base == CLOUD:
-                    engine, voice = data["engine"], data["voice"]
-                else:
-                    engine, voice = "local", data["lines"][0]["voice"]
-                items.append(
-                    {
-                        "id": uid,
-                        "engine": engine,
-                        "voice": voice,
-                        "saved": int(path.stat().st_mtime * 1000),
-                        "duration": data["duration"],
-                        "title": data["title"],
-                    }
-                )
-            except (OSError, IndexError, KeyError, ValueError, TypeError):
-                continue
-    return sorted(items, key=lambda row: -row["saved"])
 
 
 def cloud(body):
@@ -121,6 +98,23 @@ def cloud(body):
 
 
 class Desk(studio.Handler):
+    workbench = True
+    limits: ClassVar = {
+        **studio.Handler.limits,
+        "/desk/cloud": 16384,
+        "/desk/unpack": 18 * 1024**2,
+        "/desk/dataset/export": 25 * 1024**2,
+        "/desk/dataset/import": 25 * 1024**2,
+        "/desk/characters": 25 * 1024**2,
+        "/desk/cancel": 256,
+        "/desk/release": 256,
+    }
+    serialized = studio.Handler.serialized | {"/desk/release", "/desk/cloud"}
+
+    @property
+    def cloud_enabled(self):
+        return getattr(self.server, "cloud_enabled", False)
+
     def do_GET(self):
         if self.headers.get("Host") != self.server.host:
             return self.send_error(403)
@@ -132,15 +126,51 @@ class Desk(studio.Handler):
             ]
             return self.reply(file.read_bytes(), kind + "; charset=utf-8")
         if path == "/desk/info":
+            catalog = video.characters.catalog()
             return self.reply(
                 {
-                    "history": history(),
-                    **video.characters.catalog(),
-                    "local": (MODEL / "model.safetensors").is_file(),
-                    "keys": {k: bool(os.getenv(v)) for k, v in PROVIDERS.items()},
-                    "samples": [k for k, p in SAMPLES.items() if p.is_file()],
+                    "history": projects(
+                        video.VIDEO, CLOUD if self.cloud_enabled else None
+                    ),
+                    **catalog,
+                    "local": model_status(MODEL)["ready"],
+                    "design": model_status(DESIGN)["ready"],
+                    "cloud": self.cloud_enabled,
+                    "keys": {k: bool(os.getenv(v)) for k, v in PROVIDERS.items()}
+                    if self.cloud_enabled
+                    else {},
+                    "samples": [k for k, p in SAMPLES.items() if p.is_file()]
+                    + [
+                        item["id"]
+                        for item in catalog["items"]
+                        if item["kind"] != "builtin"
+                    ],
+                    "job": JOBS.status(),
                 }
             )
+        match = re.fullmatch(r"/desk/pack/([a-z][a-z0-9_-]{0,39})\.zip", path)
+        if match:
+            try:
+                return self.reply(bundles.pack(match[1]), "application/zip")
+            except ValueError as exc:
+                return self.reply({"error": str(exc)}, status=400)
+        if path == "/desk/example":
+            base = ROOT / "audio/yuzu"
+            rows = json.loads((base / "manifest.json").read_text())
+            return self.reply(
+                {"clips": [{"id": row["id"], "text": row["text"]} for row in rows]}
+            )
+        if re.fullmatch(
+            r"/desk/example/(warm|night|curious|adventure|gentle)\.wav", path
+        ):
+            file = ROOT / "audio/yuzu" / path.rsplit("/", 1)[1]
+            if file.is_file() and not file.is_symlink():
+                return self.send_file(file, "audio/wav")
+            return self.send_error(404)
+        if path == "/desk/job":
+            return self.reply(JOBS.status())
+        if path == "/desk/doctor":
+            return self.reply({**check(), "loaded": studio.MODEL is not None})
         if path.startswith("/sample/"):
             file = SAMPLES.get(path[8:])
             if not file:
@@ -154,7 +184,7 @@ class Desk(studio.Handler):
         match = re.fullmatch(
             r"/cloud/([0-9a-f]{16})/(voice\.(?:mp3|wav)|project\.json)", path
         )
-        if match:
+        if self.cloud_enabled and match:
             file = CLOUD / match[1] / match[2]
             if (
                 file.is_file()
@@ -170,52 +200,68 @@ class Desk(studio.Handler):
             return self.send_error(404)
         return super().do_GET()
 
-    def do_POST(self):
-        if self.path != "/desk/cloud":
-            return super().do_POST()
-        host = self.server.host
-        if (
-            self.headers.get("Host") != host
-            or self.headers.get("Origin") != "http://" + host
-            or self.headers.get_content_type() != "application/json"
-        ):
-            return self.send_error(403)
-        if not studio.LOCK.acquire(blocking=False):
-            return self.reply({"error": "还有任务在生成，请稍后再试。"}, status=409)
+    def action(self, body):
+        if self.path == "/desk/dataset/export":
+            return datasets.pack(recordings(body.get("clips")))
+        if self.path == "/desk/dataset/import":
+            rows = datasets.unpack(base64.b64decode(body["bundle"], validate=True))
+            return {
+                "clips": [
+                    {
+                        "text": row["text"],
+                        "audio": base64.b64encode(row["file"].read()).decode("ascii"),
+                    }
+                    for row in rows
+                ]
+            }
+        if self.path == "/desk/unpack":
+            raw = base64.b64decode(body["bundle"], validate=True)
+            data = bundles.unpack(raw, key=body.get("id"), name=body.get("name"))
+            return {"id": data["id"]}
+        if self.path == "/desk/characters":
+            return JOBS.start(body, studio.get_model, studio.release_model)
+        if self.path == "/desk/cancel":
+            return JOBS.cancel(body.get("task"))
+        if self.path == "/desk/release":
+            studio.release_model()
+            return {"loaded": False}
+        if self.path == "/desk/cloud":
+            if not self.cloud_enabled:
+                raise ValueError("当前仅启用了本地模型。")
+            return cloud(body)
+        return super().action(body)
+
+
+def serve(port=0, no_browser=False, enable_cloud=False, *, json_output=False):
+    if not 0 <= port <= 65535:
+        raise ValueError("端口范围为 0 至 65535。")
+    with ThreadingHTTPServer(("127.0.0.1", port), Desk) as server:
+        server.host = f"127.0.0.1:{server.server_port}"
+        server.cloud_enabled = enable_cloud
+        url = "http://" + server.host + "/"
+        if json_output:
+            print(json.dumps({"url": url, "cloud": enable_cloud}), flush=True)
+        else:
+            print(url, flush=True)
+        print(
+            "Voice Studio 已启动，仅本机可访问。按 Control+C 退出并释放模型。",
+            file=sys.stderr,
+            flush=True,
+        )
+        if not no_browser:
+            webbrowser.open(url)
         try:
-            size = int(self.headers.get("Content-Length", "0"))
-            if not 0 < size <= 16384:
-                return self.send_error(413)
-            body = json.loads(self.rfile.read(size))
-            if not isinstance(body, dict) or not isinstance(body.get("engine"), str):
-                return self.send_error(400)
-            self.reply(cloud(body))
-        except ValueError as e:
-            self.reply({"error": str(e)}, status=400)
-        except (OSError, RuntimeError, subprocess.SubprocessError):
-            self.reply(
-                {"error": "未能保存云端音频，请检查网络和本机环境。"}, status=502
-            )
-        finally:
-            studio.LOCK.release()
+            # Keep the startup URL as the only stdout record, even after MLX loads.
+            with contextlib.redirect_stdout(sys.stderr):
+                server.serve_forever()
+        except KeyboardInterrupt:
+            pass
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--no-browser", action="store_true")
     parser.add_argument("--port", type=int, default=0)
+    parser.add_argument("--cloud", action="store_true")
     options = parser.parse_args()
-    with ThreadingHTTPServer(("127.0.0.1", options.port), Desk) as server:
-        server.host = f"127.0.0.1:{server.server_port}"
-        url = "http://" + server.host + "/"
-        print(url, flush=True)
-        print(
-            "Voice Studio 已启动，仅本机可访问。按 Control+C 退出并释放模型。",
-            flush=True,
-        )
-        if not options.no_browser:
-            webbrowser.open(url)
-        try:
-            server.serve_forever()
-        except KeyboardInterrupt:
-            pass
+    serve(options.port, options.no_browser, options.cloud)

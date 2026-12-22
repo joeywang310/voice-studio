@@ -10,10 +10,10 @@ import numpy as np
 import soundfile as sf
 
 from offline import ROOT
+from voice_studio.paths import DESIGN
 
 HERE = Path(__file__).resolve().parent
 DATA = ROOT / ".cache" / "emotion" / "performances"
-DESIGN = ROOT / "models" / "Qwen3-TTS-12Hz-1.7B-VoiceDesign-4bit"
 SOURCE = json.loads((HERE / "lines.json").read_text())
 STYLES = tuple(SOURCE["groups"])
 
